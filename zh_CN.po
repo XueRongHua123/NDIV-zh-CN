@@ -6,7 +6,7 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Language: zh_CN\n"
 "Plural-Forms: nplurals=1; plural=0;\n"
-"X-Generator: NDIV-CN v0.27.0\n"
+"X-Generator: NDIV-CN v0.27.1\n"
 
 #. interface
 #: scripts/a10_guns.gd
@@ -4724,7 +4724,7 @@ msgstr "便服"
 #: scripts/chibi_lobby.gd
 #, c-format
 msgid "%s: not wired into the base yet (the lounge port)"
-msgstr "%s：尚未接入基地系统（待命室移植版）"
+msgstr "%s：待命室的这项功能尚未接入基地。"
 
 #. interface
 #: scripts/chibi_lobby.gd
@@ -4845,7 +4845,7 @@ msgstr "红上尉"
 #. interface
 #: scripts/chibi_lobby.gd
 msgid "Your locker comes with your own pilot."
-msgstr "拥有自己的驾驶员后才会分配储物柜。"
+msgstr "登记自己的卫士后，才能使用专属储物柜。"
 
 #. interface
 #: scripts/chibi_lobby.gd
@@ -5385,7 +5385,7 @@ msgstr "跟随"
 #. interface
 #: scripts/cockpit_dress.gd
 msgid "UNIT"
-msgstr "引擎单元"
+msgstr "单位"
 
 #. interface
 #: scripts/cockpit_dress.gd
@@ -7773,7 +7773,7 @@ msgstr "光线级 - 高地"
 #. interface
 #: scripts/evac_pressure.gd
 msgid "THE CEILING IS DOWN"
-msgstr "激光威胁高度已压低"
+msgstr "安全高度上限降低"
 
 #. interface
 #: scripts/evac_pressure.gd
@@ -10060,7 +10060,7 @@ msgstr "OpenGL，因为这张显卡无法启动上述两种渲染器"
 #: scripts/ground_ride.gd
 #: scripts/lore_graphic.gd
 msgid "TANK"
-msgstr "战车级"
+msgstr "战车"
 
 #. interface
 #: scripts/ground_ride.gd
@@ -10250,7 +10250,7 @@ msgstr "沃尔夫冈·阿马德乌斯·塞巴斯蒂安·威廉松"
 #. interface
 #: scripts/hall_wall.gd
 msgid "Tank-class swarm, after ejecting"
-msgstr "弹射逃生后遭遇战车级群"
+msgstr "弹射后遭遇战车级虫群"
 
 #. interface
 #: scripts/hall_wall.gd
@@ -10310,7 +10310,7 @@ msgstr "够不着 - 请改用另一只手"
 #: scripts/hard_dash.gd
 #: scripts/loadout_editor.gd
 msgid "FORWARD"
-msgstr "前伸平置"
+msgstr "向前"
 
 #. interface
 #: scripts/hard_dash.gd
@@ -10343,7 +10343,7 @@ msgstr "上移"
 #: scripts/mode_figure.gd
 #: scripts/radio_wheel.gd
 msgid "DOWN"
-msgstr "失能"
+msgstr "倒地"
 
 #. interface, mission
 #: scripts/hard_dash.gd
@@ -10854,7 +10854,7 @@ msgstr "任务完成"
 #. interface
 #: scripts/hud.gd
 msgid "BETA SWARM ELIMINATED   作戦終了"
-msgstr "BETA 兽群已歼灭   作战结束"
+msgstr "BETA 虫群已歼灭   作战结束"
 
 #. interface
 #: scripts/hud.gd
@@ -13289,7 +13289,7 @@ msgstr "基地"
 #. interface
 #: scripts/iso_intro.gd
 msgid "Not yet, cadet. Your class comes first."
-msgstr "还不行，学员。先跟上你的班。"
+msgstr "还不行，学员。先顾好班里的事。"
 
 #. interface
 #: scripts/iso_life.gd
@@ -15768,7 +15768,7 @@ msgstr "出货"
 #. interface
 #: scripts/lobby_panels.gd
 msgid "PEEP OUT  "
-msgstr "探头偷瞄"
+msgstr "取出  "
 
 #. interface
 #: scripts/lobby_panels.gd
@@ -16253,7 +16253,7 @@ msgstr "J：弹射逃生（自毁倒计时中或机体瘫痪时）"
 #. interface
 #: scripts/lore_graphic.gd
 msgid "the pod lands... in the swarm"
-msgstr "逃生舱坠落在了……BETA 群中"
+msgstr "逃生舱落进了……虫群里"
 
 #. interface
 #: scripts/lore_graphic.gd
@@ -16551,7 +16551,7 @@ msgstr "当前无出击任务"
 #: scripts/lounge_amenities.gd
 #, c-format
 msgid "[4] RECRUITMENT ..... %d VACANC%s, the wing's candidates"
-msgstr "[4] 人员补充 ......... %d 处空缺（VACANC%s），编队候补名单"
+msgstr "[4] 人员补充 ..... 空缺 %d（VACANC%s），查看候补名单"
 
 #. interface
 #: scripts/lounge_amenities.gd
@@ -18173,7 +18173,7 @@ msgstr "主动搭话：%s"
 #. interface
 #: scripts/lounge_romance.gd
 msgid "DEV"
-msgstr "德夫"
+msgstr "调试"
 
 #. interface
 #: scripts/lounge_romance.gd
@@ -21146,7 +21146,7 @@ msgstr "栏位"
 #: scripts/tsf_net.gd
 #: data/controls_card.json:caps.laser_cam.1
 msgid "CLASS"
-msgstr "监控"
+msgstr "级"
 
 #. interface
 #: scripts/net_panel.gd
@@ -27227,7 +27227,7 @@ msgstr "弹药耗尽"
 #: scripts/story_sortie.gd
 #: data/pilot_moods.json:traits.withdrawn.label
 msgid "WITHDRAWN"
-msgstr "孤僻"
+msgstr "退避"
 
 #. interface
 #: scripts/story_sortie.gd
@@ -27625,7 +27625,7 @@ msgstr "终结技"
 #: scripts/sword_ground.gd
 #: data/controls_card.json:caps.fwd.1
 msgid "THRUST"
-msgstr "推进"
+msgstr "突进"
 
 #. interface
 #: scripts/sword_ground.gd
@@ -27804,7 +27804,7 @@ msgstr "图例"
 #. interface
 #: scripts/target_id.gd
 msgid "SWARMS - DON'T LET THEM LATCH ON"
-msgstr "集群来袭 - 别让它们附着上来"
+msgstr "虫群来袭 - 别让它们附在机体上"
 
 #. interface
 #: scripts/target_id.gd
@@ -30193,7 +30193,7 @@ msgstr "战术地图"
 #. interface
 #: data/controls_card.json:caps.laser_cam.0
 msgid "LASER-"
-msgstr "光线级"
+msgstr "光线"
 
 #. interface
 #: data/controls_card.json:caps.feed.2
@@ -41593,7 +41593,7 @@ msgstr "确认主群中央存在光线级。允许自由开火。"
 #. Japanese in the game: 接敵！BETA群、十二時方向、距離八千！
 #: data/radio_lines.json:lines.contact.en
 msgid "Contact! BETA swarm, twelve o'clock, eight thousand!"
-msgstr "接敌！BETA 群，十二点钟方向，距离八千！"
+msgstr "发现 BETA 虫群！十二点钟方向，距离八千！"
 
 #. radio. Speaker: 01
 #. Japanese in the game: 来るよ！速度を落とさないで！
@@ -41775,7 +41775,7 @@ msgstr "投弹完毕。"
 #. Japanese in the game: BETA群の殲滅を確認。見事な狩りだった、各機。帰還せよ。
 #: data/radio_lines.json:lines.bombing_done.en
 msgid "BETA swarm eliminated. Good hunting, wings. Return to base."
-msgstr "BETA 群已清除。干得漂亮，各机队，返航吧。"
+msgstr "BETA 虫群已歼灭。干得漂亮，各机队，返航。"
 
 #. radio. Speaker: ME
 #. Japanese in the game: レーザー級、撃破！
@@ -45249,7 +45249,7 @@ msgstr "三号机倒地了！骏！喂，骏！快起来！"
 #. Japanese in the game: スリーが転倒！オガタ、立て！群れに呑まれるぞ！
 #: data/radio_lines.json:lines.react_down_S3_b.en
 msgid "Three's down! Ogata, up! They'll swarm you!"
-msgstr "三号机倒地了！绪方，快起身！再躺着会被淹没的！"
+msgstr "三号机倒地！绪方，快起来！它们要围上来了！"
 
 #. radio. Speaker: S2
 #. Japanese in the game: ファイブが倒れた！リン、返事して！今行く！
@@ -46339,7 +46339,7 @@ msgstr "田中，撑住！睁开眼睛，别睡，绝不准睡过去！"
 #. Japanese in the game: 戦車級だ、群れで来るぞ！数が多すぎる、多すぎるって！
 #: data/radio_lines_armynet.json:lines.an_m_tankclass.en
 msgid "Tank-class, a whole swarm! There's too many, too many of them!"
-msgstr "战车级，整整一大群！太多了，实在太多了！"
+msgstr "战车级！好大一片虫群！太多了，实在太多了！"
 
 #. radio. Speaker: N3
 #. Japanese in the game: 要撃級だ！小銃じゃ効かない、無反動砲を持ってこい！
@@ -47889,7 +47889,7 @@ msgstr "把伤员撤到后面去！拖也要拖回去！"
 #. Japanese in the game: 砲手、戦車級の群れ、十一時、榴弾！…撃て！
 #: data/radio_lines_captain.json:lines.st_cw_amb_ao_target.en
 msgid "Gunner, Tank-class swarm, eleven o'clock, HE! ...Fire!"
-msgstr "炮手，战车级集群，十一点钟方向，高爆弹！……开火！"
+msgstr "炮手，战车级虫群，十一点钟方向，高爆弹！……开火！"
 
 #. radio. Speaker: AO
 #. Japanese in the game: 榴弾装填よし！…発射！次！
@@ -52805,7 +52805,7 @@ msgstr "趁现在赶紧换弹匣，后面还有更多。"
 #. Japanese in the game: バスが止まった！あそこに群がられたら終わりよ、急いで！
 #: data/radio_lines_refugee.json:lines.st_rf_01_breakdown.en
 msgid "The buses have stopped! If they swarm them, it's over! Move!"
-msgstr "巴士停下来了！要是被兽群扑上去就全完了！快上！"
+msgstr "巴士停了！一旦被它们围住就完了！快上！"
 
 #. radio. Speaker: 01
 #. Japanese in the game: 迂回路は畑の中、丸見えよ！車列の上に張り付いて！
@@ -55452,7 +55452,7 @@ msgstr "从这儿到防线一眨眼就到。难得油量这么宽裕。"
 #. Japanese in the game: 中村防衛線。正面に大群が集まってる。谷じゅう奴らで埋まってるぞ。早くレーザー級を片付けてくれ、いつまでも持ちこたえられん。
 #: data/radio_lines_sortie.json:lines.st_sj_ln_quiet.en
 msgid "Nakamura Line. There's a huge horde massing out front, the whole valley's crawling with them. Get those lasers down fast, we can't hold this forever."
-msgstr "这里是中村防线。前方集结了海量兽群，整条山谷爬得满满当当。快把光线级端掉，我们撑不了多久。"
+msgstr "这里是中村防线。大规模 BETA 潮正在前方集结，整条山谷里全是它们。快干掉那些光线级，我们撑不了多久了。"
 
 #. radio. Speaker: 01
 #. Japanese in the game: 了解。頭を低くして。塹壕の上を抜ける。
@@ -56268,7 +56268,7 @@ msgstr "正在切换远程接管。坐稳了，别出声。"
 #. Japanese in the game: 正面に大群が集まってる。谷じゅう奴らで埋まってるぞ。早くレーザー級を片付けてくれ、いつまでも持ちこたえられん。
 #: data/radio_lines_sortie.json:lines.st_sj_ln_quiet_g.en
 msgid "There's a huge horde massing out front, the whole valley's crawling with them. Get those lasers down fast, we can't hold this forever."
-msgstr "前方集结了海量兽群，整条山谷爬得满满当当。快把光线级端掉，我们撑不了多久。"
+msgstr "大规模 BETA 潮正在前方集结，整条山谷里全是它们。快干掉那些光线级，我们撑不了多久了。"
 
 #. radio. Speaker: CP
 #. Japanese in the game: 離脱点が危険！安全線にBETA群が出現した！予備の離脱点へ迂回せよ！爆弾は待たないぞ！
@@ -58204,7 +58204,7 @@ msgstr "炮弹！防线的火炮居然能打到这么远！"
 #. Japanese in the game: ロケットが頭の上を越えていく！北の大群に落ちてるぞ！
 #: data/radio_lines_strike.json:lines.st_sk_03_rockets.en
 msgid "Rockets going right over our heads! They're coming down on the horde up north!"
-msgstr "火箭弹正从咱们头顶呼啸而过！正砸向北边的兽群！"
+msgstr "火箭弹从我们头顶飞过去了！正砸向北边的 BETA 潮！"
 
 #. radio. Speaker: CP
 #. Japanese in the game: レーザー級の撃破を確認。次へ。
@@ -58282,7 +58282,7 @@ msgstr "这么说已经完成一半了吧？"
 #. Japanese in the game: 残りの半分は、あの大群の中だけどな。
 #: data/radio_lines_strike.json:lines.st_sk_03_lull.en
 msgid "The other half's inside that horde, though."
-msgstr "可另一半藏在那片大兽群里啊。"
+msgstr "可另一半藏在那股 BETA 潮里啊。"
 
 #. radio. Speaker: 01
 #. Japanese in the game: だから今のうちに休んで。中に入ったら、止まったら終わりだから。
@@ -58300,7 +58300,7 @@ msgstr "我知道。……要是能活着回去，我想吃点甜的。"
 #. Japanese in the game: 大群の中にレーザー級がいる。偵察の写真で位置は分かっている。群れの縁から入って、レーザー級だけを潰して、出ろ！
 #: data/radio_lines_strike.json:lines.st_sk_cp_horde.en
 msgid "There are Laser-class inside the horde, and the recon pictures show where. Go in at its edge, kill the Laser-class and nothing else, and get out!"
-msgstr "大兽群内部藏有光线级，侦察照已经标出位置。从边缘切入，只打光线级，别恋战，打完就撤！"
+msgstr "BETA 潮中藏有光线级，侦察照上已标明位置。从边缘切入，只打光线级，打完就撤！"
 
 #. radio. Speaker: 01
 #. Japanese in the game: 全機、聞いたね！止まらないで、レーザー級だけを狙って！行くよ！
@@ -58312,13 +58312,13 @@ msgstr "大家听见了！别停下机动，只挑光线级打！出发！"
 #. Japanese in the game: 空が開いた！爆撃隊が進入する！大群から離れろ、南へ！
 #: data/radio_lines_strike.json:lines.st_sk_cp_bombers.en
 msgid "The sky's open! The bombers are going in! Get clear of the horde, head south!"
-msgstr "天空打开了！轰炸机进场了！立刻脱离兽群，向南撤离！"
+msgstr "空域安全！轰炸机进场了！立刻脱离 BETA 潮，向南撤离！"
 
 #. radio. Speaker: CP
 #. Japanese in the game: 爆撃隊が遅れている。あと一分ほどだ。持ちこたえろ。大群には近づくな。
 #: data/radio_lines_strike.json:lines.st_sk_cp_late.en
 msgid "The bombers are running late. About another minute. Hold on out there, and stay away from the horde."
-msgstr "轰炸机延误了，大概还要一分钟。在外面稳住，离兽群远点。"
+msgstr "轰炸机晚点了，还要大约一分钟。撑住，离 BETA 潮远点。"
 
 #. radio. Speaker: 01
 #. Japanese in the game: 一分……了解。みんな、動き続けて。推進剤はケチって。
@@ -59362,7 +59362,7 @@ msgstr "前面全堆满了，成千上万只。把光线级干掉，把轰炸机
 #. Japanese in the game: 大群が目の前だ。まだ増えてる。上は頼んだぞ。幸運を。
 #: data/radio_lines_variants.json:lines.st_sj_ln_quiet__e.en
 msgid "The horde's right in front of us and still coming. Good luck up there."
-msgstr "兽群就在我们眼皮底下，还在不断涌来。祝你们好运。"
+msgstr "BETA 潮已经逼到眼前了，还在不断涌来。祝你们好运。"
 
 #. radio. Speaker: LN
 #. Japanese in the game: 帰りも同じ道で戻ってこい。ここは守っておく。
@@ -64190,7 +64190,7 @@ msgstr "{name} 已经不在了。"
 #. chat
 #: data/romance_gen.json:narr.cooldown
 msgid "{name} already gave you {their} answer. Fly with {them} first: {n} more sortie{s} together, both of you home."
-msgstr "{name} 已经给了你 {their} 的答复。先和 {them} 一起飞吧：再共同完成 {n} 次出击（sortie{s}），两人都平安归来。"
+msgstr "{name} 已经告诉你 {their} 的决定了。先和 {them} 再一起出击 {n} 次（sortie{s}），每次都要双双平安归来。"
 
 #. chat
 #: data/romance_gen.json:narr.status_pending
@@ -64210,7 +64210,7 @@ msgstr "{NAME} 有了答复"
 #. chat
 #: data/romance_gen.json:narr.status_answer_short
 msgid "{THEY} {HAS} AN ANSWER"
-msgstr "{THEY} {HAS} 有了答复"
+msgstr "已有答复（{THEY} {HAS} AN ANSWER）"
 
 #. chat
 #: data/romance_gen.json:narr.kia
@@ -65761,7 +65761,7 @@ msgstr "下次出击我肯定超过你的击杀数，瞧好吧。"
 #. character
 #: data/pilot_pool.json:personalities.hothead.bio
 msgid "Loud, cocky and first into the swarm. Keeps a kill tally scratched inside the cockpit."
-msgstr "大嗓门、爱逞能，总是第一个冲进兽群。驾驶舱内壁刻着击杀计数。"
+msgstr "嗓门大，爱逞能，总是第一个冲进虫群。每击杀一只，就在驾驶舱内壁上刻一道。"
 
 #. character
 #: data/pilot_pool.json:personalities.steady.greet.0
@@ -69190,7 +69190,7 @@ msgstr "正前方突击级！立刻离地！"
 #. Japanese in the game: 群れの中だ！速度を落とすな、止まるな！
 #: data/pilot_pool.json:lines.inside.b.en
 msgid "We're inside the swarm! Keep your speed, don't stop!"
-msgstr "冲进兽群内部了！保持速度，别停！"
+msgstr "我们冲进虫群了！保持速度，别停！"
 
 #. character
 #. Japanese in the game: どこにでもいる——どこにでも！
@@ -71401,7 +71401,7 @@ msgstr "咧嘴虫"
 #. card game
 #: data/beta_bash.json:cards.7.attacks.0.0
 msgid "Swarm"
-msgstr "虫潮涌动"
+msgstr "虫群"
 
 #. card game
 #: data/beta_bash.json:cards.7.attacks.0.2
@@ -73007,7 +73007,7 @@ msgid ""
 "BETA is the military's label for the alien species humanity is at war with. They are not soldiers with a cause: they behave like a vast biological mining operation that treats Earth as raw material and people as nothing in particular.\n"
 "\n"
 "They come in castes, each built for one job. Small ones swarm, big ones break lines, and the Laser-class turn the sky into a no-go zone. Their numbers are effectively unlimited; what matters is killing the right ones first."
-msgstr "BETA 是军方对当前与人类交战的外星物种的称呼。它们并非怀抱某种信念的士兵，更像一场庞大的生物开采作业：把地球当作原材料，而把人类视若无物。\n\n它们按种级分工，每一种只干一件事：小的负责蜂拥淹没，大的负责撕裂防线，光线级则把天空变成禁区。它们的数量几乎无穷无尽；真正要紧的是先杀掉该杀的那一批。"
+msgstr "BETA 是军方对当前与人类交战的外星物种的称呼。它们并非怀抱某种信念的士兵，更像一场庞大的生物开采作业：把地球当作原材料，而把人类视若无物。\n\n它们按种级分工，每一种只干一件事：小型种一拥而上，大型种撕开防线，光线级则把天空变成禁区。它们的数量几乎无穷无尽；真正要紧的是先杀掉该杀的那一批。"
 
 #. archive
 #: data/lore.json:categories.0.pages.1.title
@@ -73023,7 +73023,7 @@ msgid ""
 "GRAPPLER (16 m): huge claws that tear limbs away. Never stand in front of one.\n"
 "DESTROYER (20 m): an armoured battering ram. Its whole front is one curved shield that shrugs off fire, and it charges in straight lines. Its weak points are its pale legs, splayed out low at either side under the shield's edge: aim low and wide and they bleed even head-on. Better still, jump the charge and shoot its soft back.\n"
 "LASER (5.5 m) and HEAVY LASER (21 m): anti-air. They see anything that flies and burn it down. Kill these first, always."
-msgstr "兵士级与斗士级（约 3 米）：比人略高，单只脆弱，成群致命。凡是停下不动的目标都会被它们一拥而上。\n战车级（约 4 米）：体型小、通体赤红且速度极快。会跃上 TSF 啃咬关节。立刻甩脱，或呼叫僚机将其打掉。\n要击级（16 米）：巨爪能直接撕断肢体。绝不要站在它正前方。\n突击级（20 米）：披甲的活体攻城锤。整个正面都是一块能弹开火力的弧形重盾，且沿直线猛冲。它的弱点是低矮地岔开在盾缘两侧的苍白双腿：压低准星往两侧扫射，哪怕正面迎敌也能打出血来。更稳妥的办法是跃过冲锋，从背后打击其软组织。\n光线级（5.5 米）与重光线级（21 米）：防空种级。凡是升空的目标都会被它们发现并凌空烧毁。无论何时，务必优先击杀。"
+msgstr "兵士级与斗士级（约 3 米）：比人略高，单只脆弱，成群致命。目标一旦停下，它们就会一拥而上。\n战车级（约 4 米）：体型小、通体赤红且速度极快。会跃上 TSF 啃咬关节。立刻甩脱，或呼叫僚机将其打掉。\n要击级（16 米）：巨爪能直接撕断肢体。绝不要站在它正前方。\n突击级（20 米）：披甲的活体攻城锤。整个正面都是一块能弹开火力的弧形重盾，且沿直线猛冲。它的弱点是低矮地岔开在盾缘两侧的苍白双腿：压低准星往两侧扫射，哪怕正面迎敌也能打出血来。更稳妥的办法是跃过冲锋，从背后打击其软组织。\n光线级（5.5 米）与重光线级（21 米）：防空种级。凡是升空的目标都会被它们发现并凌空烧毁。无论何时，务必优先击杀。"
 
 #. archive
 #: data/lore.json:categories.0.pages.2.title
@@ -73036,7 +73036,7 @@ msgid ""
 "Humanity met the BETA off-world first and lost that fight. In 1973 a landing unit came down at Kashgar in western China and dug in, growing a HIVE: an underground warren crowned by a tower, a factory that turns ground into more BETA.\n"
 "\n"
 "Air power was supposed to end it in days. Then the Laser-class appeared and the bombers stopped coming home. From Kashgar the swarm spread across Asia and into Europe, one new hive at a time. Decades later most of Eurasia is lost and the front is where you live."
-msgstr "人类最初是在地球之外遭遇 BETA 的，并输掉了那一仗。1973 年，一支登陆单元坠落在中国西部的喀什并扎下根来，长成了一座“巢穴”：一座顶端矗立着地上塔、地下盘根错节的巨型工厂，源源不断地把大地变成更多 BETA。\n\n原本以为靠空军几天就能解决。结果光线级现身了，轰炸机从此有去无回。尸群从喀什出发，一座巢穴接一座巢穴地横扫亚洲、涌入欧洲。数十年后的今天，欧亚大陆大半沦陷，而战线已经推到了你家门口。"
+msgstr "人类最初是在地球之外遭遇 BETA 的，并输掉了那一仗。1973 年，一支登陆单元坠落在中国西部的喀什并扎下根来，长成了一座“巢穴”：一座顶端矗立着地上塔、地下盘根错节的巨型工厂，源源不断地把大地变成更多 BETA。\n\n原本以为靠空军几天就能解决。结果光线级现身了，轰炸机从此有去无回。虫群从喀什向外扩散，一路筑起巢穴，横扫亚洲，涌入欧洲。数十年后的今天，欧亚大陆大半沦陷，而战线已经推到了你家门口。"
 
 #. archive
 #: data/lore.json:categories.0.pages.3.title
@@ -73122,7 +73122,7 @@ msgid ""
 "A TSF pilot fights in a fortified suit: a skin-tight flight suit with armour plates, a pressure layer against crushing g-loads, life support and a projector interface that paints the battlefield straight onto your eyes.\n"
 "\n"
 "It is also your last line of protection. If the machine is lost and you get out, the suit is all that is between you and the swarm. It is not enough. Stay in the machine."
-msgstr "TSF 卫士身着强化装备作战：这是一套紧贴身躯的飞行服，集成防护甲片、抵御剧烈过载的抗荷加压层、维生系统，以及能将战场态势直接投射到视网膜上的视觉接口。\n\n它也是你最后的防线。一旦座机损毁、你被迫弃机，这身衣服就是你与BETA 潮之间仅存的阻隔。它远远不够。留在座机里。"
+msgstr "TSF 卫士身着强化装备作战：这是一套紧贴身躯的飞行服，集成防护甲片、抵御剧烈过载的抗荷加压层、维生系统，以及能将战场态势直接投射到视网膜上的视觉接口。\n\n它也是你最后的防线。一旦座机损毁、你被迫弃机，这身衣服就是你与虫群之间仅存的阻隔。它远远不够。留在座机里。"
 
 #. archive
 #: data/lore.json:categories.0.pages.10.title
@@ -73135,7 +73135,7 @@ msgid ""
 "The war is fought by a patchwork of nations and alliances that do not always trust each other.\n"
 "\n"
 "THE UNITED NATIONS runs the joint war effort and its own international units. THE IMPERIAL JAPANESE forces hold the eastern front line of Asia. THE UNITED STATES fields the most TSFs and the most money, mostly from behind the oceans. The EASTERN BLOC and the EUROPEAN nations fight on as governments-in-exile, their homelands lost. Politics never stops, even when the swarm is at the wall."
-msgstr "这场战争由一群彼此并不总是信任的国家和联盟拼凑着打下去。\n\n联合国统筹全球联合作战，并辖有直属国际部队。日本帝国军死守亚洲东线前沿。美国拥有最多的 TSF 与最雄厚的财力，且大多隔着大洋坐镇后方。东欧集团与欧洲各国在本土沦陷后以流亡政府之姿继续奋战。哪怕BETA 潮已兵临城下，政治博弈也从未停歇。"
+msgstr "这场战争由一群彼此并不总是信任的国家和联盟拼凑着打下去。\n\n联合国统筹全球联合作战，并辖有直属国际部队。日本帝国军死守亚洲东线前沿。美国拥有最多的 TSF 与最雄厚的财力，且大多隔着大洋坐镇后方。东欧集团与欧洲各国在本土沦陷后以流亡政府之姿继续奋战。哪怕虫群已兵临城下，政治博弈也从未停歇。"
 
 #. archive
 #: data/lore.json:categories.0.pages.11.title
@@ -73317,7 +73317,7 @@ msgid ""
 "K, then K again within a couple of seconds, starts the SELF-DESTRUCT: an 8 s countdown, then the TSF goes up and takes every BETA within about 75 m with it. I while it counts ABORTS it (the button pulled back out, the cover shut), up to the last second: for when the wing clears the BETA off you in time.\n"
 "\n"
 "J EJECTS the cockpit block, but only once the self-destruct is running or the machine is crippled. The pod lands, you climb out, and you are a person in a suit, on foot, in the swarm. Most pilots who eject are not seen again."
-msgstr "连续按两次 K（间隔一两秒内）即可启动自毁（SELF-DESTRUCT）：8 秒倒计时结束后，TSF 会猛然炸裂，将方圆约 75 米内的 BETA 一并带走。倒计时期间按 I 可中止自毁（拉出按钮、合上保护盖），直至最后一秒都来得及——专供编队及时把你身上的 BETA 清光时使用。\n\n按 J 可弹射座舱模块，但仅在自毁已启动或机体彻底瘫痪时可用。救生舱着陆后你会爬出来，沦为一个穿着强化装备、徒步置身BETA 潮中的普通人。大多数弹射出去的卫士，再也没被人见过。"
+msgstr "连续按两次 K（间隔一两秒内）即可启动自毁（SELF-DESTRUCT）：8 秒倒计时结束后，TSF 会猛然炸裂，将方圆约 75 米内的 BETA 一并带走。倒计时期间按 I 可中止自毁（拉出按钮、合上保护盖），直至最后一秒都来得及——专供编队及时把你身上的 BETA 清光时使用。\n\n按 J 可弹射座舱模块，但仅在自毁已启动或机体彻底瘫痪时可用。爬出落地的救生舱后，你就只能靠双腿在虫群中求生，身上仅有一套强化装备。大多数弹射出去的卫士，再也没被人见过。"
 
 #. archive
 #: data/lore.json:categories.1.pages.10.title
