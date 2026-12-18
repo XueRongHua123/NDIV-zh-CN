@@ -6,7 +6,7 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Language: zh_CN\n"
 "Plural-Forms: nplurals=1; plural=0;\n"
-"X-Generator: NDIV-CN v0.26.3\n"
+"X-Generator: NDIV-CN v0.26.4\n"
 
 #. interface
 #: scripts/a10_guns.gd
@@ -8581,7 +8581,7 @@ msgstr "萤小队"
 #: scripts/funeral.gd
 #: scripts/funeral_3d.gd
 msgid "THE KAMIYAMA DEPOT AND THE NISHI-SAWA, KITAYAMA VALLEY"
-msgstr "北山谷 · 上山补给库与西泽"
+msgstr "北山谷 · 上山补给站与西泽"
 
 #. interface
 #: scripts/funeral.gd
@@ -9731,7 +9731,7 @@ msgstr "载具"
 #: scripts/ground_ride.gd
 #, c-format
 msgid "SET DOWN AT %s"
-msgstr "已在%s下车"
+msgstr "在 %s 停稳"
 
 #. interface
 #: scripts/ground_ride.gd
@@ -11556,7 +11556,7 @@ msgstr "航点"
 #: scripts/hud.gd
 #, c-format
 msgid "LASER %s"
-msgstr "激光 %s"
+msgstr "光线级 %s"
 
 #. interface
 #: scripts/hud.gd
@@ -11583,7 +11583,7 @@ msgstr "已抵达点位"
 #. interface
 #: scripts/hud.gd
 msgid "ON SPOT  -  SET DOWN"
-msgstr "已抵达点位  -  降落着陆"
+msgstr "已到位  -  请着陆"
 
 #. interface
 #: scripts/hud.gd
@@ -14382,7 +14382,7 @@ msgstr "保持低空。一旦越过激光高度上限，数公里外的光线级
 #. interface
 #: scripts/loading_screen.gd
 msgid "NOE flight (Ctrl) hugs the ground under the laser ceiling. X turns on terrain follow, so the hills do the work."
-msgstr "NOE 贴地飞行（Ctrl）可紧贴地面躲避激光高度上限。按 X 开启地形跟随，让山丘地形替你分担操控。"
+msgstr "NOE 贴地飞行（Ctrl）可让座机紧贴地面，在激光高度上限以下飞行。按 X 开启地形跟随，让座机自动适应地势起伏。"
 
 #. interface
 #: scripts/loading_screen.gd
@@ -14407,7 +14407,7 @@ msgstr "按 T 展开肩炮：随后步枪与肩炮将同步开火。按 2 可切
 #. interface
 #: scripts/loading_screen.gd
 msgid "The 57 mm pylon autocannon fires armour-piercing slugs. Save it for the Tank-class swarm's big brothers."
-msgstr "57 mm 挂架机炮发射穿甲独头弹。请留着对付战车级群里那些大块头。"
+msgstr "57 mm 挂架机炮发射穿甲独头弹。留着对付战车级虫群中那些更大型的 BETA。"
 
 #. interface
 #: scripts/loading_screen.gd
@@ -25899,7 +25899,7 @@ msgstr "距出发点 ETA %.0f 秒，炮弹飞行 %.0f 秒 + 校射 %.0f 秒：�
 #. interface
 #: scripts/story_sortie.gd
 msgid "THE WAVE HAS REACHED THE LINE"
-msgstr "BETA 潮已逼近防线"
+msgstr "BETA 潮已抵达防线"
 
 #. interface
 #: scripts/story_sortie.gd
@@ -29262,7 +29262,7 @@ msgstr "作战：猎光行动 - BETA 潮"
 #. mission
 #: data/missions/hunt_laser_horde.json:description
 msgid "Hunt the Laser-class spread through one huge wave rolling on the line, before the droves behind it wear you down. Kill every Laser-class, get clear for the bombers, and at the higher grades hold the line while they're late."
-msgstr "赶在后续尸海把你淹没之前，猎杀散布在巨型冲锋波次中的光线级。清空所有光线级并撤离为轰炸机让路；若评定等级更高，轰炸机延误期间还需死守防线。"
+msgstr "趁后续敌群尚未消耗掉我方战力，猎杀散布在压向防线的巨型 BETA 潮中的光线级。歼灭所有光线级后撤离轰炸区域；较高难度下，若轰炸机延误，还需固守防线。"
 
 #. mission
 #. Japanese in the game: 国原市街戦
@@ -29416,7 +29416,7 @@ msgstr "南田 - 在你的起始点着陆"
 #: data/missions/tutorial_02.json:story.beats.9.key
 #: data/missions/tutorial_02.json:story.beats.18.key
 msgid "S: BRAKE     HOLD C: DOWN ONTO THE LEGS"
-msgstr "S：减速     按住 C：落回双足着陆"
+msgstr "S：减速     按住 C：双脚着陆"
 
 #. mission
 #: data/missions/intro_exercise.json:story.beats.5.note
@@ -29446,7 +29446,7 @@ msgid ""
 "FOUR PAINT HITS AND A MACHINE IS OUT\n"
 "LEFT / RIGHT CLICK: FIRE - the balls drop: aim a little high\n"
 "Use the houses for cover"
-msgstr "被彩弹命中四次即判出局\nLEFT / RIGHT CLICK：开火——弹丸有下坠，略微抬高瞄准\n利用房屋作掩体"
+msgstr "被彩弹命中四次即判出局\n鼠标左键 / 右键：开火——弹丸有下坠，略微抬高瞄准\n利用房屋作掩体"
 
 #. mission
 #: data/missions/intro_exercise.json:story.beats.7.objective
@@ -29478,7 +29478,7 @@ msgstr "总武器解锁 - 手持枪械待发"
 #: data/missions/intro_exercise.json:story.beats.10.key
 #: data/missions/prologue_01.json:story.beats.16.key
 msgid "1: ARM THE HAND GUNS"
-msgstr "1：解锁手持枪械"
+msgstr "1：解除手持武器保险"
 
 #. mission
 #: data/missions/intro_exercise.json:story.beats.10.note
@@ -29726,7 +29726,7 @@ msgstr "清剿作战：防线"
 #. mission
 #: data/missions/line_cull.json:description
 msgid "A wave is marching on the Sakaigawa line and the guns can't stop that many. Go down into it with SHIDEN flight and help the guns kill two thousand of them before it reaches the trenches. The Laser-class are still in there."
-msgstr "大股BETA 潮正压向境川防线，地面炮火根本挡不住这么多。与紫电小队一同杀入敌阵，赶在敌群冲进战壕前协助炮兵歼灭两千只 BETA。里面依然混有光线级。"
+msgstr "大股 BETA 潮正压向境川防线，炮兵火力无法挡住如此庞大的敌群。与紫电小队一同杀入敌阵，赶在敌群冲进战壕前协助炮兵歼灭两千只 BETA。敌群中依然混有光线级。"
 
 #. mission
 #. Japanese in the game: 序章一「はじめの一歩」
@@ -29910,7 +29910,7 @@ msgstr "转动机体环顾四周：左、右、上、下"
 msgid ""
 "MOUSE: LOOK AROUND\n"
 "left / right turns the machine     up / down: the aim"
-msgstr "MOUSE：环顾四周\n左右移动控制机体转向     上下移动控制瞄准俯仰"
+msgstr "鼠标：环顾四周\n左右移动控制机体转向     上下移动控制瞄准俯仰"
 
 #. mission
 #: data/missions/prologue_01.json:story.beats.2.objective
@@ -29926,7 +29926,7 @@ msgstr "W：步行     A / D：侧步"
 #. mission
 #: data/missions/prologue_01.json:story.beats.2.keys.walk
 msgid "W: WALK TO THE MARKER     A / D: SIDESTEP"
-msgstr "W：步行至标点     A / D：侧步移动"
+msgstr "W：步行至标记点     A / D：侧步移动"
 
 #. mission
 #: data/missions/prologue_01.json:story.beats.2.keys.jump
@@ -29936,7 +29936,7 @@ msgstr "W：步行至标点     A / D：侧步移动"
 #: data/missions/prologue_01.json:story.beats.9.key
 #: data/missions/tutorial_02.json:story.beats.3.keys.jump
 msgid "HOLD C: DOWN ONTO THE LEGS"
-msgstr "按住 C：降落着地"
+msgstr "按住 C：下降着陆"
 
 #. mission
 #: data/missions/prologue_01.json:story.beats.2.keys.noe
@@ -29959,7 +29959,7 @@ msgstr "CAPS LOCK：步行 / 奔跑"
 msgid ""
 "CAPS LOCK: STEADY WALK\n"
 "then W: walk on, past the ground crew"
-msgstr "CAPS LOCK：平稳步行\n然后按 W：向前行进，经过地勤人员"
+msgstr "CAPS LOCK：平稳步行\n再按 W 继续前进，走过地勤人员身旁"
 
 #. mission
 #: data/missions/prologue_01.json:story.beats.3.keys.noe
@@ -29999,7 +29999,7 @@ msgstr "F1：键位说明卡"
 msgid ""
 "F1: THE CONTROLS CARD\n"
 "have a look, then F1 again to put it away"
-msgstr "F1：键位操作卡\n查看完毕后，再按一次 F1 收起"
+msgstr "F1：键位说明卡\n查看完毕后，再按一次 F1 收起"
 
 #. mission
 #: data/missions/prologue_01.json:story.beats.6.key
@@ -30081,7 +30081,7 @@ msgstr "CTRL：退出 NOE——进入跳跃模式，再按 SPACE"
 msgid ""
 "HOLD C: DOWN ONTO THE LEGS\n"
 "take it in the knees"
-msgstr "按住 C：降落着地\n用膝关节缓冲着陆"
+msgstr "按住 C：下降着陆\n用膝关节缓冲着陆"
 
 #. mission
 #: data/missions/prologue_01.json:story.beats.9.keys.walk
@@ -30109,7 +30109,7 @@ msgstr "X：跳跃模式 + 地形辅助"
 msgid ""
 "W A S D: FLY IT LOW TO THE MARKER\n"
 "(X: the assist on, if it's off)"
-msgstr "W A S D：低空飞向标点\n（若辅助关闭，按 X 开启）"
+msgstr "W A S D：低空飞向标记点\n（若辅助关闭，按 X 开启）"
 
 #. mission
 #: data/missions/prologue_01.json:story.beats.10.keys.noe
@@ -30124,7 +30124,7 @@ msgstr "规避机动 - 急冲"
 #. mission
 #: data/missions/prologue_01.json:story.beats.11.key
 msgid "ALT + A / D: HARD DASH"
-msgstr "ALT + A / D：强力急冲"
+msgstr "ALT + A / D：横向急冲"
 
 #. mission
 #: data/missions/prologue_01.json:story.beats.11.keys.any
@@ -30141,14 +30141,14 @@ msgstr "急转喷射"
 #. mission
 #: data/missions/prologue_01.json:story.beats.12.key
 msgid "Q + D  or  A + E: HALF TURN"
-msgstr "Q + D 或 A + E：半转身"
+msgstr "Q + D 或 A + E：原地转向 180 度"
 
 #. mission
 #: data/missions/prologue_01.json:story.beats.12.keys.any
 msgid ""
 "Q + D  (or A + E) TOGETHER: THE PIVOT BURN\n"
 "a half turn on the spot"
-msgstr "同时按 Q + D（或 A + E）：喷射转向\n原地急转 180 度"
+msgstr "同时按 Q + D（或 A + E）：急转喷射\n原地急转 180 度"
 
 #. mission
 #: data/missions/prologue_01.json:story.beats.13.objective
@@ -30160,7 +30160,7 @@ msgstr "NOE 贴地飞行 - 飞往标记点"
 msgid ""
 "W: THROTTLE     MOUSE: STEER     SPACE / C: HEIGHT\n"
 "low: out to the marker in the north"
-msgstr "W：节流阀     MOUSE：转向     SPACE / C：高度\n保持低空：飞向北面标点"
+msgstr "W：加速     鼠标：转向     SPACE / C：高度\n保持低空：飞向北面标记点"
 
 #. mission
 #: data/missions/prologue_01.json:story.beats.14.objective
@@ -30195,19 +30195,19 @@ msgstr "降落至射击线"
 msgid ""
 "S: BRAKE - SLOW RIGHT DOWN OVER THE MARKER\n"
 "(slow enough, it drops into JUMP MODE)"
-msgstr "S：制动——在标点上方彻底减速\n（速度足够低时将自动转入跳跃模式）"
+msgstr "S：制动——在标记点上方彻底减速\n（速度足够低时将自动转入跳跃模式）"
 
 #. mission
 #: data/missions/prologue_01.json:story.beats.15.keys.jump
 msgid ""
 "HOLD C: DOWN ONTO THE LEGS\n"
 "W A S D: over the marker"
-msgstr "按住 C：降落着地\nW A S D：对准标点上方"
+msgstr "按住 C：下降着陆\nW A S D：移至标记点正上方"
 
 #. mission
 #: data/missions/prologue_01.json:story.beats.15.keys.walk
 msgid "W: WALK ONTO THE MARKER"
-msgstr "W：步行至标点"
+msgstr "W：步行至标记点"
 
 #. mission
 #: data/missions/prologue_01.json:story.beats.15.keys.done
@@ -30218,14 +30218,14 @@ msgstr "已就位——原地待命"
 #. mission
 #: data/missions/prologue_01.json:story.beats.16.objective
 msgid "ARM THE WEAPONS"
-msgstr "解锁武器"
+msgstr "解除武器保险"
 
 #. mission
 #: data/missions/prologue_01.json:story.beats.16.keys.safe
 msgid ""
 "1: ARM THE HAND GUNS (TYPE 87)\n"
 "(the HUD says SAFE / ARMED)"
-msgstr "1：解除手持武装保险（87 式）\n（HUD 将在保险 / 待发间切换）"
+msgstr "1：解除 87 式突击炮保险\n（HUD 将在保险 / 待发间切换）"
 
 #. mission
 #: data/missions/prologue_01.json:story.beats.16.keys.armed
@@ -30242,7 +30242,7 @@ msgstr "射击靶标"
 msgid ""
 "LEFT / RIGHT CLICK: FIRE THE TYPE 87s\n"
 "put the reticle on the plywood     (4: the fire selector, AUTO / SEMI / BURST)"
-msgstr "LEFT / RIGHT CLICK：发射 87 式突击炮\n将准星对准木靶     （4：快慢机，全自动 / 单发 / 点射）"
+msgstr "鼠标左键 / 右键：用 87 式突击炮开火\n将准星对准木靶     （按 4 切换全自动 / 单发 / 点射）"
 
 #. mission
 #: data/missions/prologue_01.json:story.beats.18.objective
@@ -30274,14 +30274,14 @@ msgstr "G：切换 36 mm / 120 mm"
 msgid ""
 "G: THE TYPE 87's OTHER MODE - THE 120 mm SLUG\n"
 "six rounds a gun, no reload in the field"
-msgstr "G：切换 87 式副口径——120 mm 独头弹\n每支枪备弹 6 发，野外无法装填"
+msgstr "G：切换至 87 式突击炮的 120 mm 独头弹模式\n每门炮备弹 6 发，战场上无法装填"
 
 #. mission
 #: data/missions/prologue_01.json:story.beats.19.keys.g120
 msgid ""
 "LEFT / RIGHT CLICK: THE 120 mm INTO THE CLUSTER\n"
 "(G again: back to the 36 mm)"
-msgstr "LEFT / RIGHT CLICK：用 120 mm 轰击密集靶群\n（再按 G：切回 36 mm）"
+msgstr "鼠标左键 / 右键：用 120 mm 轰击密集靶群\n（再按 G：切回 36 mm）"
 
 #. mission
 #: data/missions/prologue_01.json:story.beats.20.objective
@@ -30324,7 +30324,7 @@ msgstr "Z：开关光学变焦\n找出 600 米外的兵士级"
 msgid ""
 "LEFT / RIGHT CLICK: SHOOT THE FAR TARGET\n"
 "(mouse wheel: closer)"
-msgstr "左键 / 右键：射击远距离目标\n（鼠标滚轮：拉近倍率）"
+msgstr "左键 / 右键：射击远距离目标\n（鼠标滚轮：提高倍率）"
 
 #. mission
 #: data/missions/seawall.json:description
@@ -30740,7 +30740,7 @@ msgstr "等待萤-1"
 #. mission
 #: data/missions/story_01.json:story.beats.1.objective
 msgid "TAKE OFF - FORM ON HOTARU-1"
-msgstr "起飞 - 向萤-1 编队"
+msgstr "起飞 - 跟随萤-1 编队飞行"
 
 #. mission
 #: data/missions/story_01.json:story.beats.2.objective
@@ -30795,7 +30795,7 @@ msgstr "守住补给站"
 #. mission
 #: data/missions/story_01.json:story.beats.8.key
 msgid "RING UP ROUND THE TANKS - HOLD THEM OFF"
-msgstr "围绕战车编队环防 - 挡住敌群"
+msgstr "围绕油罐布防 - 挡住敌群"
 
 #. mission
 #: data/missions/story_01.json:story.beats.9.objective
@@ -30877,7 +30877,7 @@ msgstr "警报拉响"
 #. mission
 #: data/missions/story_alarm.json:description
 msgid "The klaxon's gone and the class are pilots as of this minute. Abnormal seismic contact has broken the Okuyama line, every wing is going north, and Hotaru Flight is alone at the Kamiyama depot. Follow Captain Kurenai up the valley and get to them."
-msgstr "警报笛声已经拉响，全班学员从这一分钟起正式成为现役卫士。异常地震接触撕裂了奥山防线，各编队悉数北上，而萤小队正孤立无援地困在上山补给库。紧跟红上尉沿山谷北进，赶去接应他们。"
+msgstr "警报笛声已经拉响，全班学员从这一分钟起正式成为现役卫士。异常地震接触撕裂了奥山防线，各编队悉数北上，而萤小队正孤立无援地困在上山补给站。紧跟红上尉沿山谷北进，赶去接应他们。"
 
 #. mission, place name
 #. Japanese in the game: 北
@@ -30889,7 +30889,7 @@ msgstr "北上"
 #. mission
 #: data/missions/story_alarm.json:steps.2
 msgid "THE DEPOT"
-msgstr "补给库"
+msgstr "补给站"
 
 #. mission
 #: data/missions/story_alarm.json:briefing.0.line
@@ -31750,7 +31750,7 @@ msgstr "跳跃姿态：双腿着地站立"
 #. mission
 #: data/missions/tutorial_02.json:story.beats.3.keys.walk
 msgid "W: WALK TO THE MARKER     A / D: STRAFE"
-msgstr "W：步行至标点     A / D：横向平移"
+msgstr "W：步行至标记点     A / D：横向平移"
 
 #. mission
 #: data/missions/tutorial_02.json:story.beats.4.note
@@ -31782,7 +31782,7 @@ msgstr "CTRL：NOE 贴地飞行\n起飞并向萤-1 靠拢编队"
 msgid ""
 "W: THROTTLE     SHIFT: BOOST     MOUSE: STEER\n"
 "Form on Hotaru-1"
-msgstr "W：节流阀     SHIFT：推进     MOUSE：转向\n向萤-1 靠拢编队"
+msgstr "W：加速     SHIFT：推进     鼠标：转向\n向萤-1 靠拢编队"
 
 #. mission
 #: data/missions/tutorial_02.json:story.beats.6.objective
@@ -31826,19 +31826,19 @@ msgstr "朝仓队（粉色）：你的标记在混编队列中"
 msgid ""
 "S: BRAKE - SLOW RIGHT DOWN OVER YOUR MARKER\n"
 "(slow enough, it drops into JUMP MODE)"
-msgstr "S：制动——在你的标点上方彻底减速\n（速度足够低时将自动转入跳跃模式）"
+msgstr "S：制动——在你的标记点上方彻底减速\n（速度足够低时将自动转入跳跃模式）"
 
 #. mission
 #: data/missions/tutorial_02.json:story.beats.9.keys.jump
 msgid ""
 "HOLD C: DOWN ONTO THE LEGS\n"
 "W A S D: over your marker"
-msgstr "按住 C：降落着地\nW A S D：对准你的标点上方"
+msgstr "按住 C：下降着陆\nW A S D：对准你的标记点上方"
 
 #. mission
 #: data/missions/tutorial_02.json:story.beats.9.keys.walk
 msgid "W: WALK ONTO YOUR MARKER"
-msgstr "W：步行至你的标点"
+msgstr "W：步行至你的标记点"
 
 #. mission
 #: data/missions/tutorial_02.json:story.beats.10.objective
@@ -31872,7 +31872,7 @@ msgstr "仅限手持枪械"
 msgid ""
 "A BOARD POPS UP: FIRST TEAM TO TAG IT SCORES\n"
 "LEFT / RIGHT CLICK: FIRE - the balls drop: aim a little high"
-msgstr "靶板弹起：先击中的一队得分\nLEFT / RIGHT CLICK：开火——弹丸有下坠，略微抬高瞄准"
+msgstr "靶板弹起：先击中的一队得分\n鼠标左键 / 右键：开火——弹丸有下坠，略微抬高瞄准"
 
 #. mission
 #: data/missions/tutorial_02.json:story.beats.13.objective
@@ -31924,7 +31924,7 @@ msgstr "听她号令进入 HAF 高空飞行"
 msgid ""
 "MOUSE: TURN WITH HER - HEADING 180\n"
 "SPACE / C: HOLD 600 m"
-msgstr "MOUSE：随她转向——航向 180\nSPACE / C：保持高度 600 m"
+msgstr "鼠标：随她转向——航向 180\nSPACE / C：保持高度 600 m"
 
 #. mission
 #: data/missions/tutorial_02.json:story.beats.15.objective
@@ -31991,7 +31991,7 @@ msgstr "S：制动——在你的机位上方彻底减速\n（速度足够低时
 msgid ""
 "HOLD C: DOWN ONTO THE LEGS\n"
 "W A S D: over your numbered spot"
-msgstr "按住 C：降落着地\nW A S D：对准你的编号机位上方"
+msgstr "按住 C：下降着陆\nW A S D：对准你的编号机位上方"
 
 #. mission
 #: data/missions/tutorial_02.json:story.beats.18.keys.walk
@@ -37878,7 +37878,7 @@ msgstr "就这些。午饭前就能回来。出发吧，我宝贝的驾驶员们
 #. Japanese in the game: それと、ミドリの西、西沢の出口にあるのが上山デポ。この一帯の防衛線の燃料と弾薬は、全部あそこから出てる。今日の担当じゃないけど、もしはぐれたら、あのでかいタンクは味方だって覚えておいて。
 #: data/briefing_lines.json:lines.52.en
 msgid "And west of Midori, at the mouth of the Nishi-sawa, is the Kamiyama depot. All the fuel and ammunition for the sector's defence line comes out of there. It's not our job today, but if you lose the flight, remember: those big tanks are friendly."
-msgstr "绿检查点西边、西泽谷口那里是上山补给库。整条防区的油料弹药都从那儿发。今天不归我们管，但如果跟编队走散了，记住：那些大油罐是友军的。"
+msgstr "绿检查点西边、西泽谷口那里是上山补给站。整条防区的油料弹药都从那儿发。今天不归我们管，但如果跟编队走散了，记住：那些大油罐是友军的。"
 
 #. briefing. Speaker: S1
 #. Japanese in the game: それから緒方、霧島。これは哨戒であって、競争じゃないからね。誰も点数なんか数えてないわよ。
@@ -37890,7 +37890,7 @@ msgstr "还有，绪方、雾岛：这是巡逻，不是比赛。没人给你们
 #. Japanese in the game: なんであんな北にデポがあるか。谷の奥、連隊の前線の奥山線に補給してるから。BETAは谷を上がってくる、昔からね。だから線の砲は全部、谷を向いてる。手前の緑線が最終防衛線で、その後ろは基地だけ。奥山線は一年、一度も抜かれてない。今日の私たちは、その間を見回るだけよ。
 #: data/briefing_lines.json:lines.54.en
 msgid "Why a depot that far north? It feeds the Okuyama line, the regiment's forward line at the head of the valley. BETA come up the valleys, they always have, so that's where its guns face. Back here, the Midori line is the last one: nothing behind it but our base. Nothing's got through Okuyama all year. Today we just patrol in between."
-msgstr "为什么要把补给库建在那么靠北的地方？它供应着谷顶的团级前沿阵地——奥山防线。BETA 一向顺着山谷打上来，所以火炮全朝那边架着。后面这条绿防线是最后一道，再往后就是基地了。一整年都没放过一只越过奥山，今天我们只在中间巡逻。"
+msgstr "为什么要把补给站建在那么靠北的地方？它供应着谷顶的团级前沿阵地——奥山防线。BETA 一向顺着山谷打上来，所以火炮全朝那边架着。后面这条绿防线是最后一道，再往后就是基地了。一整年都没放过一只越过奥山，今天我们只在中间巡逻。"
 
 #. briefing
 #. Japanese in the game: まずは——新しい仲間を紹介するわ。
@@ -39170,7 +39170,7 @@ msgstr "基地所有机队都在集结北上，从现在起也包括你们。已
 #. Japanese in the game: 蛍小隊は開始時に哨戒に出ていて、上山補給廠に孤立している。立花中尉と、お前たちより少し先に卒業しただけの候補生七名だ。救援が向かうと伝えてある。それが我々だ。
 #: data/briefing_lines.json:lines.266.en
 msgid "Hotaru Flight was out on patrol when it began, and now it's alone at the Kamiyama depot: Lieutenant Tachibana and seven cadets who graduated only just ahead of you. They've been told that relief is coming. That's us."
-msgstr "事发时萤小队正在外巡逻，现在孤立无援地困在上山补给库：立花中尉带着七名刚比你们早一步毕业的学员。上面告诉他们援军正在赶去——那就是我们。"
+msgstr "事发时萤小队正在外巡逻，现在孤立无援地困在上山补给站：立花中尉带着七名刚比你们早一步毕业的学员。上面告诉他们援军正在赶去——那就是我们。"
 
 #. briefing
 #. Japanese in the game: 進路は谷の東側を北上。途中のBETA群は突破する。レーザー級の報告はないが、それは何の保証にもならん。私が地表へと言ったら、その瞬間に降りろ。
@@ -41780,13 +41780,13 @@ msgstr "BETA 群已肃清，无损。"
 #. Japanese in the game: 第二の震動反応。中村は突破された。大規模な群れが西へ、奥川を遡って上山デポに向かっている。要撃級を含む。最寄りは貴隊だけだ。第三大隊の到着まで、デポを守れ。
 #: data/radio_lines.json:lines.st_cp_contact2.en
 msgid "Second seismic contact. Nakamura is overrun: a large group heading west, up the Oku-gawa for the Kamiyama depot, Grappler-class among them. You're the only unit near. Hold the depot until 3rd Battalion arrives."
-msgstr "第二处震动反应。中村失守：一大股敌群正沿奥川向西逼近上山补给库，其中混有要击级。你们是附近唯一部队，守住补给库直到第 3 大队抵达。"
+msgstr "第二处震动反应。中村失守：一大股敌群正沿奥川向西逼近上山补给站，其中混有要击级。你们是附近唯一部队，守住补给站直到第 3 大队抵达。"
 
 #. radio. Speaker: S1
 #. Japanese in the game: …了解。デポへ向かう。
 #: data/radio_lines.json:lines.st_s1_look.en
 msgid "...Copy. Moving to the depot."
-msgstr "……收到，正向补给库移动。"
+msgstr "……收到，正向补给站移动。"
 
 #. radio. Speaker: S1
 #. Japanese in the game: 私に続いて。低く飛んで。
@@ -41870,7 +41870,7 @@ msgstr "要击级？我只在教材照片上见过！"
 #. Japanese in the game: さっきはよくやったわ、全員。…でも、おしゃべりはここまで。デポが見えた。
 #: data/radio_lines.json:lines.st_bt_b_11.en
 msgid "Good work back there, all of you. ...But that's enough chatter. Depot in sight."
-msgstr "刚才干得漂亮，各位。……闲话到此为止，看见补给库了。"
+msgstr "刚才干得漂亮，各位。……闲话到此为止，看见补给站了。"
 
 #. radio. Speaker: S6
 #. Japanese in the game: なに、あれ…でかい…でかすぎる！
@@ -42050,7 +42050,7 @@ msgstr "好耶！放倒一只！这只要击级归绪方了！"
 #. Japanese in the game: 久世だ。撤退は認めん。デポを守れ。
 #: data/radio_lines.json:lines.st_hq_deny1.en
 msgid "Colonel Kuze. Withdrawal denied. Hold the depot."
-msgstr "我是久世上校。驳回撤退请求。死守补给库。"
+msgstr "我是久世上校。驳回撤退请求。死守补给站。"
 
 #. radio. Speaker: S7
 #. Japanese in the game: 当たった…！い、いや、大丈夫、まだ動ける！
@@ -42074,7 +42074,7 @@ msgstr "第二群压上来了！我的队员都是刚出校门的学员，这是
 #. Japanese in the game: 懸念は聞いた。却下だ。第三大隊は他で手一杯だ。デポで食い止めろ。
 #: data/radio_lines.json:lines.st_hq_deny2.en
 msgid "Your concern is noted. Denied. Third Battalion is committed elsewhere. Hold them at the depot."
-msgstr "你的担忧已记录。驳回。第 3 大队已被牵制在别处，就在补给库拦住它们。"
+msgstr "你的担忧已记录。驳回。第 3 大队已被牵制在别处，就在补给站拦住它们。"
 
 #. radio. Speaker: S3
 #. Japanese in the game: また一匹！…もう一匹！どんどん来いよ！
@@ -42122,13 +42122,13 @@ msgstr "……喂。它们到底……还有多少啊……？"
 #. Japanese in the game: 大佐、緒方が戦死しました！デポはもう落ちています！地図の上の五分のために、残りの子たちまで食わせるつもりはありません！
 #: data/radio_lines.json:lines.st_s1_req4.en
 msgid "Colonel, Ogata is dead! The depot is gone! I will not feed them the rest of my people for five more minutes on a map!"
-msgstr "上校，绪方阵亡了！补给库已经没了！我绝不会为了地图上多撑五分钟，把剩下的队员全送进它们嘴里！"
+msgstr "上校，绪方阵亡了！补给站已经没了！我绝不会为了地图上多撑五分钟，把剩下的队员全送进它们嘴里！"
 
 #. radio. Speaker: HQ
 #. Japanese in the game: 撤退すれば軍法会議だ、中尉。デポを死守しろ。命令だ。
 #: data/radio_lines.json:lines.st_hq_order.en
 msgid "Withdraw, and I will see you court-martialled, Lieutenant. Hold the depot. That is an order."
-msgstr "你敢撤退，我就送你上军事法庭，中尉。死守补给库，这是命令。"
+msgstr "你敢撤退，我就送你上军事法庭，中尉。死守补给站，这是命令。"
 
 #. radio. Speaker: S1
 #. Japanese in the game: 撤退する。私の権限で。責任はすべて私が取る。
@@ -42434,7 +42434,7 @@ msgstr "……中尉已经死了。是她违抗你的命令，把我们带出来
 #. Japanese in the game: 凛…推進剤が漏れてる。デポで…撃たれた時に…もう、どうでもいいけど。
 #: data/radio_lines.json:lines.st_s2_leak.en
 msgid "Rin... I'm leaking propellant. Back at the depot... when I got hit... it doesn't matter now."
-msgstr "凛……我的推进剂在漏。刚才在补给库……中弹那会儿……现在说这些也没用了。"
+msgstr "凛……我的推进剂在漏。刚才在补给站……中弹那会儿……现在说这些也没用了。"
 
 #. radio. Speaker: S5
 #. Japanese in the game: 残りは？
@@ -43210,7 +43210,7 @@ msgstr "……那这顿饭你来请吧，雾岛。请我们大家。"
 #. Japanese in the game: あのデポが落ちれば、区域の防衛線全体が干上がる。朝までに、上山から川までの砲が全部黙る。救援は北山で編成中だ。それまで守れ。久世、以上。
 #: data/radio_lines.json:lines.st_hq_starve.en
 msgid "If that depot falls, the whole sector line starves. Every gun from Kamiyama to the river runs dry by morning. Relief is forming at Kitayama. Hold until it arrives. Kuze out."
-msgstr "一旦补给库失守，整条战区防线都会断粮断弹。天亮前从上山到河边所有火炮都会哑火。北山正在集结增援，死守到援军抵达。久世完毕。"
+msgstr "一旦补给站失守，整条战区防线都会断粮断弹。天亮前从上山到河边所有火炮都会哑火。北山正在集结增援，死守到援军抵达。久世完毕。"
 
 #. radio. Speaker: ME
 #. Japanese in the game: 森下さん。降りる時は一緒です。全員で。
@@ -43222,7 +43222,7 @@ msgstr "森下，我们一起降落，一个不少。"
 #. Japanese in the game: ホタル、こちら上山デポ。…八機？司令部が寄越したのは訓練明けの八機か。こっちは兵六十、砲四門、燃料八百万リットルだ。好きな所に降りてくれ。
 #: data/radio_lines.json:lines.st_dp_hello.en
 msgid "Hotaru, Kamiyama depot. ...Eight? HQ sent us eight trainees. We've got sixty men, four guns and eight million litres of fuel. Set down anywhere you like."
-msgstr "萤小队，这里是上山补给库。……八台？司令部居然派了八个学员来。我们这儿有六十号人、四门炮和八百万升燃料。你们爱落哪儿落哪儿吧。"
+msgstr "萤小队，这里是上山补给站。……八台？司令部居然派了八个学员来。我们这儿有六十号人、四门炮和八百万升燃料。你们爱落哪儿落哪儿吧。"
 
 #. radio. Speaker: DP
 #. Japanese in the game: それと…撃ち合いはタンク群から離してくれ。あそこに火が入ったら、明日の心配をする奴は一人も残らん。
@@ -43240,7 +43240,7 @@ msgstr "……四面全是开阔地。中尉，八台机体根本顾不过来。
 #. Japanese in the game: デポ全砲、撃て！撃てぇっ！
 #: data/radio_lines.json:lines.st_dp_guns.en
 msgid "All depot guns, fire! FIRE!"
-msgstr "补给库所有火炮，开火！开火！"
+msgstr "补给站所有火炮，开火！开火！"
 
 #. radio. Speaker: DP
 #. Japanese in the game: 北の倉庫区画に入られた！だんやくこが——誰か、だんやくこを！
@@ -43252,7 +43252,7 @@ msgstr "它们冲进北院了！弹药堆——快掩护弹药堆！"
 #. Japanese in the game: タンク群に入られた！燃料が漏れてる——もう止められん！誰か聞いてるか、ここは持たない、司令部に——
 #: data/radio_lines.json:lines.st_dp_last.en
 msgid "They're in the tank farm! Fuel's everywhere— we can't stop it! Anyone hearing this, the depot's gone, tell HQ—"
-msgstr "它们进储油区了！满地都是油——拦不住了！谁听见了就告诉司令部，补给库完了——"
+msgstr "它们进储油区了！满地都是油——拦不住了！谁听见了就告诉司令部，补给站完了——"
 
 #. radio. Speaker: ME
 #. Japanese in the game: まだだ…まだ持たせる！兄貴…中尉…俺は、最後まで——
@@ -43282,7 +43282,7 @@ msgstr "萤小队，请回答。……萤-4，请回答。"
 #. Japanese in the game: CP、紅だ。上山上空。…デポは消えた。何も残っていない。応答信号もない。
 #: data/radio_lines.json:lines.st_ku_depot.en
 msgid "CP, Kurenai. Over Kamiyama. ...The depot's gone. There's nothing left down there. No transponders."
-msgstr "指挥所，这里是红。已抵达上山上空。……补给库没了，下面什么都不剩。无应答机信号。"
+msgstr "指挥所，这里是红。已抵达上山上空。……补给站没了，下面什么都不剩。无应答机信号。"
 
 #. radio. Speaker: KU
 #. Japanese in the game: …遅すぎた。
@@ -43410,7 +43410,7 @@ msgstr "萤小队，北山正处于激光封锁下，北面山脊有光线级。
 #. Japanese in the game: 立花！小隊を反転させ、デポに戻れ。直接命令だ！ホタル1、聞こえているのか！
 #: data/radio_lines.json:lines.st_hq_return.en
 msgid "Tachibana! Turn your flight around and get back to that depot. That is a direct order! Hotaru-1, do you copy?!"
-msgstr "立花！立刻带队掉头返回补给库！这是直接命令！萤-1，收到请回答？！"
+msgstr "立花！立刻带队掉头返回补给站！这是直接命令！萤-1，收到请回答？！"
 
 #. radio. Speaker: S1
 #. Japanese in the game: ホタル各機、高度六百まで上昇！今すぐ！六百からHAFで、谷を塞がれる前に全速で帰るわよ！
@@ -43428,7 +43428,7 @@ msgstr "要击级！全员切换跳跃模式！离地浮空别落下！别让战
 #. Japanese in the game: …緒方。…タンクファームが燃えてる。もう、守るデポなんて残ってない。
 #: data/radio_lines.json:lines.st_s1_broken.en
 msgid "...Ogata. ...The tank farm's burning. There's no depot left to hold."
-msgstr "……绪方。……油罐区烧起来了，已经没有补给库可守了。"
+msgstr "……绪方。……油罐区烧起来了，已经没有补给站可守了。"
 
 #. radio. Speaker: S7
 #. Japanese in the game: 上がらない…！跳躍ユニットが点かない…！動け、動けよ…！
@@ -44091,7 +44091,7 @@ msgstr "频道里还有人吗？还有人吗？！……喂！"
 #. Japanese in the game: こちら上山デポ、どの部隊でもいい！東の鉄条網に支援を！今すぐだ！
 #: data/radio_lines.json:lines.an_cmd_east.en
 msgid "Kamiyama depot to any unit, anyone! Support on the east wire! NOW!"
-msgstr "上山补给库呼叫任意单位！东侧铁丝网请求支援！立刻！"
+msgstr "上山补给站呼叫任意单位！东侧铁丝网请求支援！立刻！"
 
 #. radio. Speaker: N4
 #. Japanese in the game: 鉄条網を破られた！着剣！一歩も退くな、ここで止めろぉ！
@@ -53709,7 +53709,7 @@ msgstr "谢谢你们，TSF！拜拜！……等我长大了，我也要开这个
 #. Japanese in the game: 発進を許可する。前線まで十三キロ、NOEで行け。推進剤を無駄にするな。
 #: data/radio_lines_sortie.json:lines.st_sj_cp_launch_pad.en
 msgid "You're cleared to launch. It's thirteen kilometres to the line and NOE all the way, so don't waste your propellant."
-msgstr "准许起飞。距防线十三公里，全程 NOE，别浪费推进剂。"
+msgstr "准许起飞。距防线十三公里，全程贴地飞行，注意节省推进剂。"
 
 #. radio. Speaker: 01
 #. Japanese in the game: 全機、私に続け。低く、速く。レーザーの射線に入るな。
@@ -54297,7 +54297,7 @@ msgstr "我们做到了……我们真的做到了……？"
 #. Japanese in the game: 爆撃機、進入開始。安全線の南まで後退せよ。巻き込まれるな。
 #: data/radio_lines_sortie.json:lines.st_sj_cp_bombers.en
 msgid "The bombers are starting their run. Fall back south of the safe line, and don't get caught in the strike."
-msgstr "轰炸机开始进入投弹航线。退回安全线以南，别被炸进去了。"
+msgstr "轰炸机已进入投弹航线。立即撤至安全线以南，避开轰炸区域。"
 
 #. radio. Speaker: 01
 #. Japanese in the game: 全機、離脱！南へ、全速！
@@ -54603,7 +54603,7 @@ msgstr "撤离点暴露了！安全线上出现 BETA！改飞备用撤离点！�
 #. Japanese in the game: 発進を許可する。前線まで長い距離だ、NOEで行け。推進剤を無駄にするな。
 #: data/radio_lines_sortie.json:lines.st_sj_cp_launch_pad_g.en
 msgid "You're cleared to launch. It's a long way to the line and NOE all the way, so don't waste your propellant."
-msgstr "准许起飞。离防线还有很长一段路，全程 NOE，别浪费推进剂。"
+msgstr "准许起飞。距防线还很远，全程贴地飞行，注意节省推进剂。"
 
 #. radio. Speaker: 03
 #. Japanese in the game: こんな距離を這って行くのかよ…着く前に燃料切れになるって。
@@ -57175,7 +57175,7 @@ msgstr "干得好，萤小队。解散！明天就是动真格的了。"
 #. Japanese in the game: 高度六百まで上昇、反転して針路一八〇、南へ。HAFで帰投する！
 #: data/radio_lines_tutorial.json:lines.tu2_s1_haf_order.en
 msgid "Climb to six hundred, come about to heading one-eight-zero, south, and go HAF. We're going home!"
-msgstr "爬升至六百米，转向航向一八零正南，切入 HAF。我们回家！"
+msgstr "爬升至六百米，转向正南，航向一八零，切换至 HAF 高空飞行。我们回家！"
 
 #. radio. Speaker: S6
 #. Japanese in the game: ろ、六百！？ レーザー級に撃ち落とされますよ！？
@@ -72308,7 +72308,7 @@ msgid ""
 "All eight names are on the wall in the Hall of Heroes. This notice makes no finding on the order or on the withdrawal.\n"
 "\n"
 "They were young and they were frightened, and they stayed together."
-msgstr "萤小队又称「萤火虫」，由立花彩音中尉和她所带教导小队的七名学员组成。立花中尉时年 25 岁，调任教官前曾在九州参战。学员们只有十八九岁。\n\n在一次记录为例行巡逻的任务中，久世上校命令萤小队在没有其他战术机增援的情况下坚守上山补给库。阵地失守，补给库被毁。立花中尉违抗原令，率学员撤离，随后遭光线级射杀。余下的学员沿西泽而上，在一处农舍作了最后的抵抗。增援编队赶到时，未发现幸存者。\n\n八人的名字都已刻在英灵殿的纪念墙上。本公告不对该命令及撤离决定作出评判。\n\n他们还很年轻，也很害怕。直到最后，他们都在一起。"
+msgstr "萤小队又称「萤火虫」，由立花彩音中尉和她所带教导小队的七名学员组成。立花中尉时年 25 岁，调任教官前曾在九州参战。学员们只有十八九岁。\n\n在一次记录为例行巡逻的任务中，久世上校命令萤小队在没有其他战术机增援的情况下坚守上山补给站。阵地失守，补给站被毁。立花中尉违抗原令，率学员撤离，随后遭光线级射杀。余下的学员沿西泽而上，在一处农舍作了最后的抵抗。增援编队赶到时，未发现幸存者。\n\n八人的名字都已刻在英灵殿的纪念墙上。本公告不对该命令及撤离决定作出评判。\n\n他们还很年轻，也很害怕。直到最后，他们都在一起。"
 
 #. archive
 #: data/terminal_lore.json:entries.23.caption
@@ -72401,7 +72401,7 @@ msgid ""
 "The record shows that Colonel Kuze ordered Hotaru Flight, under First Lieutenant Ayane Tachibana, to hold the Kamiyama depot during its final patrol, without accompanying TSF support. Lieutenant Tachibana withdrew the flight after the position was overrun. Everyone in the flight was killed before the relief wing reached the Nishi-sawa.\n"
 "\n"
 "This file makes no finding beyond that. Any review of command decisions is held at a higher access level than this terminal. The original logs, voice recordings and telemetry are to be kept as they are."
-msgstr "久世诚一郎上校在战区司令部指挥北山战区的作战行动。他决定战术机与地面部队的部署，负责各补给库、运输路线及战区防御计划。\n\n档案显示，久世上校曾命令立花彩音中尉率领的萤小队在最后一次巡逻中坚守上山补给库，当时没有其他战术机随队支援。阵地失守后，立花中尉率队撤离。增援编队抵达西泽前，萤小队全员阵亡。\n\n本档案不作进一步评判。查阅有关指挥决策的审查资料需要更高权限，本终端无权访问。原始日志、语音录音和遥测数据须原样保存。"
+msgstr "久世诚一郎上校在战区司令部指挥北山战区的作战行动。他决定战术机与地面部队的部署，负责各补给库、运输路线及战区防御计划。\n\n档案显示，久世上校曾命令立花彩音中尉率领的萤小队在最后一次巡逻中坚守上山补给站，当时没有其他战术机随队支援。阵地失守后，立花中尉率队撤离。增援编队抵达西泽前，萤小队全员阵亡。\n\n本档案不作进一步评判。查阅有关指挥决策的审查资料需要更高权限，本终端无权访问。原始日志、语音录音和遥测数据须原样保存。"
 
 #. street voices
 #. Japanese in the game: 女性と子供が先だ！女性と子供から、岸壁へ進め！
@@ -72872,3 +72872,331 @@ msgstr "制式配发"
 #, c-format
 msgid "%d objects"
 msgstr "%d 个项目"
+
+#. Supplemental display line
+msgid "FOUR PAINT HITS AND A MACHINE IS OUT"
+msgstr "被彩弹命中四次即判出局"
+
+#. Supplemental display line
+msgid "LEFT / RIGHT CLICK: FIRE - the balls drop: aim a little high"
+msgstr "鼠标左键 / 右键：开火——弹丸有下坠，略微抬高瞄准"
+
+#. Supplemental display line
+msgid "Use the houses for cover"
+msgstr "利用房屋作掩体"
+
+#. Supplemental display line
+msgid "MOUSE: LOOK AROUND"
+msgstr "鼠标：环顾四周"
+
+#. Supplemental display line
+msgid "left / right turns the machine     up / down: the aim"
+msgstr "左右移动控制机体转向     上下移动控制瞄准俯仰"
+
+#. Supplemental display line
+msgid "CAPS LOCK: STEADY WALK"
+msgstr "CAPS LOCK：平稳步行"
+
+#. Supplemental display line
+msgid "then W: walk on, past the ground crew"
+msgstr "再按 W 继续前进，走过地勤人员身旁"
+
+#. Supplemental display line
+msgid "CAPS LOCK: BACK TO THE RUN"
+msgstr "CAPS LOCK：恢复奔跑"
+
+#. Supplemental display line
+msgid "HOLD SHIFT + W: SKIM ALONG THE GROUND"
+msgstr "按住 SHIFT + W：贴地滑行"
+
+#. Supplemental display line
+msgid "F1: THE CONTROLS CARD"
+msgstr "F1：键位说明卡"
+
+#. Supplemental display line
+msgid "have a look, then F1 again to put it away"
+msgstr "查看完毕后，再按一次 F1 收起"
+
+#. Supplemental display line
+msgid "SPACE: JUMP (once)"
+msgstr "SPACE：跳跃（单次）"
+
+#. Supplemental display line
+msgid "on the legs alone"
+msgstr "仅靠双足发力"
+
+#. Supplemental display line
+msgid "SPACE, SPACE: JUMP MODE"
+msgstr "SPACE、SPACE：跳跃模式"
+
+#. Supplemental display line
+msgid "(again at the top of the jump)     or   X: JUMP MODE + TERRAIN ASSIST"
+msgstr "（起跳至最高点时再按一次）     或   X：跳跃模式 + 地形辅助"
+
+#. Supplemental display line
+msgid "JUMP MODE - HOLD IT THERE"
+msgstr "跳跃模式——保持悬停"
+
+#. Supplemental display line
+msgid "SPACE: up     C: down     W A S D: move"
+msgstr "SPACE：上升     C：下降     W A S D：移动"
+
+#. Supplemental display line
+msgid "take it in the knees"
+msgstr "用膝关节缓冲着陆"
+
+#. Supplemental display line
+msgid "W A S D: FLY IT LOW TO THE MARKER"
+msgstr "W A S D：低空飞向标记点"
+
+#. Supplemental display line
+msgid "(X: the assist on, if it's off)"
+msgstr "（若辅助关闭，按 X 开启）"
+
+#. Supplemental display line
+msgid "ALT + A or D: HARD DASH SIDEWAYS"
+msgstr "ALT + A 或 D：横向急冲"
+
+#. Supplemental display line
+msgid "(a skim of ~150 m, then a hard plant)"
+msgstr "（贴地滑行约 150 m 后急停落地）"
+
+#. Supplemental display line
+msgid "Q + D  (or A + E) TOGETHER: THE PIVOT BURN"
+msgstr "同时按 Q + D（或 A + E）：急转喷射"
+
+#. Supplemental display line
+msgid "a half turn on the spot"
+msgstr "原地急转 180 度"
+
+#. Supplemental display line
+msgid "W: THROTTLE     MOUSE: STEER     SPACE / C: HEIGHT"
+msgstr "W：加速     鼠标：转向     SPACE / C：高度"
+
+#. Supplemental display line
+msgid "low: out to the marker in the north"
+msgstr "保持低空：飞向北面标记点"
+
+#. Supplemental display line
+msgid "BACK TO THE RANGE: LOW AND FAST"
+msgstr "返回靶场：低空高速"
+
+#. Supplemental display line
+msgid "S: slow down as you get there"
+msgstr "S：接近目标区时减速"
+
+#. Supplemental display line
+msgid "S: BRAKE - SLOW RIGHT DOWN OVER THE MARKER"
+msgstr "S：制动——在标记点上方彻底减速"
+
+#. Supplemental display line
+msgid "(slow enough, it drops into JUMP MODE)"
+msgstr "（速度足够低时将自动转入跳跃模式）"
+
+#. Supplemental display line
+msgid "W A S D: over the marker"
+msgstr "W A S D：移至标记点正上方"
+
+#. Supplemental display line
+msgid "1: ARM THE HAND GUNS (TYPE 87)"
+msgstr "1：解除 87 式突击炮保险"
+
+#. Supplemental display line
+msgid "(the HUD says SAFE / ARMED)"
+msgstr "（HUD 将在保险 / 待发间切换）"
+
+#. Supplemental display line
+msgid "LEFT / RIGHT CLICK: FIRE THE TYPE 87s"
+msgstr "鼠标左键 / 右键：用 87 式突击炮开火"
+
+#. Supplemental display line
+msgid "put the reticle on the plywood     (4: the fire selector, AUTO / SEMI / BURST)"
+msgstr "将准星对准木靶     （按 4 切换全自动 / 单发 / 点射）"
+
+#. Supplemental display line
+msgid "G: THE TYPE 87's OTHER MODE - THE 120 mm SLUG"
+msgstr "G：切换至 87 式突击炮的 120 mm 独头弹模式"
+
+#. Supplemental display line
+msgid "six rounds a gun, no reload in the field"
+msgstr "每门炮备弹 6 发，战场上无法装填"
+
+#. Supplemental display line
+msgid "LEFT / RIGHT CLICK: THE 120 mm INTO THE CLUSTER"
+msgstr "鼠标左键 / 右键：用 120 mm 轰击密集靶群"
+
+#. Supplemental display line
+msgid "(G again: back to the 36 mm)"
+msgstr "（再按 G：切回 36 mm）"
+
+#. Supplemental display line
+msgid "THE POSITIONS (later): GUN SWEEPER, HEAVY SWEEPER, STORM VANGUARD"
+msgstr "战术定位（后续解锁）：火力扫荡、重装扫荡、强袭先锋"
+
+#. Supplemental display line
+msgid "YOURS: TYPE 87 x2"
+msgstr "你的配置：87 式突击炮 x2"
+
+#. Supplemental display line
+msgid "MELEE (the knife, 5): NOT FOR CADETS"
+msgstr "近战武器（格斗刀，5）：学员禁用"
+
+#. Supplemental display line
+msgid "Z: OPTICAL ZOOM ON / OFF"
+msgstr "Z：开关光学变焦"
+
+#. Supplemental display line
+msgid "find the Soldier-class 600 m out"
+msgstr "找出 600 米外的兵士级"
+
+#. Supplemental display line
+msgid "LEFT / RIGHT CLICK: SHOOT THE FAR TARGET"
+msgstr "左键 / 右键：射击远距离目标"
+
+#. Supplemental display line
+msgid "(mouse wheel: closer)"
+msgstr "（鼠标滚轮：提高倍率）"
+
+#. Supplemental display line
+msgid "HOTARU 01-07"
+msgstr "萤-01～07"
+
+#. Supplemental display line
+msgid "FORMATION LOCK ON"
+msgstr "编队锁定开启"
+
+#. Supplemental display line
+msgid "CIVILIANS EVACUATED"
+msgstr "平民已于上周"
+
+#. Supplemental display line
+msgid "LAST WEEK"
+msgstr "全部撤离"
+
+#. Supplemental display line
+msgid "FUEL AND AMMUNITION"
+msgstr "负责补给该战区防线的"
+
+#. Supplemental display line
+msgid "FOR THE SECTOR LINE"
+msgstr "燃料与弹药"
+
+#. Supplemental display line
+msgid "SUPPLIES THE"
+msgstr "负责补给"
+
+#. Supplemental display line
+msgid "FORWARD LINE"
+msgstr "前沿防线"
+
+#. Supplemental display line
+msgid "NOTHING BEHIND IT"
+msgstr "其后方已无屏障"
+
+#. Supplemental display line
+msgid "BUT THE BASE"
+msgstr "直通基地"
+
+#. Supplemental display line
+msgid "LASER-CLASS: NONE REPORTED"
+msgstr "光线级：暂无目击报告"
+
+#. Supplemental display line
+msgid "IF BETA APPEAR: HOTARU-1'S ORDERS"
+msgstr "若出现 BETA：听从萤-1 命令"
+
+#. Supplemental display line
+msgid "TANK-CLASS: SMALL, IN NUMBERS"
+msgstr "战车级：体型小、数量多"
+
+#. Supplemental display line
+msgid "LATCHED ON? SHAKE THEM OFF"
+msgstr "被攀附？立刻甩脱"
+
+#. Supplemental display line
+msgid "PROPELLANT: NO HOVERING"
+msgstr "推进剂有限：严禁悬停"
+
+#. Supplemental display line
+msgid "FOR THE SCENERY"
+msgstr "观光看风景"
+
+#. Supplemental display line
+msgid "W: WALK     A / D: STRAFE"
+msgstr "W：步行     A / D：横向平移"
+
+#. Supplemental display line
+msgid "Follow Hotaru-3 out of the hangar - fall in on the pad"
+msgstr "跟随萤-3 走出机库——在停机坪列队"
+
+#. Supplemental display line
+msgid "or   X: JUMP MODE + TERRAIN ASSIST"
+msgstr "或   X：跳跃模式 + 地形辅助"
+
+#. Supplemental display line
+msgid "Take off and form on Hotaru-1"
+msgstr "起飞并向萤-1 靠拢编队"
+
+#. Supplemental display line
+msgid "W: THROTTLE     SHIFT: BOOST     MOUSE: STEER"
+msgstr "W：加速     SHIFT：推进     鼠标：转向"
+
+#. Supplemental display line
+msgid "Form on Hotaru-1"
+msgstr "向萤-1 靠拢编队"
+
+#. Supplemental display line
+msgid "The flight's leaving - after Hotaru-1"
+msgstr "小队要出发了——跟上萤-1"
+
+#. Supplemental display line
+msgid "S: BRAKE - SLOW RIGHT DOWN OVER YOUR MARKER"
+msgstr "S：制动——在你的标记点上方彻底减速"
+
+#. Supplemental display line
+msgid "W A S D: over your marker"
+msgstr "W A S D：对准你的标记点上方"
+
+#. Supplemental display line
+msgid "TEAM ASAKURA (PINK)"
+msgstr "朝仓队（粉色）"
+
+#. Supplemental display line
+msgid "stand by: a minute on the clock, first team to tag a board scores"
+msgstr "做好准备：限时一分钟，率先击中靶板的队伍得分"
+
+#. Supplemental display line
+msgid "A BOARD POPS UP: FIRST TEAM TO TAG IT SCORES"
+msgstr "靶板弹起：先击中的一队得分"
+
+#. Supplemental display line
+msgid "SPACE: CLIMB TO 600 m"
+msgstr "SPACE：爬升至 600 m"
+
+#. Supplemental display line
+msgid "Stay on Hotaru-1's wing"
+msgstr "紧跟萤-1 翼侧"
+
+#. Supplemental display line
+msgid "MOUSE: TURN WITH HER - HEADING 180"
+msgstr "鼠标：随她转向——航向 180"
+
+#. Supplemental display line
+msgid "SPACE / C: HOLD 600 m"
+msgstr "SPACE / C：保持高度 600 m"
+
+#. Supplemental display line
+msgid "U: HIGH ALTITUDE FLIGHT"
+msgstr "U：HAF 高空飞行"
+
+#. Supplemental display line
+msgid "(above 300 m: SPACE to climb)"
+msgstr "（高度高于 300 m：按 SPACE 爬升）"
+
+#. Supplemental display line
+msgid "S: BRAKE - SLOW RIGHT DOWN OVER YOUR SPOT"
+msgstr "S：制动——在你的机位上方彻底减速"
+
+#. Supplemental display line
+msgid "W A S D: over your numbered spot"
+msgstr "W A S D：对准你的编号机位上方"

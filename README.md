@@ -2,7 +2,9 @@
 
 **[下载最新版语言包](https://github.com/XueRongHua123/NDIV-zh-CN/releases/latest)** · [历史版本](https://github.com/XueRongHua123/NDIV-zh-CN/releases) · [反馈翻译问题](https://github.com/XueRongHua123/NDIV-zh-CN/issues)
 
-当前版本 **v0.26.3**，适配游戏 **0.7.7-alpha**。使用游戏官方支持的 PO 语言包，翻译界面、字幕和基地电脑档案。语音不变，无需安装器或额外字体。
+当前版本 **v0.26.4**，适配游戏 **0.7.7-alpha**。使用游戏官方支持的 PO 语言包，翻译界面、字幕和基地电脑档案。语音不变，无需安装器或额外字体。
+
+本版修订 69 条译文，并为序章、演习教学卡和第三关简报补充 82 条单行译文。部分无线电呼号、动态任务指令和结算文字仍可能显示英文。
 
 ## 安装与更新
 
@@ -28,6 +30,8 @@
 反馈时请附上游戏版本、语言包版本、出现位置和截图，方便定位文本。
 
 ## English
+
+Version **v0.26.4** for **0.7.7-alpha** revises 69 translations and adds 82 individual lines for tutorial prompts and briefings. Some radio callsigns, dynamic objectives and debriefing text may still appear in English.
 
 Unofficial Simplified Chinese translation for **Never Die in Vain**. Download the **NDIV_CN** ZIP from the [latest release](https://github.com/XueRongHua123/NDIV-zh-CN/releases/latest), extract `zh_CN.po` into `user-dropbox` next to `NDIV.exe`, then select Chinese in **Settings → Gameplay → Language**. The base game is required. Voice audio is unchanged.
 
