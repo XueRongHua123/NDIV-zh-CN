@@ -2,9 +2,9 @@
 
 **[下载最新版语言包](https://github.com/XueRongHua123/NDIV-zh-CN/releases/latest)** · [历史版本](https://github.com/XueRongHua123/NDIV-zh-CN/releases) · [反馈翻译问题](https://github.com/XueRongHua123/NDIV-zh-CN/issues)
 
-当前版本 **v0.26.4**，适配游戏 **0.7.7-alpha**。使用游戏官方支持的 PO 语言包，翻译界面、字幕和基地电脑档案。语音不变，无需安装器或额外字体。
+当前版本 **v0.27.0**，适配游戏 **0.7.8-alpha**。使用游戏官方支持的 PO 语言包，翻译界面、字幕和基地电脑档案。语音不变，无需安装器或额外字体。
 
-本版修订 69 条译文，并为序章、演习教学卡和第三关简报补充 82 条单行译文。部分无线电呼号、动态任务指令和结算文字仍可能显示英文。
+适配新版战役、四名卫士的独立档案、机库分区涂装和联机设置。修正作战简报、无线电、武器操作及教程提示，补充试玩任务标题和分行显示文本。
 
 ## 安装与更新
 
@@ -23,7 +23,7 @@
 
 ## 汉化范围
 
-官方模板共 12,704 条，已全部填写。其中 368 条保留原文，包括按键、呼号和技术标识。主菜单标题美术字与部分动态文字仍可能显示英文。
+官方模板共 13,019 条，另补充 122 条显示文本。主菜单标题美术字和部分动态拼接文字仍可能显示英文。
 
 随机个人呼号优先保留英文（如 DOGE、ACE），剧情代号、队名和固定战术呼号使用中文（如篝、鹰小队、紫电-1）。部分界面与呼号共用词条，因此 RADAR、SEMI 等标签也可能显示英文。
 
@@ -31,7 +31,7 @@
 
 ## English
 
-Version **v0.26.4** for **0.7.7-alpha** revises 69 translations and adds 82 individual lines for tutorial prompts and briefings. Some radio callsigns, dynamic objectives and debriefing text may still appear in English.
+Version **v0.27.0** for **0.7.8-alpha** covers the campaign, four pilot slots, custom paint and multiplayer settings. It also corrects mission briefings, radio subtitles, weapon controls and tutorial prompts. Some dynamically generated text may still appear in English.
 
 Unofficial Simplified Chinese translation for **Never Die in Vain**. Download the **NDIV_CN** ZIP from the [latest release](https://github.com/XueRongHua123/NDIV-zh-CN/releases/latest), extract `zh_CN.po` into `user-dropbox` next to `NDIV.exe`, then select Chinese in **Settings → Gameplay → Language**. The base game is required. Voice audio is unchanged.
 
