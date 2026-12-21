@@ -2,9 +2,9 @@
 
 **[下载最新版语言包](https://github.com/XueRongHua123/NDIV-zh-CN/releases/latest)** · [历史版本](https://github.com/XueRongHua123/NDIV-zh-CN/releases) · [反馈翻译问题](https://github.com/XueRongHua123/NDIV-zh-CN/issues)
 
-当前版本 **v0.28.2**，适配游戏 **0.7.9-alpha**。使用游戏官方支持的 PO 语言包，翻译界面、字幕和基地电脑档案。语音不变，无需安装器或额外字体。仍在玩 0.7.8-alpha 的玩家请下载 [v0.27.3](https://github.com/XueRongHua123/NDIV-zh-CN/releases/tag/v0.27.3)。
+当前版本 **v0.28.3**，适配游戏 **0.7.9-alpha**。使用游戏官方支持的 PO 语言包，翻译界面、字幕和基地电脑档案。语音不变，无需安装器或额外字体。仍在玩 0.7.8-alpha 的玩家请下载 [v0.27.3](https://github.com/XueRongHua123/NDIV-zh-CN/releases/tag/v0.27.3)。
 
-本次新增自定义任务、任务编辑器教学、作战事件和逃生舱救援等内容的翻译。补齐试玩模式的僚机设置和名单、七处地图地点的标题和说明、两个内置示例任务，以及鹰小队起飞时的指挥所通话。
+本次补齐试玩任务和猎光行动的地图说明，修正红上尉训练课把“基础飞行”显示成“BASIC 小队”的问题，并翻译空战竞技场八种对战选项和规则。已安装 v0.28.2 的玩家直接替换 zh_CN.po 即可。
 
 ## 安装与更新
 
@@ -23,7 +23,7 @@
 
 ## 汉化范围
 
-官方模板共 14,211 条，另补充 400 条显示文本。主菜单标题美术字、部分试玩提示、训练课和空战竞技场仍可能显示英文。
+官方模板共 14,211 条，另补充 429 条显示文本。主菜单标题美术字和部分动态文字仍可能显示英文。
 
 随机个人呼号优先保留英文（如 DOGE、ACE），剧情代号、队名和固定战术呼号使用中文（如篝、鹰小队、紫电-1）。部署菜单中的 BUNKER 和 MORTAR 与个人呼号共用词条，分别指地堡和迫击炮。驱逐舰与 BETA 体型图共用 DESTROYER，为保留“突击级”，舰艇受损通报也可能出现这个名称。
 
@@ -31,9 +31,9 @@
 
 ## English
 
-Version **v0.28.2** for **0.7.9-alpha** adds translations for custom missions, the mission editor tutorial, combat events and escape pod rescues. It also covers wing pilot settings, seven map locations, both built-in example missions and CP's launch call to Taka. For 0.7.8-alpha, use [v0.27.3](https://github.com/XueRongHua123/NDIV-zh-CN/releases/tag/v0.27.3).
+Version **v0.28.3** for **0.7.9-alpha** translates playtest mission and Laserjagd map tooltips, fixes the Basic Flight heading and lesson outline, and covers all eight Dogfight Arena matchups and their rules. For 0.7.8-alpha, use [v0.27.3](https://github.com/XueRongHua123/NDIV-zh-CN/releases/tag/v0.27.3).
 
-The pack includes 14,211 official entries and 400 supplemental display strings. Personal callsigns stay in English. Some playtest, tutorial and arena text may still appear in English. The game shares one label between naval destroyers and the BETA size chart, so ship damage reports may use the BETA name.
+The pack includes 14,211 official entries and 429 supplemental display strings. Personal callsigns stay in English. Some dynamic text may still appear in English. Naval destroyers and the BETA size chart share a label, so ship damage reports may use the BETA name.
 
 Unofficial Simplified Chinese translation for **Never Die in Vain**. Download the **NDIV_CN** ZIP from the [latest release](https://github.com/XueRongHua123/NDIV-zh-CN/releases/latest), extract `zh_CN.po` into `user-dropbox` next to `NDIV.exe`, then select Chinese in **Settings → Gameplay → Language**. The base game is required. Voice audio is unchanged.
 

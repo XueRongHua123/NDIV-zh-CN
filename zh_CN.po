@@ -6,7 +6,7 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Language: zh_CN\n"
 "Plural-Forms: nplurals=1; plural=0;\n"
-"X-Generator: NDIV-CN v0.28.2\n"
+"X-Generator: NDIV-CN v0.28.3\n"
 
 #. interface
 #: scripts/a10_guns.gd
@@ -82549,3 +82549,119 @@ msgstr "长戟小队 2/3"
 #. Supplemental display line
 msgid "HALBERD 3/3"
 msgstr "长戟小队 3/3"
+
+#. Supplemental display line
+msgid "The real sortie from the start, a fresh roll each time, your flight as normal (not invulnerable). Off the record: no deaths, credits or awards kept."
+msgstr "完整出击。每次从头随机生成任务，机体正常受损。阵亡、信用点和奖励均不计入记录。"
+
+#. Supplemental display line
+msgid "CULLING OPERATION: THE LINE on THE SAKAIGAWA LINE from the start, a fresh roll each time, your flight as normal (not invulnerable). Off the record: no deaths, credits or awards kept."
+msgstr "在境川防线执行“清剿作战：防线”。每次从头随机生成任务，机体正常受损。阵亡、信用点和奖励均不计入记录。"
+
+#. Supplemental display line
+msgid "The same sortie from the start with 2.2 times the BETA: about 3,600 awake on the beach at once (1,650 now). A trial: the real mission is unchanged. Off the record."
+msgstr "从头出击，BETA 数量增至 2.2 倍，海滩上同时活动的 BETA 从约 1,650 只增至约 3,600 只。仅供试玩，不影响正式任务，不计战绩。"
+
+#. Supplemental display line
+msgid "KITAYAMA"
+msgstr "北山"
+
+#. Supplemental display line
+msgid "THE COAST"
+msgstr "海岸"
+
+#. Supplemental display line
+msgid "LASERJAGD - HORDE on Kitayama from the start, a fresh roll each time, your flight as normal (not invulnerable), SHIDEN flight with you. Off the record: no deaths, credits or awards kept."
+msgstr "在北山迎击 BETA 潮，紫电小队随行。每次从头随机生成任务，机体正常受损。阵亡、信用点和奖励均不计入记录。"
+
+#. Supplemental display line
+msgid "LASERJAGD - HORDE on the coast from the start, a fresh roll each time, your flight as normal (not invulnerable), SHIDEN flight with you. Off the record: no deaths, credits or awards kept."
+msgstr "在海岸迎击 BETA 潮，紫电小队随行。每次从头随机生成任务，机体正常受损。阵亡、信用点和奖励均不计入记录。"
+
+#. Supplemental display line
+msgid "LASERJAGD - HORDE on THE SAKAIGAWA LINE (LASERJAGD - THE LINE: the heavier trench line, the busier front) from the start, a fresh roll each time, your flight as normal (not invulnerable), SHIDEN flight with you. Off the record: no deaths, credits or awards kept."
+msgstr "在境川防线（战壕更坚固，战况更激烈）迎击 BETA 潮，紫电小队随行。每次从头随机生成任务，机体正常受损。阵亡、信用点和奖励均不计入记录。"
+
+#. Supplemental display line
+msgid "TUTORIAL 1: BASIC FLIGHT"
+msgstr "第 1 课：基础飞行"
+
+#. Supplemental display line
+msgid "TUTORIAL 2: ADVANCED MANOEUVRES"
+msgstr "第 2 课：高阶机动"
+
+#. Supplemental display line
+msgid "TUTORIAL 3: COMBAT SURVIVAL"
+msgstr "第 3 课：战场生存"
+
+#. Supplemental display line
+msgid "TUTORIAL 4: CLOSE COMBAT"
+msgstr "第 4 课：近身格斗"
+
+#. Supplemental display line
+msgid "Walk  >  jump  >  hover  >  boost  >  NOE  >  roll  >  terrain-follow  >  laser ceiling  >  pylon guns"
+msgstr "步行 > 跳跃 > 悬停 > 推进 > 贴地飞行（NOE） > 翻滚 > 地形跟随 > 激光限高 > 挂架机炮"
+
+#. Supplemental display line
+msgid "1 V 1: REGULAR"
+msgstr "1 对 1：常规战"
+
+#. Supplemental display line
+msgid "You alone against one VETERAN, to the last. TAKANE's basin floor, 7 km apart, ruined KAMIOKA between you. Not invulnerable. Off the record. Log: --tsf-log."
+msgstr "单挑一名老兵，战至一方倒下。高根盆地，双方隔上冈废墟相距 7 公里。机体正常受损，不计战绩。日志 --tsf-log。"
+
+#. Supplemental display line
+msgid "1 V 1: ACE"
+msgstr "1 对 1：王牌战"
+
+#. Supplemental display line
+msgid "You alone against one ACE, to the last. TAKANE's basin floor, 7 km apart, ruined KAMIOKA between you. Not invulnerable. Off the record. Log: --tsf-log."
+msgstr "单挑一名王牌，战至一方倒下。高根盆地，双方隔上冈废墟相距 7 公里。机体正常受损，不计战绩。日志 --tsf-log。"
+
+#. Supplemental display line
+msgid "1 V 2: REGULAR"
+msgstr "1 对 2：常规战"
+
+#. Supplemental display line
+msgid "You alone against two regulars, to the last. TAKANE's basin floor, 7 km apart, ruined KAMIOKA between you. Not invulnerable. Off the record. Log: --tsf-log."
+msgstr "独自迎战两名普通卫士，战至一方全灭。高根盆地，双方隔上冈废墟相距 7 公里。机体正常受损，不计战绩。日志 --tsf-log。"
+
+#. Supplemental display line
+msgid "4 V 4: REGULAR"
+msgstr "4 对 4：常规战"
+
+#. Supplemental display line
+msgid "Your flight against four regulars. Half of them down or their leader, and the rest run for the north floor: chase them. TAKANE's basin floor, 7 km apart, ruined KAMIOKA between you. Not invulnerable. Off the record. Log: --tsf-log."
+msgstr "全队迎战四名普通卫士。击破半数敌机或敌方长机后，向北追击余敌。高根盆地，双方隔上冈废墟相距 7 公里。机体正常受损，不计战绩。日志 --tsf-log。"
+
+#. Supplemental display line
+msgid "4 V 4: ELITE"
+msgstr "4 对 4：精英战"
+
+#. Supplemental display line
+msgid "Your flight against an ACE leading three VETERANs. Half of them down or their leader, and the rest run for the north floor: chase them. TAKANE's basin floor, 7 km apart, ruined KAMIOKA between you. Not invulnerable. Off the record. Log: --tsf-log."
+msgstr "敌方由一名王牌率领三名老兵。击破半数敌机或敌方长机后，向北追击余敌。高根盆地，双方隔上冈废墟相距 7 公里。机体正常受损，不计战绩。日志 --tsf-log。"
+
+#. Supplemental display line
+msgid "4 V 6: REGULAR"
+msgstr "4 对 6：常规战"
+
+#. Supplemental display line
+msgid "Your flight against six regulars. Half of them down or their leader, and the rest run for the north floor: chase them. TAKANE's basin floor, 7 km apart, ruined KAMIOKA between you. Not invulnerable. Off the record. Log: --tsf-log."
+msgstr "全队迎战六名普通卫士。击破半数敌机或敌方长机后，向北追击余敌。高根盆地，双方隔上冈废墟相距 7 公里。机体正常受损，不计战绩。日志 --tsf-log。"
+
+#. Supplemental display line
+msgid "4 V 8: ELITE"
+msgstr "4 对 8：精英战"
+
+#. Supplemental display line
+msgid "Your flight against eight, two ACEs among them. Half of them down or their leader, and the rest run for the north floor: chase them. TAKANE's basin floor, 7 km apart, ruined KAMIOKA between you. Not invulnerable. Off the record. Log: --tsf-log."
+msgstr "迎战八名卫士，其中两名为王牌。击破半数敌机或敌方长机后，向北追击余敌。高根盆地，双方隔上冈废墟相距 7 公里。机体正常受损，不计战绩。日志 --tsf-log。"
+
+#. Supplemental display line
+msgid "4 V 4: REGULAR, TO THE LAST"
+msgstr "4 对 4：常规战，死战到底"
+
+#. Supplemental display line
+msgid "Your flight against four regulars who never break off. TAKANE's basin floor, 7 km apart, ruined KAMIOKA between you. Not invulnerable. Off the record. Log: --tsf-log."
+msgstr "全队迎战四名普通卫士，敌方将死战到底。高根盆地，双方隔上冈废墟相距 7 公里。机体正常受损，不计战绩。日志 --tsf-log。"
