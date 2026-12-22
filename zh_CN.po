@@ -6,7 +6,7 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Language: zh_CN\n"
 "Plural-Forms: nplurals=1; plural=0;\n"
-"X-Generator: NDIV-CN v0.29.3\n"
+"X-Generator: NDIV-CN v0.29.4\n"
 
 #. interface
 #: scripts/a10_guns.gd
@@ -86426,3 +86426,139 @@ msgstr "获颁于 %s，%s（第 %d 次出击）"
 #. Supplemental display line
 msgid "the culling operation: the line"
 msgstr "清剿作战：防线"
+
+#. Supplemental display line
+msgid "On the W.E.E.V. scooter: the style meter (tricks and drifts fill it, it drains, and it multiplies your points), the score and your best this session. OFF hides them; points are still counted."
+msgstr "在 W.E.E.V. 滑板车上显示风格计（特技和漂移可充能，随时间衰减并倍增得分）、当前分数与本次最高分。关闭后隐藏显示，但分数仍会照常累计。"
+
+#. Supplemental display line
+msgid "The language your TSF's computer speaks. On JAPANESE, a modded TSF may bring its own."
+msgstr "战术机机载电脑的语音语言。设为日语时，模组战术机可能使用自带语音。"
+
+#. Supplemental display line
+msgid "A trial (0.7.10). ON: in NOE each TSF's shape and what it carries set its drag: the chunky F-4 or a shield and pylon guns top out slower and coast down sooner, the slim Shiranui goes faster. A sideways slide you aren't pushing bleeds off harder, so a skid or a turn-round is shorter and easier to judge; A / D and the dodges keep their reach. OFF: as before."
+msgstr "试验功能（0.7.10）。开启：NOE 贴地飞行时，每架战术机的气动外形与挂载决定空气阻力——敦实的 F-4 或携带护盾与挂架武器的机体极速更低、减速更快，修长的不知火则速度更快。未持续施推的横向滑行会更快衰减，使侧滑与急转距离更短、更易把控；A / D 与闪避距离不变。关闭：沿用旧版表现。"
+
+#. Supplemental display line
+msgid "ON: a small outside view at the foot of the screen while a sword is out. OFF (the default): the cockpit only. In a sortie, the TSF's console [%s] takes EXT CAMERA ON and EXT CAMERA OFF."
+msgstr "开启：持剑时在屏幕底部显示小型外部视角窗口。关闭（默认）：仅保留座舱视角。出击期间可在 TSF 终端 [%s] 输入 EXT CAMERA ON 与 EXT CAMERA OFF 切换。"
+
+#. Supplemental display line
+msgid "With the cut button held and the blade ready, the nearest BETA to your aim inside an Alt dash's reach is locked: the aim eases onto it and Alt + W dashes at it. OFF: no lock, the dash goes where the TSF faces."
+msgstr "按住斩击键且刀刃就绪时，自动锁定 Alt 冲刺范围内最靠近准星的 BETA：准星会平顺贴近目标，按 Alt + W 将直接朝其冲刺。关闭：无锁定，冲刺沿 TSF 当前朝向推进。"
+
+#. Supplemental display line
+msgid "AUTO: after Alt + W at a locked BETA, the cut goes by itself as it comes into the blade's reach. MANUAL: the dash takes you there and you let the button go yourself."
+msgstr "自动（AUTO）：按 Alt + W 冲向锁定的 BETA 后，进入斩击距离时自动出斩。手动（MANUAL）：冲刺带你接近目标，由你自行松开按键出斩。"
+
+#. Supplemental display line
+msgid "With the reticle close beside a BETA, the guns converge on it. SLIGHT: a hair off still hits. MODERATE: a clear near miss. GENEROUS: a wide one, for a controller's stick. The rounds still scatter as ever. In a sortie, the TSF's console [%s] takes AIM ASSIST ON and AIM ASSIST OFF."
+msgstr "准星靠近 BETA 旁侧时，枪械弹道会自动向其收敛。轻微：略微偏离仍可命中。适中：明显擦边亦可命中。宽松：范围更宽，适合手柄摇杆。弹丸散布保持不变。出击期间可在 TSF 终端 [%s] 输入 AIM ASSIST ON 与 AIM ASSIST OFF 切换。"
+
+#. Supplemental display line
+msgid "ON: thrusting backwards, the jump units swing round and brake with their main nozzles. OFF: the original pose, with small jets out of their tops. F-4, F-15 and Type-94."
+msgstr "开启：向后反推时，跳跃单元会翻转并以主喷口制动。关闭：采用原版姿态，由顶部小型喷口喷射。适用于 F-4、F-15 与 94 式。"
+
+#. Supplemental display line
+msgid "ON: boosting along right over the ground, your TSF drops into a low, wide skating stance. OFF: the original pose."
+msgstr "开启后，战术机贴地推进时会压低重心，双腿分开滑行。关闭后使用原有姿势。"
+
+#. Supplemental display line
+msgid "Spent cases flying from the 36 mm guns. The rounds are caseless in the lore, so it's OFF to start with. The 57 mm always throws its cases."
+msgstr "36 mm 机炮射击时抛出空弹壳。按设定该弹药为无壳弹，因此默认关闭。57 mm 机炮始终抛壳。"
+
+#. Supplemental display line
+msgid "LORE cockpit: the picture breaks up for a moment when your TSF is hit. VIEW ONLY: the HUD stays steady. OFF: none of it."
+msgstr "在设定版座舱中，战术机受击时画面会短暂失真。选择「仅画面」时 HUD 保持稳定，选择「关闭」则完全取消干扰。"
+
+#. Supplemental display line
+msgid "Third person only. HORIZON: the view keeps the horizon level. FOLLOW TSF: the view rolls with your TSF, so upside down it stays the right way up on screen and the world turns over instead. The cockpit is the same either way."
+msgstr "仅适用于第三人称。“水平线”：镜头始终保持地平线水平。“跟随战术机”：镜头随战术机一同滚转，倒飞时机体在画面中保持正向，改为世界翻转。驾驶舱视角不受影响。"
+
+#. Supplemental display line
+msgid "ON: a small winged circle on the HUD shows where your TSF is actually going, apart from where it points and aims. A crossed circle: you're flying backwards. Only when flying or jumping at speed."
+msgstr "开启：HUD 上会以带翼小圆显示战术机的实际飞行矢量方向（区分于机头朝向和准星）；圆内带叉表示正在倒飞。仅在高速飞行或跳跃时显示。"
+
+#. Supplemental display line
+msgid "ON: if your course will hit a big BETA, a wall, a building or the ground in about 2 seconds, the flight path marker turns red with COLLISION, and a red arrow points to it when it's off the screen, with a tone."
+msgstr "开启：若当前航迹预计约 2 秒后撞上大型 BETA、墙体、建筑或地面，飞行路径标记会变红并提示“碰撞”；超出屏幕时以红色箭头指示，并伴随警报音。"
+
+#. Supplemental display line
+msgid "NORTH UP: the scope stays fixed, N at the top. HEADING UP: the scope turns so the way your TSF faces is always up, and N moves round the edge. The zoom key changes the range."
+msgstr "北方朝上：雷达画面固定，正北始终在上方。航向朝上：雷达随战术机朝向旋转，机头方向始终朝上，正北标记沿边缘移动。按缩放键可切换量程。"
+
+#. Supplemental display line
+msgid "SUBTLE: a small faint triangle over each of your flight, gone when you're close. BOLD: a bigger green one with the distance, always there, and they're green on the radar too."
+msgstr "「轻微」在每名队友上方显示淡色小三角，靠近后消失。「醒目」始终显示带距离的大号绿色三角，雷达上的队友也会标为绿色。"
+
+#. Supplemental display line
+msgid "ONE LINE: the other flight shows as one line on the roster, \"SHIDEN FLIGHT 3/4\". EACH PILOT: a row for every pilot of it, under your own flight's."
+msgstr "单行显示：另一支编队在名单中合并为一行（如“紫电小队 3/4”）。每名卫士：在你自己编队的下方，为另一编队的每名卫士单独列出一条。"
+
+#. Supplemental display line
+msgid "LORE cockpit, with the sensor feed on. SHOWN: the seat, consoles and your pilot are half see-through. HIDDEN: none of them, just the world. With the feed off they're always there."
+msgstr "在设定版座舱中开启传感器画面时，选择「显示」会让座椅、控制台和卫士呈半透明，选择「隐藏」则只显示外部景象。关闭传感器画面时，座舱内部始终可见。"
+
+#. Supplemental display line
+msgid "ON: your own death plays out in front of you. OFF: the picture just fades to static, then the mission info."
+msgstr "开启后会完整呈现你阵亡的过程。关闭后画面直接淡入雪花噪点，随后显示任务信息。"
+
+#. Supplemental display line
+msgid "The wear, panel lines and grime on every TSF. OFF: flat paint."
+msgstr "所有 TSF 机体的磨损、装甲刻线与战损污渍。关闭：纯色涂装。"
+
+#. Supplemental display line
+msgid "ON"
+msgstr "开启"
+
+#. Supplemental display line
+msgid "NORTH UP: the scope stays fixed, N at the top. HEADING UP: the scope turns so the way your TSF faces is always up, and N moves round the edge."
+msgstr "北方朝上：雷达画面固定，正北始终在上方。航向朝上：雷达随战术机朝向旋转，机头方向始终朝上，正北标记沿边缘移动。"
+
+#. Supplemental display line
+msgid "NORTH UP: the scope stays fixed, N at the top. HEADING UP: the scope turns so the way your TSF faces is always up, and N moves round the edge.  Applies at once."
+msgstr "北方朝上：雷达画面固定，正北始终在上方。航向朝上：雷达随战术机朝向旋转，机头方向始终朝上，正北标记沿边缘移动。  立即生效。"
+
+#. Supplemental display line
+msgid "CLOTHING"
+msgstr "服装"
+
+#. Supplemental display line
+msgid "EQUIPMENT"
+msgstr "装备"
+
+#. Supplemental display line
+msgid "SIDEARMS"
+msgstr "随身手枪"
+
+#. Supplemental display line
+msgid "9 mm PISTOL"
+msgstr "9 毫米手枪"
+
+#. Supplemental display line
+msgid "Issued. Nine rounds, two spare magazines. Staggers a Soldier-class. Won't kill one."
+msgstr "制式配发。弹容 9 发，附两只备用弹匣。可击退兵士级，但无法将其击杀。"
+
+#. Supplemental display line
+msgid ".357 REVOLVER"
+msgstr ".357 左轮手枪"
+
+#. Supplemental display line
+msgid "Six rounds, two speedloaders. Kills a Soldier-class in three or four hits."
+msgstr "弹容 6 发，附两枚快速装弹器。三至四枪可击杀兵士级。"
+
+#. Supplemental display line
+msgid ".44 MAGNUM"
+msgstr ".44 马格南左轮"
+
+#. Supplemental display line
+msgid "Six rounds, two speedloaders. Kills a Soldier-class in two or three hits. Heavy kick."
+msgstr "弹容 6 发，附两枚快速装弹器。两至三枪可击杀兵士级。后坐力极大。"
+
+#. Supplemental display line
+msgid ".50 AUTO"
+msgstr ".50 自动手枪"
+
+#. Supplemental display line
+msgid "Seven rounds, two spare magazines. Kills a Soldier-class in two or three hits. Heavy kick."
+msgstr "弹容 7 发，附两只备用弹匣。两至三枪可击杀兵士级。后坐力极大。"

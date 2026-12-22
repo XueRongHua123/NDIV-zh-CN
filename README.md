@@ -2,9 +2,9 @@
 
 **[下载最新版语言包](https://github.com/XueRongHua123/NDIV-zh-CN/releases/latest)** · [历史版本](https://github.com/XueRongHua123/NDIV-zh-CN/releases) · [反馈翻译问题](https://github.com/XueRongHua123/NDIV-zh-CN/issues)
 
-当前版本 **v0.29.3**，适配游戏 **0.7.10**（`0.7.10-alpha build 32de0df+`）。使用游戏官方支持的 PO 语言包，翻译界面、字幕、基地电脑档案、勋章与礼服展示及 0.7.10 新增内容。语音不变，无需安装器或额外字体。
+当前版本 **v0.29.4**，适配游戏 **0.7.10**（`0.7.10-alpha build 32de0df+`）。使用游戏官方支持的 PO 语言包，翻译界面、字幕、基地电脑档案、军需小卖部、勋章与礼服展示及 0.7.10 新增内容。语音不变，无需安装器或额外字体。
 
-本版本全面精校了 0.7.10 新增文案中的中英混排与逐词误译，完整恢复了先前在 0.7.10 适配中遗漏的 577 条历史运行时补译（退出确认“是 / 否”、试玩模式巢穴海滩标题、机库双持状态、固定小队人数、教学与简报分行、勋章对白及礼服战绩等），修复了 2 条因格式串判定而被引擎拒载的提示（实机 0 拒载），并随包附带加群反馈提示文件 `欢迎加群讨论和反应问题516224668.txt`。
+本版本全面精校了 0.7.10 新增文案中的中英混排与逐词误译，累计补齐 611 条运行时补译（含退出确认“是 / 否”、设置开关 `ON → 开启`、设置-玩法与外观悬停说明、基地电脑军需小卖部标签与手枪介绍、试玩模式巢穴海滩、机库双持状态、固定小队人数、勋章对白及礼服战绩等），修复 2 条引擎格式串拒载（实机 0 拒载），并随包附带加群反馈提示文件 `欢迎加群讨论和反应问题516224668.txt`。
 
 ## 安装与更新
 
@@ -23,7 +23,7 @@
 
 ## 汉化范围
 
-包含 14,752 条官方模板词条与 577 条已核对的运行时补译。主菜单、试玩模式、自定义任务入口、设置、机库配装及勋章三处（授勋卡片、授勋对白、礼服详情）均已通过 0.7.10 隔离实机复核；其余动态场景（如自定义任务编辑器子页、轨道空降 HUD、研究树、PvP 等）欢迎游玩后反馈。
+包含 14,752 条官方模板词条与 611 条已核对的运行时补译。主菜单、试玩模式、自定义任务入口、设置与玩法页、基地电脑军需小卖部、机库配装及勋章三处（授勋卡片、授勋对白、礼服详情）均已通过 0.7.10 实机复核；其余动态场景（如自定义任务编辑器子页、轨道空降 HUD、研究树、PvP 等）欢迎游玩后反馈。
 
 个人呼号优先保留英文，剧情代号、队名和固定战术呼号使用中文。`LASER-CLASS` 使用“光线级”，`HEAVY LASER` 使用“重光线级”，`DESTROYER-CLASS` 使用“突击级”，`GRAPPLER-CLASS` 使用“要击级”。
 
@@ -37,11 +37,11 @@
 
 ## English
 
-Version **v0.29.3** for **Never Die in Vain 0.7.10** (`0.7.10-alpha build 32de0df+`).
+Version **v0.29.4** for **Never Die in Vain 0.7.10** (`0.7.10-alpha build 32de0df+`).
 
-This release thoroughly polishes the 0.7.10 additions (fixing mixed-language and literal word-by-word translations), restores all 577 verified supplemental display lines that were missed during the initial 0.7.10 migration (including exit confirmation `NO`, Hive Beach playtest titles, hangar two-handed indicators, fixed wing counters, briefing line splits, award citations and uniform details), fixes 2 strings that were previously rejected by the runtime format check (0 texts kept in English on load), and includes the community feedback group notice file `欢迎加群讨论和反应问题516224668.txt`.
+This release polishes the 0.7.10 additions, includes 611 verified supplemental display lines (covering exit confirmation `NO`, settings switch `ON`, gameplay/appearance settings descriptions, TSF-NET Commissary tabs & sidearms, Hive Beach playtest titles, hangar two-handed indicators, fixed wing counters, briefing line splits, award citations and uniform details), fixes 2 runtime-rejected strings (0 texts kept in English on load), and includes `欢迎加群讨论和反应问题516224668.txt`.
 
-The PO contains 14,752 official template entries and 577 supplemental display lines. Main menu, playtest menu, custom missions entry, settings, hangar loadout, and all three awards views (ceremony card, ceremony citation, uniform close-up) have been verified in isolated 0.7.10 runs.
+The PO contains 14,752 official template entries and 611 supplemental display lines. Main menu, playtest menu, custom missions entry, settings & gameplay options, TSF-NET Commissary, hangar loadout, and all three awards views (ceremony card, ceremony citation, uniform close-up) have been verified on 0.7.10.
 
 Personal callsigns stay in English where appropriate. Fixed formation callsigns and story identifiers use Chinese. `LASER-CLASS` is translated as “光线级”, `HEAVY LASER` as “重光线级”, `DESTROYER-CLASS` as “突击级” and `GRAPPLER-CLASS` as “要击级”.
 
