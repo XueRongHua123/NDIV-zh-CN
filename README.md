@@ -2,9 +2,9 @@
 
 **[下载最新版语言包](https://github.com/XueRongHua123/NDIV-zh-CN/releases/latest)** · [历史版本](https://github.com/XueRongHua123/NDIV-zh-CN/releases) · [反馈翻译问题](https://github.com/XueRongHua123/NDIV-zh-CN/issues)
 
-当前版本 **v0.29.2**，适配游戏 **0.7.10**（`0.7.10-alpha build 32de0df+`）。使用游戏官方支持的 PO 语言包，翻译界面、字幕、基地电脑档案、勋章与礼服展示及 0.7.10 新增内容。语音不变，无需安装器或额外字体。
+当前版本 **v0.29.3**，适配游戏 **0.7.10**（`0.7.10-alpha build 32de0df+`）。使用游戏官方支持的 PO 语言包，翻译界面、字幕、基地电脑档案、勋章与礼服展示及 0.7.10 新增内容。语音不变，无需安装器或额外字体。
 
-本版本全面精校了 0.7.10 新增文案中的中英混排与逐词误译，完整恢复了先前在 0.7.10 适配中遗漏的 577 条历史运行时补译（退出确认“是 / 否”、试玩模式巢穴海滩标题、机库双持状态、固定小队人数、教学与简报分行、勋章对白及礼服战绩等），并修复了 2 条因格式串判定而被引擎拒载的提示，实机加载实现 0 拒载。
+本版本全面精校了 0.7.10 新增文案中的中英混排与逐词误译，完整恢复了先前在 0.7.10 适配中遗漏的 577 条历史运行时补译（退出确认“是 / 否”、试玩模式巢穴海滩标题、机库双持状态、固定小队人数、教学与简报分行、勋章对白及礼服战绩等），修复了 2 条因格式串判定而被引擎拒载的提示（实机 0 拒载），并随包附带加群反馈提示文件 `欢迎加群讨论和反应问题516224668.txt`。
 
 ## 安装与更新
 
@@ -37,9 +37,9 @@
 
 ## English
 
-Version **v0.29.2** for **Never Die in Vain 0.7.10** (`0.7.10-alpha build 32de0df+`).
+Version **v0.29.3** for **Never Die in Vain 0.7.10** (`0.7.10-alpha build 32de0df+`).
 
-This release thoroughly polishes the 0.7.10 additions (fixing mixed-language and literal word-by-word translations), restores all 577 verified supplemental display lines that were missed during the initial 0.7.10 migration (including exit confirmation `NO`, Hive Beach playtest titles, hangar two-handed indicators, fixed wing counters, briefing line splits, award citations and uniform details), and fixes 2 strings that were previously rejected by the runtime format check (0 texts kept in English on load).
+This release thoroughly polishes the 0.7.10 additions (fixing mixed-language and literal word-by-word translations), restores all 577 verified supplemental display lines that were missed during the initial 0.7.10 migration (including exit confirmation `NO`, Hive Beach playtest titles, hangar two-handed indicators, fixed wing counters, briefing line splits, award citations and uniform details), fixes 2 strings that were previously rejected by the runtime format check (0 texts kept in English on load), and includes the community feedback group notice file `欢迎加群讨论和反应问题516224668.txt`.
 
 The PO contains 14,752 official template entries and 577 supplemental display lines. Main menu, playtest menu, custom missions entry, settings, hangar loadout, and all three awards views (ceremony card, ceremony citation, uniform close-up) have been verified in isolated 0.7.10 runs.
 

@@ -6,7 +6,7 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Language: zh_CN\n"
 "Plural-Forms: nplurals=1; plural=0;\n"
-"X-Generator: NDIV-CN v0.29.2\n"
+"X-Generator: NDIV-CN v0.29.3\n"
 
 #. interface
 #: scripts/a10_guns.gd
