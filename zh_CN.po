@@ -6,7 +6,7 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Language: zh_CN\n"
 "Plural-Forms: nplurals=1; plural=0;\n"
-"X-Generator: NDIV-CN v0.28.5\n"
+"X-Generator: NDIV-CN v0.29.2\n"
 
 #. interface
 #: scripts/a10_guns.gd
@@ -976,7 +976,7 @@ msgstr "自定义"
 #. interface
 #: scripts/aux_pylons.gd
 msgid "AS THE SHOULDER PYLON"
-msgstr "作为肩部挂架"
+msgstr "同肩部挂架"
 
 #. interface
 #: scripts/aux_pylons.gd
@@ -1011,7 +1011,7 @@ msgstr "装弹"
 #: scripts/aux_pylons.gd
 #, c-format
 msgid "EXTRA %s  %s"
-msgstr "说明：EXTRA %s  %s"
+msgstr "附加%s  %s"
 
 #. interface
 #: scripts/aux_pylons.gd
@@ -1714,20 +1714,20 @@ msgstr "texture(dot, UV).a;\n\tALPHA *= soft_fade(texture(depth_tex, SCREEN_UV).
 #. Part of a longer text: joined to other words in the game.
 #: scripts/beta_kinds.gd
 msgid ".armour.soak"
-msgstr "说明：.armour.soak"
+msgstr ".armour.soak"
 
 #. interface
 #: scripts/beta_kinds.gd
 #: scripts/servo_strain.gd
 msgid "isn't one the game knows: left out"
-msgstr "不是 一 该 游戏 knows: 忽略"
+msgstr "游戏无法识别，已忽略"
 
 #. interface
 #: scripts/beta_kinds.gd
 #: scripts/servo_strain.gd
 #, c-format
 msgid "%s -> %s (%s to %s)"
-msgstr "%s -> %s (%s 至 %s)"
+msgstr "%s → %s（%s 至 %s）"
 
 #. interface
 #: scripts/board_wing_tabs.gd
@@ -1858,12 +1858,12 @@ msgstr "已请求主机招募该卫士。"
 #. interface
 #: scripts/board_wing_tabs.gd
 msgid "THE CAPTAIN'S WINGMATES"
-msgstr "舰长的僚机卫士"
+msgstr "红上尉的僚机"
 
 #. interface
 #: scripts/board_wing_tabs.gd
 msgid "Captain Kurenai's own. Recruited, each flies only her own slot and takes a vacancy. They can be lost like anyone else."
-msgstr "Captain Kurenai's 自有. Recruited, 每个 flies 仅 her 自有 slot 和 takes 一vacancy. 它们 可以 be 失去 like anyone else."
+msgstr "红上尉的直属队员。招募后，每人占用一个空缺，且只能担任自己的固定机位。和其他卫士一样，她们也可能阵亡。"
 
 #. interface
 #: scripts/board_wing_tabs.gd
@@ -1879,20 +1879,20 @@ msgstr "在第 1 编队（你的编队）"
 #: scripts/board_wing_tabs.gd
 #, c-format
 msgid "IN FLIGHT 2 (%s)"
-msgstr "在 编队 2 (%s)"
+msgstr "在第 2 编队（%s）"
 
 #. interface
 #. Part of a longer text: joined to other words in the game.
 #: scripts/board_wing_tabs.gd
 #, c-format
 msgid "   OUT WITH %s"
-msgstr "   出局 与 %s"
+msgstr "   正随%s出击"
 
 #. interface
 #: scripts/board_wing_tabs.gd
 #, c-format
 msgid "FLIES %02d ONLY   %s%s"
-msgstr "FLIES %02d 仅   %s%s"
+msgstr "仅限 %02d 号机位   %s%s"
 
 #. interface
 #: scripts/board_wing_tabs.gd
@@ -1902,7 +1902,7 @@ msgstr "返回基地"
 #. interface
 #: scripts/board_wing_tabs.gd
 msgid "BACK TO THE BASE  (OUT)"
-msgstr "返回基地（出局）"
+msgstr "返回基地  （出击中）"
 
 #. interface
 #: scripts/board_wing_tabs.gd
@@ -5906,7 +5906,7 @@ msgstr "碰撞"
 #: scripts/collision_warn.gd
 #, c-format
 msgid "%s %.0f us (max %d)%s"
-msgstr "说明：%s %.0f us (max %d)%s"
+msgstr "%s %.0f 微秒（峰值 %d）%s"
 
 #. interface
 #: scripts/commissary_gear.gd
@@ -6161,14 +6161,14 @@ msgstr "%s（%s），API %s"
 #. interface
 #: scripts/crash.gd
 msgid ", main.gd past its \"%s\" part"
-msgstr ", main.gd past 其 \"%s\" 部分"
+msgstr "，main.gd 已执行完“%s”部分"
 
 #. interface
 #. Part of a longer text: joined to other words in the game.
 #: scripts/crash.gd
 #, c-format
 msgid "; the render thread %d frame%s behind, nothing done for %.0f s (waiting on the graphics card or its driver)"
-msgstr "; 该 render thread %d frame%s behind, nothing done 用于 %.0f s (waiting 开启 该 显卡 或 其 驱动程序)"
+msgstr "；渲染线程落后 %d 帧%s，已有 %.0f 秒无进展（正在等待显卡或驱动程序）"
 
 #. interface
 #: scripts/crash.gd
@@ -8117,7 +8117,7 @@ msgstr "维持当前兵力"
 #. interface
 #: scripts/custom_missions/director.gd
 msgid "Try 20% fewer BETA"
-msgstr "尝试减少 20% BETA"
+msgstr "尝试减少 BETA 数量（20% fewer）"
 
 #. interface
 #: scripts/custom_missions/director.gd
@@ -8738,7 +8738,7 @@ msgstr "初始兵力及预备队   %d"
 #: scripts/custom_missions/mission_tools.gd
 #, c-format
 msgid "The live limit counts every BETA on the field. Of those, at most %d think one by one at once across the battle (Destroyer-class may go %d over, and each Laser- or Fort-class you add takes a place). %d of those places are kept for BETA within %d m of a pilot. The rest move as one mass until places free up, and a crowded herd may wait for a later refill."
-msgstr "该 live 上限 counts 每 BETA 开启 该 field. Of those, at 最多 %d think 一 by 一 at once across 该 battle (突击级 may go %d over, 和 每个 Laser- 或 要塞级 你 add takes 一place). %d of those places 是 kept 用于 BETA 在……以内 %d m of 一卫士. 该 rest 移动 as 一 mass until places 免费 上, 和 一crowded herd may wait 用于 一later refill."
+msgstr "存活上限计入场上所有 BETA。全战场最多同时有 %d 只 BETA 独立行动（突击级可额外超出 %d 只，每增加一只光线级或要塞级都会占用一个名额）。其中 %d 个名额预留给距离卫士 %d 米以内的 BETA。其余 BETA 会集群移动，待空出名额后再独立行动；过于拥挤的虫群可能要等到后续轮次再补充。"
 
 #. interface
 #: scripts/custom_missions/mission_tools.gd
@@ -9196,37 +9196,37 @@ msgstr "请先在主菜单配置 AI 服务。"
 #. Part of a longer text: joined to other words in the game.
 #: scripts/custom_missions/mission_tools.gd
 msgid "Return only one complete valid NDIV JSON game plan on the same map. Preserve unrelated groups. Use local [east,south] metres within ±16000, heading_deg clockwise north. Required plan {format:'ndiv.plan.1',title,map,seed:42,groups,start:{view:'spectator',takeover:[TSF group IDs]},objectives:[]}. IDs use lower snake case. Group {unit:f4/f15/mbt/a10/beta_mixed,count,at,heading_deg,formation:line/column/wedge/diamond/echelon,spacing_m:60,orders:[]}. BETA use width_m instead and front/cluster/column. Optional integer arrival_s. Endless waves: add repeat_s (5-86400 seconds) to beta_mixed without top-level lasers. For progressive waves add group ramp:{max_alive:120,add:10,every:2,mix:'mixed',lasers:2,laser_from:4,forts:1,fort_from:8}. First wave is count, then add per every intervals up to max_alive. Specialist limits are inside cap, from wave 2 or later. Optional plan supply:{interval_s:300,at:[0,150]} launches two resupply rockets on open ground every interval (60–86400 seconds). Optional plan beta_cap limits all living BETA, at least sum of starting counts. Live AI cap: at most "
-msgstr "Return 仅 一 complete 有效 NDIV JSON 游戏 plan 开启 该 same 地图. Preserve unrelated groups. Use local [east,south] metres 在……以内 ±16000, heading_deg clockwise 北. Required plan {format:'ndiv.plan.1',title,地图,seed:42,groups,开始:{view:'spectator',takeover:[TSF group IDs]},objectives:[]}. IDs use lower snake case. Group {unit:f4/f15/mbt/a10/beta_mixed,count,at,heading_deg,formation:line/column/wedge/diamond/echelon,spacing_m:60,orders:[]}. BETA use width_m instead 和 前方/cluster/column. Optional integer arrival_s. Endless 波次: add repeat_s (5-86400 秒) 至 beta_mixed 没有 top-level lasers. 用于 progressive 波次 add group ramp:{max_alive:120,add:10,every:2,mix:'mixed',lasers:2,laser_from:4,forts:1,fort_from:8}. 第一 波次 是 count, then add per 每 intervals 上 至 max_alive. Specialist limits 是 inside cap, 从 波次 2 或 later. Optional plan supply:{interval_s:300,at:[0,150]} launches 二 resupply rockets 开启 open ground 每 interval (60–86400 秒). Optional plan beta_cap limits 全部 living BETA, at 最少 sum of starting counts. Live AI cap: at 最多 "
+msgstr "只返回一份完整、有效且使用同一张地图的 NDIV JSON 作战方案。保留无关编组。使用 ±16000 米以内的局部坐标 [east,south]，heading_deg 以正北为零度顺时针计量。方案须包含 {format:'ndiv.plan.1',title,map,seed:42,groups,start:{view:'spectator',takeover:[TSF group IDs]},objectives:[]}。ID 使用小写下划线命名。编组格式为 {unit:f4/f15/mbt/a10/beta_mixed,count,at,heading_deg,formation:line/column/wedge/diamond/echelon,spacing_m:60,orders:[]}。BETA 改用 width_m 与 front/cluster/column。可选整数 arrival_s。无尽波次需在不含顶层 lasers 的 beta_mixed 中加入 repeat_s（5–86400 秒）。渐进波次在编组中加入 ramp:{max_alive:120,add:10,every:2,mix:'mixed',lasers:2,laser_from:4,forts:1,fort_from:8}，首波为 count，随后每隔 every 波增加 add 只直至 max_alive；特殊种级计入上限，最早自第 2 波起出现。可选 supply:{interval_s:300,at:[0,150]}，每隔指定间隔（60–86400 秒）向开阔地发射两枚补给火箭。可选 beta_cap 限制所有存活 BETA 总数，不得低于初始数量之和。实时 AI 上限为最多 "
 
 #. interface
 #. Part of a longer text: joined to other words in the game.
 #: scripts/custom_missions/mission_tools.gd
 msgid " BETA think one by one at once across the whole battle (Destroyer-class may go "
-msgstr " BETA think 一 by 一 at once across 该 whole battle (突击级 may go "
+msgstr " 只 BETA 同时独立行动（全战场合计，突击级可额外超出 "
 
 #. interface
 #. Part of a longer text: joined to other words in the game.
 #: scripts/custom_missions/mission_tools.gd
 msgid " over; each Laser- or Fort-class takes a place), and "
-msgstr " over; 每个 Laser- 或 要塞级 takes 一place), 和 "
+msgstr " 只，每只光线级或要塞级占一个名额），其中 "
 
 #. interface
 #. Part of a longer text: joined to other words in the game.
 #: scripts/custom_missions/mission_tools.gd
 msgid " of those places are kept for BETA within "
-msgstr " of those places 是 kept 用于 BETA 在……以内 "
+msgstr " 个名额预留给距离战术机 "
 
 #. interface
 #. Part of a longer text: joined to other words in the game.
 #: scripts/custom_missions/mission_tools.gd
 msgid " m of a TSF. Herds that wake together past the cap move as one mass and wait for places, so fights away from the pilots stall. Keep herds present at the start at least "
-msgstr " m of 一TSF. Herds 该 wake together past 该 cap 移动 as 一 mass 和 wait 用于 places, so fights away 从 该 pilots stall. Keep herds present at 该 开始 at 最少 "
+msgstr " 米以内的 BETA。同时苏醒且超出上限的虫群会集群移动并等待空位，远离卫士的战斗可能因此停滞。开局在场的各虫群至少应相隔 "
 
 #. interface
 #. Part of a longer text: joined to other words in the game.
 #: scripts/custom_missions/mission_tools.gd
 msgid " m apart, stagger their arrival_s, and hold later herds back as reserve:true groups brought on by spawn events. Use protect seconds:1800 for a 30-minute hold. Orders {do:move/withdraw,to:[x,z]}, {do:wait,seconds:30}, final hold. BETA advance instead of move. Protection {id,type:'protect',group,min_alive,seconds}. 16 TSFs, 128 ground units, 10000 BETA max. Optional events array with id, when from "
-msgstr " m apart, stagger 它们的 arrival_s, 和 坚守 later herds 后方 as reserve:true groups brought 开启 by spawn 事件. Use protect 秒:1800 用于 一30-分钟 坚守. Orders {do:move/withdraw,to:[x,z]}, {do:wait,seconds:30}, final 坚守. BETA 推进 instead of 移动. Protection {id,type:'protect',group,min_alive,seconds}. 16 TSFs, 128 ground units, 10000 BETA max. Optional 事件 array 与 id, when 从 "
+msgstr " 米，错开 arrival_s，后续虫群设为 reserve:true 并由 spawn 事件调入。坚守 30 分钟可用 protect 配合 seconds:1800。命令格式为 {do:move/withdraw,to:[x,z]}、{do:wait,seconds:30}，末尾使用 hold；BETA 用 advance 代替 move。保护目标为 {id,type:'protect',group,min_alive,seconds}。上限为 16 架战术机、128 个地面单位、10000 只 BETA。可选 events 数组，每项含 id，when 取自 "
 
 #. interface
 #. Part of a longer text: joined to other words in the game.
@@ -9411,37 +9411,37 @@ msgstr "任务包已保存至 "
 #: scripts/custom_missions/op_director.gd
 #, c-format
 msgid "Unknown part of \"director\": %s (mission_waves, sets)"
-msgstr "未知 部分 of \"director\": %s (mission_waves, sets)"
+msgstr "“director”中存在未知字段 %s（可用字段为 mission_waves、sets）"
 
 #. interface
 #: scripts/custom_missions/op_director.gd
 #, c-format
 msgid "At most %d wave sets"
-msgstr "At 最多 %d 波次 sets"
+msgstr "最多可设 %d 个波次组"
 
 #. interface
 #: scripts/custom_missions/op_director.gd
 #, c-format
 msgid "A wave set's name is 1 to %d of a-z, 0-9 and _ (not mission, on or off): %s"
-msgstr "一波次组's 名称 是 1 至 %d of a-z, 0-9 和 _ (not 任务, 开启 或 关闭): %s"
+msgstr "波次组名称须为 1 至 %d 个字符，只能使用 a-z、0-9 和 _（不能为 mission、on 或 off）：%s"
 
 #. interface
 #: scripts/custom_missions/op_director.gd
 #, c-format
 msgid "Your wave sets keep %d BETA ready off the map, more than %d: make their waves smaller, or MAX NEAR TARGET lower"
-msgstr "你的 波次 sets keep %d BETA 准备就绪 关闭 该 地图, 更多 than %d: make 它们的 波次 smaller, 或 MAX 附近 目标 lower"
+msgstr "你的波次组在地图外预备了 %d 只 BETA，超过上限 %d：请缩小每波规模，或调低“目标附近上限”"
 
 #. interface
 #: scripts/custom_missions/op_director.gd
 #, c-format
 msgid "The mission has its own pace called %s: name your wave set something else"
-msgstr "任务 has 其 自有 pace called %s: 名称 你的 波次组 something else"
+msgstr "任务自带名为 %s 的波次方案：请为你的波次组另取名称"
 
 #. interface
 #: scripts/custom_missions/op_director.gd
 #, c-format
 msgid "%s: this mission has no BETA side of its own: put a BETA SPAWN on the map for it"
-msgstr "%s: 此 任务 has no BETA 侧 of 其 自有: put 一BETA SPAWN 开启 该 地图 用于 它"
+msgstr "%s：此任务没有自带的 BETA 来袭方向，请在地图上为其放置 BETA 出生点"
 
 #. interface
 #: scripts/custom_missions/operation_editor.gd
@@ -9626,7 +9626,7 @@ msgstr "攻击"
 #. interface
 #: scripts/custom_missions/operation_editor.gd
 msgid "ESCORT YOUR FLIGHT"
-msgstr "护航你的编队"
+msgstr "为你的编队护航"
 
 #. interface
 #: scripts/custom_missions/operation_editor.gd
@@ -9636,7 +9636,7 @@ msgstr "攻击虫群"
 #. interface
 #: scripts/custom_missions/operation_editor.gd
 msgid "A fresh one at its spot this long after it's killed. It waits until no pilot can see the spot."
-msgstr "一新的 一 at 其 spot 此 长 经过 它's killed. 它 waits until no 卫士 可以 see 该 spot."
+msgstr "被击杀后，经过这段时间将在原地重生。若有卫士能看到该位置，重生将暂缓。"
 
 #. interface
 #: scripts/custom_missions/operation_editor.gd
@@ -9778,7 +9778,7 @@ msgstr "BETA 群"
 #. interface
 #: scripts/custom_missions/operation_editor.gd
 msgid "A herd asleep till a pilot comes within 1.2 km, or attacking at a set time. ORDERS can make it hold its ground or walk a route."
-msgstr "一herd asleep till 一卫士 comes 在……以内 1.2 km, 或 attacking at 一set time. ORDERS 可以 make 它 坚守 其 ground 或 行进 一航线."
+msgstr "虫群会休眠至有卫士进入 1.2 公里范围，或按指定时间进攻。可通过“命令”令其原地坚守或沿路线前进。"
 
 #. interface
 #: scripts/custom_missions/operation_editor.gd
@@ -9789,12 +9789,12 @@ msgstr "BETA 出生点"
 #. interface
 #: scripts/custom_missions/operation_editor.gd
 msgid "Where BETA waves form up and set off. Place two or more and they take turns."
-msgstr "Where BETA 波次 form 上 和 set 关闭. Place 二 或 更多 和 它们 take turns."
+msgstr "各波 BETA 在此集结出发。放置两个或以上时将轮流使用。"
 
 #. interface
 #: scripts/custom_missions/operation_editor.gd
 msgid "A Laser-class group on its own. Up and firing from the start, or held asleep till an event wakes it."
-msgstr "一光线级 group 开启 其 自有. 上 和 射击中 从 该 开始, 或 held asleep till 一事件 wakes 它."
+msgstr "一支独立的光线级群。可在开战时立即开火，也可休眠至由事件唤醒。"
 
 #. interface
 #: scripts/custom_missions/operation_editor.gd
@@ -9805,17 +9805,17 @@ msgstr "重光线级"
 #. interface
 #: scripts/custom_missions/operation_editor.gd
 msgid "One Heavy Laser-class. It fires on any TSF it can see."
-msgstr "一 重光线级. 它 fires 开启 any TSF 它 可以 see."
+msgstr "一只重光线级，会向视野内的任何战术机开火。"
 
 #. interface
 #: scripts/custom_missions/operation_editor.gd
 msgid "Fort-class. Asleep till a pilot comes within 1.2 km, or hunting from the start."
-msgstr "要塞级. Asleep till 一卫士 comes 在……以内 1.2 km, 或 hunting 从 该 开始."
+msgstr "要塞级。可休眠至有卫士进入 1.2 公里范围，也可开战即主动猎杀。"
 
 #. interface
 #: scripts/custom_missions/operation_editor.gd
 msgid "With RESPAWNS on: a lost pilot's fresh TSF comes out here. Stand still in its bay to repair and rearm, or change your loadout."
-msgstr "与 RESPAWNS 开启: 一失去 卫士's 新的 TSF comes 出局 here. 保持静止 在 其 bay 至 repair 和 rearm, 或 更改 你的 配装."
+msgstr "开启重生后，阵亡卫士的新战术机将从此处出击。在机库内停稳即可维修、补给或更换配装。"
 
 #. interface
 #: scripts/custom_missions/operation_editor.gd
@@ -9825,17 +9825,17 @@ msgstr "重生点"
 #. interface
 #: scripts/custom_missions/operation_editor.gd
 msgid "With RESPAWNS on: a lost pilot's fresh TSF comes out at the nearest respawn point or command post."
-msgstr "与 RESPAWNS 开启: 一失去 卫士's 新的 TSF comes 出局 at 该 nearest 重生 点 或 command post."
+msgstr "开启重生后，阵亡卫士的新战术机将从最近的重生点或指挥所出击。"
 
 #. interface
 #: scripts/custom_missions/operation_editor.gd
 msgid "TSF FLIGHT"
-msgstr "TSF 编队"
+msgstr "战术机编队"
 
 #. interface
 #: scripts/custom_missions/operation_editor.gd
 msgid "A friendly AI flight of 2 to 4 TSFs. It can hold a point, patrol a route, escort your flight or attack a herd of yours. Two flights at most."
-msgstr "一友方 AI 编队 of 2 至 4 TSFs. 它 可以 坚守 一点, patrol 一航线, escort 你的编队 或 攻击 一herd of yours. 二 flights at 最多."
+msgstr "由 2 至 4 架友方 AI 战术机组成的编队。可定点坚守、沿航线巡逻、为你的编队护航，或攻击你部署的虫群。最多两支编队。"
 
 #. interface
 #: scripts/custom_missions/operation_editor.gd
@@ -9913,12 +9913,12 @@ msgstr "1 个 BETA 出生点"
 #: scripts/custom_missions/operation_editor.gd
 #, c-format
 msgid "%d TSF flights"
-msgstr "说明：%d TSF flights"
+msgstr "%d 支战术机编队"
 
 #. interface
 #: scripts/custom_missions/operation_editor.gd
 msgid "1 TSF flight"
-msgstr "1 TSF 编队"
+msgstr "1 支战术机编队"
 
 #. interface
 #: scripts/custom_missions/operation_editor.gd
@@ -9942,7 +9942,7 @@ msgstr "事件（%d）"
 #: scripts/custom_missions/operation_editor.gd
 #, c-format
 msgid "WAVES (%d)"
-msgstr "波次 (%d)"
+msgstr "波次（%d）"
 
 #. interface
 #: scripts/custom_missions/operation_editor.gd
@@ -9975,7 +9975,7 @@ msgstr "+%d 光线级"
 #. interface
 #: scripts/custom_missions/operation_editor.gd
 msgid "HOLDS"
-msgstr "保持阵地"
+msgstr "原地坚守"
 
 #. interface
 #: scripts/custom_missions/operation_editor.gd
@@ -9985,18 +9985,18 @@ msgstr "推进"
 #. interface
 #: scripts/custom_missions/operation_editor.gd
 msgid "GROWS"
-msgstr "增殖"
+msgstr "持续增援"
 
 #. interface
 #: scripts/custom_missions/operation_editor.gd
 msgid "REPEATS"
-msgstr "重复出现"
+msgstr "重复出击"
 
 #. interface
 #: scripts/custom_missions/operation_editor.gd
 #, c-format
 msgid "%d LASER-CLASS"
-msgstr "%d 光线级"
+msgstr "%d 只光线级"
 
 #. interface
 #: scripts/custom_missions/operation_editor.gd
@@ -10015,7 +10015,7 @@ msgstr "重光线级"
 #: scripts/custom_missions/operation_editor.gd
 #, c-format
 msgid "%d FORT-CLASS"
-msgstr "%d 要塞级"
+msgstr "%d 只要塞级"
 
 #. interface
 #: scripts/custom_missions/operation_editor.gd
@@ -10036,7 +10036,7 @@ msgstr "关闭重生"
 #: scripts/custom_missions/operation_editor.gd
 #, c-format
 msgid "%d TSFs"
-msgstr "说明：%d TSFs"
+msgstr "%d 架战术机"
 
 #. interface
 #: scripts/custom_missions/operation_editor.gd
@@ -10112,13 +10112,13 @@ msgstr "规模"
 #: scripts/custom_missions/operation_waves.gd
 #, c-format
 msgid "AS THE MIX (%d%%)"
-msgstr "构成占比 %d%%"
+msgstr "按构成比例（%d%%）"
 
 #. interface
 #: scripts/custom_missions/operation_editor.gd
 #, c-format
 msgid "%d WITH IT"
-msgstr "%d 与 它"
+msgstr "随行 %d 只"
 
 #. interface
 #: scripts/custom_missions/operation_editor.gd
@@ -10138,18 +10138,18 @@ msgstr "航线"
 #. interface
 #: scripts/custom_missions/operation_editor.gd
 msgid "1 POINT"
-msgstr "1 点"
+msgstr "1 个路线点"
 
 #. interface
 #: scripts/custom_missions/operation_editor.gd
 #, c-format
 msgid "%d POINTS"
-msgstr "%d 分数"
+msgstr "%d 个路线点"
 
 #. interface
 #: scripts/custom_missions/operation_editor.gd
 msgid "Click, then click the map for each point it walks to. < takes the last point off."
-msgstr "点击, then 点击 该 地图 用于 每个 点 它 walks 至. < takes 该 最后 点 关闭."
+msgstr "点击此处，再依次点击地图指定行进路线点。按 < 移除最后一个点。"
 
 #. interface
 #: scripts/custom_missions/operation_editor.gd
@@ -10165,58 +10165,58 @@ msgstr "受惊时"
 #: scripts/custom_missions/operation_editor.gd
 #, c-format
 msgid "+%d EVERY %d s"
-msgstr "+%d 每 %d s"
+msgstr "增加 %d 只，间隔 %d 秒"
 
 #. interface
 #: scripts/custom_missions/operation_editor.gd
 msgid "More BETA join it every so often while it has fewer than UP TO alive. They come up out of the pilots' sight."
-msgstr "更多 BETA join 它 每 so often while 它 has fewer than 上 至 存活. 它们 come 上 出局 of 该 pilots' sight."
+msgstr "存活数低于“数量上限”时，BETA 会定期获得增援。增援只会出现在卫士视野之外。"
 
 #. interface
 #: scripts/custom_missions/operation_editor.gd
 msgid "UP TO"
-msgstr "上 至"
+msgstr "数量上限"
 
 #. interface
 #: scripts/custom_missions/operation_editor.gd
 #, c-format
 msgid "%d ALIVE"
-msgstr "%d 存活"
+msgstr "存活 %d 只"
 
 #. interface
 #: scripts/custom_missions/operation_editor.gd
 msgid "EVERY %d MIN"
-msgstr "每 %d MIN"
+msgstr "每 %d 分钟"
 
 #. interface
 #: scripts/custom_missions/operation_editor.gd
 msgid "A fresh herd at its point every so often: its dead come back there and it sets off again. It waits while the old one is still in a pilot's sight."
-msgstr "一新的 herd at 其 点 每 so often: 其 阵亡 come 后方 there 和 它 sets 关闭 再次. 它 waits while 该 旧 一 是 still 在 一卫士's sight."
+msgstr "每隔一段时间，虫群会在起点补齐损失重新出发。若上一批仍在卫士视野内，则暂缓出动。"
 
 #. interface
 #: scripts/custom_missions/operation_editor.gd
 msgid "DURING: , "
-msgstr "说明：DURING: , "
+msgstr "生效时段：, "
 
 #. interface
 #: scripts/custom_missions/operation_editor.gd
 msgid "This map has no waves of its own. Make a wave set for this spawn point."
-msgstr "此 地图 has no 波次 of 其 自有. Make 一波次组 用于 此 出生点."
+msgstr "此地图没有自带波次。请为该出生点创建一个波次组。"
 
 #. interface
 #: scripts/custom_missions/operation_editor.gd
 msgid "MAKE A WAVE SET FOR IT"
-msgstr "MAKE 一波次组 用于 它"
+msgstr "为此创建波次组"
 
 #. interface
 #: scripts/custom_missions/operation_editor.gd
 msgid "WAKES"
-msgstr "说明：WAKES"
+msgstr "唤醒时机"
 
 #. interface
 #: scripts/custom_missions/operation_editor.gd
 msgid "AFTER %d MIN"
-msgstr "经过 %d MIN"
+msgstr "%d 分钟后"
 
 #. interface
 #: scripts/custom_missions/operation_editor.gd
@@ -10226,22 +10226,22 @@ msgstr "朝向"
 #. interface
 #: scripts/custom_missions/operation_editor.gd
 msgid "THE FLIGHT'S START"
-msgstr "该 编队'S 开始"
+msgstr "编队出发点"
 
 #. interface
 #: scripts/custom_missions/operation_editor.gd
 msgid "WHEN A PILOT IS NEAR"
-msgstr "WHEN 一卫士 是 附近"
+msgstr "卫士接近时"
 
 #. interface
 #: scripts/custom_missions/operation_editor.gd
 msgid "TSFs"
-msgstr "说明：TSFs"
+msgstr "战术机"
 
 #. interface
 #: scripts/custom_missions/operation_editor.gd
 msgid "Click, then click the map for each point it flies to. It flies them round and round. < takes the last point off."
-msgstr "点击, then 点击 该 地图 用于 每个 点 它 flies 至. 它 flies them round 和 round. < takes 该 最后 点 关闭."
+msgstr "点击此处，再依次点击地图指定循环巡逻的航路点。按 < 移除最后一个点。"
 
 #. interface
 #: scripts/custom_missions/operation_editor.gd
@@ -10253,7 +10253,7 @@ msgstr "目标"
 #. interface
 #: scripts/custom_missions/operation_editor.gd
 msgid "NO HERD OF YOURS"
-msgstr "说明：NO HERD OF YOURS"
+msgstr "尚未部署虫群"
 
 #. interface
 #: scripts/custom_missions/operation_editor.gd
@@ -10301,29 +10301,29 @@ msgstr "对应“事件”中的第 %d 个事件。可在那里添加指挥所�
 #: scripts/custom_missions/operation_editor.gd
 #, c-format
 msgid "A herd of %d can't grow: that's the most a herd can be."
-msgstr "一herd of %d 可以't grow: 该's 该 最多 一herd 可以 be."
+msgstr "已有 %d 只 BETA，已达单群上限，无法继续增援。"
 
 #. interface
 #: scripts/custom_missions/operation_editor.gd
 msgid "Put down a BETA HERD of yours first: a flight can only attack one of yours."
-msgstr "Put 下 一BETA 虫群 of yours 第一: 一编队 可以 仅 攻击 一 of yours."
+msgstr "请先放置一支 BETA 虫群：编队只能攻击你部署的虫群。"
 
 #. interface
 #: scripts/custom_missions/operation_editor.gd
 #, c-format
 msgid "That's the most points a route can have (%d)."
-msgstr "该's 该 最多 分数 一航线 可以 have (%d)."
+msgstr "单条路线的路线点已达上限（%d 个）。"
 
 #. interface
 #: scripts/custom_missions/operation_editor.gd
 msgid "ROUTE POINT"
-msgstr "航线 点"
+msgstr "路线点"
 
 #. interface
 #: scripts/custom_missions/operation_editor.gd
 #, c-format
 msgid "Click the map for each point it %s to, in order. Right-click when it's done."
-msgstr "点击 该 地图 用于 每个 点 它 %s 至, 在 order. 右键点击 when 它's done."
+msgstr "依次点击地图，指定它%s经过的各个点。完成后右键结束。"
 
 #. interface
 #: scripts/custom_missions/operation_editor.gd
@@ -10338,13 +10338,13 @@ msgstr "剧情需要此单位，只能移动。"
 #. interface
 #: scripts/custom_missions/operation_editor.gd
 msgid "One of your events uses this unit. Take it out of the events first."
-msgstr "一 of 你的 事件 uses 此 unit. Take 它 出局 of 该 事件 第一."
+msgstr "有事件正在引用此单位。请先将其从事件中移除。"
 
 #. interface
 #: scripts/custom_missions/operation_editor.gd
 #, c-format
 msgid "That's the most a custom mission can add (%d)."
-msgstr "该's 该 最多 一自定义 任务 可以 add (%d)."
+msgstr "自定义任务可添加的单位数已达上限（%d）。"
 
 #. interface
 #: scripts/custom_missions/operation_editor.gd
@@ -10426,7 +10426,7 @@ msgstr "唤醒敌群"
 #. interface
 #: scripts/custom_missions/operation_events.gd
 msgid "SWITCH WAVES"
-msgstr "SWITCH 波次"
+msgstr "切换波次"
 
 #. interface
 #: scripts/custom_missions/operation_events.gd
@@ -10478,12 +10478,12 @@ msgstr "音乐淡出"
 #. interface
 #: scripts/custom_missions/operation_events.gd
 msgid "OWN RADIO LINE"
-msgstr "自有 RADIO 线"
+msgstr "自定义无线电台词"
 
 #. interface
 #: scripts/custom_missions/operation_events.gd
 msgid "PLAY SOUND"
-msgstr "PLAY 声音"
+msgstr "播放音效"
 
 #. interface
 #: scripts/custom_missions/operation_events.gd
@@ -10498,7 +10498,7 @@ msgstr "新建事件"
 #. interface
 #: scripts/custom_missions/operation_events.gd
 msgid "Written in the mission's file. It stays as it is: remove it here, or change it in the file."
-msgstr "Written 在 任务's 文件. 它 stays as 它 是: remove 它 here, 或 更改 它 在 该 文件."
+msgstr "此项写入在任务文件中，保持原样：可在此移除，或直接修改文件。"
 
 #. interface
 #: scripts/custom_missions/operation_events.gd
@@ -10658,12 +10658,12 @@ msgstr "敌群"
 #. interface
 #: scripts/custom_missions/operation_events.gd
 msgid "Make a wave set first (WAVES)."
-msgstr "Make 一波次组 第一 (波次)."
+msgstr "请先在“波次”中创建一个波次组。"
 
 #. interface
 #: scripts/custom_missions/operation_events.gd
 msgid "SWITCH"
-msgstr "说明：SWITCH"
+msgstr "切换"
 
 #. interface
 #: scripts/custom_missions/operation_events.gd
@@ -10689,32 +10689,32 @@ msgstr "曲目淡出，恢复任务原有音乐。"
 #. interface
 #: scripts/custom_missions/operation_events.gd
 msgid "WHO SPEAKS"
-msgstr "说明：WHO SPEAKS"
+msgstr "发话人"
 
 #. interface
 #: scripts/custom_missions/operation_events.gd
 msgid "Bridge is clear. Move up."
-msgstr "Bridge 是 clear. 移动 上."
+msgstr "桥面安全，继续推进。"
 
 #. interface
 #: scripts/custom_missions/operation_events.gd
 msgid "WHAT THEY SAY"
-msgstr "WHAT 它们 SAY"
+msgstr "通话内容"
 
 #. interface
 #: scripts/custom_missions/operation_events.gd
 msgid "CLIP"
-msgstr "说明：CLIP"
+msgstr "音频片段"
 
 #. interface
 #: scripts/custom_missions/operation_events.gd
 msgid "The clip is in your pack's audio folder. Without it, or without the pack, the words show alone."
-msgstr "该 clip 是 在 你的 pack's 音频 文件夹. 没有 它, 或 没有 该 pack, 该 words show alone."
+msgstr "音频片段位于任务包的 audio 文件夹中。缺少音频或任务包时，仅显示文字。"
 
 #. interface
 #: scripts/custom_missions/operation_events.gd
 msgid "Plays once, in the cockpit. Needs a clip in your pack's audio folder."
-msgstr "Plays once, 在 该 cockpit. 需要 一clip 在 你的 pack's 音频 文件夹."
+msgstr "在驾驶舱内播放一次。需在任务包的 audio 文件夹中提供音频片段。"
 
 #. interface
 #: scripts/custom_missions/operation_events.gd
@@ -10724,7 +10724,7 @@ msgstr "守住桥梁"
 #. interface
 #: scripts/custom_missions/operation_events.gd
 msgid "No audio in an enabled mission pack (data/custom_missions/<mod id>/audio/)."
-msgstr "No 音频 在 一enabled 任务 pack (data/custom_missions/<模组 id>/音频/)."
+msgstr "已启用的任务包中没有音频（data/custom_missions/<mod id>/audio/）。"
 
 #. interface
 #: scripts/custom_missions/operation_events.gd
@@ -10749,7 +10749,7 @@ msgstr "另一个事件以此为前置条件。请先修改该事件。"
 #. interface
 #: scripts/custom_missions/operation_events.gd
 msgid "Stand by."
-msgstr "说明：Stand by."
+msgstr "待命。"
 
 #. interface, character
 #: scripts/custom_missions/operation_events.gd
@@ -10882,28 +10882,28 @@ msgstr "基地"
 #. interface
 #: scripts/custom_missions/operation_waves.gd
 msgid "YOUR WAVE SETS"
-msgstr "你的 波次 SETS"
+msgstr "自定义波次组"
 
 #. interface
 #: scripts/custom_missions/operation_waves.gd
 msgid "BETA waves of your own: how many, how often, where they come from and where they go. They come as well as the mission's own."
-msgstr "BETA 波次 of 你的 自有: how many, how often, where 它们 come 从 和 where 它们 go. 它们 come as well as 任务's 自有."
+msgstr "自定义 BETA 波次：设定数量、间隔、出发点与目标。它们会与任务自带波次一同出现。"
 
 #. interface
 #: scripts/custom_missions/operation_waves.gd
 msgid "  (ON AN EVENT)"
-msgstr "  (开启 一事件)"
+msgstr "  （由事件触发）"
 
 #. interface
 #: scripts/custom_missions/operation_waves.gd
 msgid "NEW WAVE SET"
-msgstr "新 波次组"
+msgstr "新建波次组"
 
 #. interface
 #: scripts/custom_missions/operation_waves.gd
 #, c-format
 msgid "At most %d."
-msgstr "At 最多 %d."
+msgstr "最多 %d 个。"
 
 #. interface
 #: scripts/custom_missions/operation_waves.gd
@@ -10914,7 +10914,7 @@ msgstr "波次组 %d"
 #. interface
 #: scripts/custom_missions/operation_waves.gd
 msgid "Some of your events switch this wave set. Take those out first (EVENTS)."
-msgstr "Some of 你的 事件 switch 此 波次组. Take those 出局 第一 (事件)."
+msgstr "有事件正在控制此波次组。请先到“事件”中移除相关操作。"
 
 #. interface
 #: scripts/custom_missions/operation_waves.gd
@@ -10927,33 +10927,33 @@ msgstr "名称"
 #. interface
 #: scripts/custom_missions/operation_waves.gd
 msgid "BETA in each wave."
-msgstr "BETA 在 每个 波次."
+msgstr "每波出动的 BETA 数量。"
 
 #. interface
 #: scripts/custom_missions/operation_waves.gd
 #, c-format
 msgid "%d WITH EACH WAVE"
-msgstr "%d 与 每个 波次"
+msgstr "每波 %d 只"
 
 #. interface
 #: scripts/custom_missions/operation_waves.gd
 msgid "FIRST WAVE"
-msgstr "第一 波次"
+msgstr "首波延迟"
 
 #. interface
 #: scripts/custom_missions/operation_waves.gd
 msgid "How long after the set starts its first wave sets off."
-msgstr "How 长 经过 该 set starts 其 第一 波次 sets 关闭."
+msgstr "波次组启动后，首波 BETA 延迟多久出发。"
 
 #. interface
 #: scripts/custom_missions/operation_waves.gd
 msgid "EVERY"
-msgstr "每"
+msgstr "间隔"
 
 #. interface
 #: scripts/custom_missions/operation_waves.gd
 msgid "The time between its waves."
-msgstr "该 time between 其 波次."
+msgstr "相邻两波之间的间隔时间。"
 
 #. interface
 #: scripts/custom_missions/operation_waves.gd
@@ -10964,27 +10964,27 @@ msgstr "无时限"
 #. interface
 #: scripts/custom_missions/operation_waves.gd
 msgid "How many waves it sends each time it starts. NO END: it keeps sending till it's switched off."
-msgstr "How many 波次 它 sends 每个 time 它 starts. NO END: 它 keeps sending till 它's switched 关闭."
+msgstr "波次组每次启动派出的总波数。选“不限”将持续出动，直至被关闭。"
 
 #. interface
 #: scripts/custom_missions/operation_waves.gd
 msgid "MAX NEAR TARGET"
-msgstr "MAX 附近 目标"
+msgstr "目标附近上限"
 
 #. interface
 #: scripts/custom_missions/operation_waves.gd
 msgid "While this many of its BETA are alive near the target, its next wave waits."
-msgstr "While 此 many of 其 BETA 是 存活 附近 该 目标, 其 next 波次 waits."
+msgstr "当本组在目标附近存活的 BETA 达到此数量时，下一波会暂缓出发。"
 
 #. interface
 #: scripts/custom_missions/operation_waves.gd
 msgid "A POINT"
-msgstr "一个点"
+msgstr "指定地点"
 
 #. interface
 #: scripts/custom_missions/operation_waves.gd
 msgid "THE MISSION'S LINE"
-msgstr "任务航线"
+msgstr "任务防线"
 
 #. interface
 #: scripts/custom_missions/operation_waves.gd
@@ -10994,12 +10994,12 @@ msgstr "任务坚守点"
 #. interface
 #: scripts/custom_missions/operation_waves.gd
 msgid "YOUR FLIGHT: they go for the nearest TSF of your flight, and turn as you move. A POINT: a place on the map. THE MISSION'S LINE: where the mission's own waves go."
-msgstr "你的编队: 它们 go 用于 该 nearest TSF of 你的编队, 和 转向 as 你 移动. 一点: 一place 开启 该 地图. 任务'S 线: where 任务's 自有 波次 go."
+msgstr "你的编队：追击编队中最近的战术机，随你的移动转向。指定地点：地图上的某个位置。任务防线：任务自带波次的进攻目标。"
 
 #. interface
 #: scripts/custom_missions/operation_waves.gd
 msgid "PICK THE POINT"
-msgstr "PICK 该 点"
+msgstr "选择地点"
 
 #. interface
 #: scripts/custom_missions/operation_waves.gd
@@ -11013,53 +11013,53 @@ msgstr "速度"
 #: scripts/custom_missions/operation_waves.gd
 #, c-format
 msgid "%d KM/H"
-msgstr "说明：%d KM/H"
+msgstr "%d 公里/小时"
 
 #. interface
 #: scripts/custom_missions/operation_waves.gd
 msgid "How fast they walk in."
-msgstr "How 快 它们 行进 在."
+msgstr "BETA 的行进速度。"
 
 #. interface
 #: scripts/custom_missions/operation_waves.gd
 msgid "RUNS"
-msgstr "运行方式"
+msgstr "启动方式"
 
 #. interface
 #: scripts/custom_missions/operation_waves.gd
 msgid "FROM THE START"
-msgstr "从开始"
+msgstr "开战时"
 
 #. interface
 #: scripts/custom_missions/operation_waves.gd
 msgid "FROM THE START: it starts when the fight does. ON AN EVENT: an event's SWITCH WAVES starts it."
-msgstr "从 该 开始: 它 starts when 该 fight does. 开启 一事件: 一事件's SWITCH 波次 starts 它."
+msgstr "开战时：随战斗开始即启动。由事件触发：通过事件中的“切换波次”启动。"
 
 #. interface
 #: scripts/custom_missions/operation_waves.gd
 msgid "Nothing starts it yet. Make an event that does SWITCH WAVES (EVENTS)."
-msgstr "Nothing starts 它 yet. Make 一事件 该 does SWITCH 波次 (事件)."
+msgstr "尚未设置启动条件。请在“事件”中添加执行“切换波次”的事件。"
 
 #. interface
 #: scripts/custom_missions/operation_waves.gd
 #, c-format
 msgid "SPAWN POINTS: %d"
-msgstr "SPAWN 分数: %d"
+msgstr "出生点数量：%d"
 
 #. interface
 #: scripts/custom_missions/operation_waves.gd
 msgid "It needs one: this mission has no BETA side of its own."
-msgstr "它 需要 一: 此 任务 has no BETA 侧 of 其 自有."
+msgstr "必须设置一个出生点：本任务没有自带的 BETA 来袭方向。"
 
 #. interface
 #: scripts/custom_missions/operation_waves.gd
 msgid "Its waves come from your BETA SPAWN points set to EVERY WAVE."
-msgstr "其 波次 come 从 你的 BETA SPAWN 分数 set 至 每 波次."
+msgstr "本组波次将从设为“每一波”的 BETA 出生点出发。"
 
 #. interface
 #: scripts/custom_missions/operation_waves.gd
 msgid "None of its own: its waves come in over the horizon, on the mission's BETA side."
-msgstr "无 of 其 自有: 其 波次 come 在 over 该 水平线, 开启 任务's BETA 侧."
+msgstr "没有独立出生点：波次将从任务指定的 BETA 来袭方向越过地平线进入战场。"
 
 #. interface
 #: scripts/custom_missions/operation_waves.gd
@@ -11069,7 +11069,7 @@ msgstr "添加出生点"
 #. interface
 #: scripts/custom_missions/operation_waves.gd
 msgid "Where its waves form up and set off. Place two or more and they take turns."
-msgstr "Where 其 波次 form 上 和 set 关闭. Place 二 或 更多 和 它们 take turns."
+msgstr "本组波次在此集结出发。放置两个或以上时将轮流使用。"
 
 #. interface
 #: scripts/custom_missions/operation_waves.gd
@@ -11079,12 +11079,12 @@ msgstr "删除波次组"
 #. interface
 #: scripts/custom_missions/operation_waves.gd
 msgid "WAVES GO HERE"
-msgstr "波次在此处前进"
+msgstr "波次目标"
 
 #. interface
 #: scripts/custom_missions/operation_waves.gd
 msgid "Click the map where the waves should go. Right-click to cancel."
-msgstr "点击 该 地图 where 该 波次 should go. 右键点击 至 cancel."
+msgstr "在地图上点击波次的目标位置。右键取消。"
 
 #. interface
 #: scripts/custom_missions/operation_waves.gd
@@ -11094,22 +11094,22 @@ msgstr "任务自带波次"
 #. interface
 #: scripts/custom_missions/operation_waves.gd
 msgid "This mission has no waves of its own."
-msgstr "此 任务 has no 波次 of 其 自有."
+msgstr "此任务没有自带波次。"
 
 #. interface
 #: scripts/custom_missions/operation_waves.gd
 msgid "MISSION'S WAVES"
-msgstr "任务波次"
+msgstr "任务自带波次"
 
 #. interface
 #: scripts/custom_missions/operation_waves.gd
 msgid "OFF: the mission's own waves don't come. An event's SWITCH WAVES can bring them back."
-msgstr "关闭: 任务's 自有 波次 don't come. 一事件's SWITCH 波次 可以 bring them 后方."
+msgstr "关闭：任务自带波次不会出现。可通过事件中的“切换波次”重新开启。"
 
 #. interface
 #: scripts/custom_missions/operation_waves.gd
 msgid "THE REST OF THE MISSION"
-msgstr "该 REST OF 任务"
+msgstr "任务其余设置"
 
 #. interface
 #: scripts/custom_missions/operations.gd
@@ -11468,7 +11468,7 @@ msgstr "作战是什么"
 #. interface
 #: scripts/custom_missions/operations_page.gd
 msgid "A custom mission is one of the game's own missions, flown on its own map, with your changes. It still runs on its own wave director, line, allies and radio. You change what happens, not how the game plays."
-msgstr "一自定义 任务 是 一 of 该 游戏's 自有 missions, flown 开启 其 自有 地图, 与 你的 更改. 它 still runs 开启 其 自有 波次 director, 线, allies 和 radio. 你 更改 what happens, not how 该 游戏 plays."
+msgstr "自定义任务以游戏内置任务和原地图为基础，加入你的改动。原任务的波次调度、防线、友军和无线电仍照常运行。你改变的是战局内容，而不是底层规则。"
 
 #. interface
 #: scripts/custom_missions/operations_page.gd
@@ -11487,12 +11487,12 @@ msgid ""
 "MAP opens the tactical map.\n"
 "SAVE keeps your changes in your file. The first time, it asks for a name. SAVE AS… makes a new copy.\n"
 "OPEN A CUSTOM MISSION lists yours, then the game's examples."
-msgstr "任务用于选择任务及其地图。\n规则用于设置任务允许的内容（你改动的规则会变为琥珀色）：等级、预设突破、坚守（限时或不设结束）、撤离（全员撤出后才结束坚守）、波次（标准或无尽）、波次规模、间隔和间距，以及战车、要击级、战士级和突击级的构成比例（标准模式沿用任务自己的构成）、光线级、重光线级、要塞级、天气、开始方式、重生、接管、模式、击杀目标和滚动方式（每个编队重新随机或使用固定结果）。\n开始方式可以是标准，或轨道空降。你的编队会从前线附近的轨道降下，替代停机坪、机库或航母出发。按 ENTER 可跳过空降。带僚机时，所有人都会在那里落地。仅限合作模式。\n重生（关闭、3、5、10 或无限，每名玩家分别设置）：你的 TSF 损失后，预备卫士会在几秒后驾驶新的 TSF 出现。若你放置了重生点或指挥所，就在最近的一处出现，否则在编队起点出现。\n接管（合作）：你的 TSF 损失后，可接管某个 TSF 编队中的机器（地图）。按 TAB 选择目标，按住 T 接管。每台机器只能接管一次。若同时开启重生，以先发生的情况为准。\n模式可以是合作，或与你的编队进行 PvP。PvP 可选组队或混战。BETA 仍会攻击所有人。PvP 中没有 AI 僚机，必须开启重生（默认无限，也可以选择数量）。击杀目标表示率先达到指定击杀数的队伍或卫士获胜。选择无目标时，任务按原有结算结束。\n地图会打开战术地图。\n保存会把更改写入文件，首次保存时会要求输入名称。另存为会创建副本。\n打开自定义任务会先列出你的任务，然后列出游戏示例。"
+msgstr "“任务”用于选择底图任务及作战地点。\n“规则”用于设定任务参数（改动过的规则会变为琥珀色）：评级、剧情突破、坚守（限时或不限）、撤离（“直至全员撤离”会持续坚守到城镇清空）、波次（标准或无尽）、波次规模、散开度与间隔、战车级/要击级/斗士级/突击级的构成比例（选“标准”则沿用原任务构成）、光线级、重光线级、要塞级、天气、出发方式、重生、接管、模式、击杀目标和随机种子（每次重新随机，或固定同一种子）。\n出发方式：标准，或轨道空降——你的编队从前线附近的轨道降落，替代停机坪、机库或航母出击。按 ENTER 可跳过空降。联机时全员均从该落点地面开局。仅限合作模式。\n重生（关闭、每人 3 / 5 / 10 次或无限）：你的战术机被毁后，数秒后由预备卫士驾驶新机投入战斗；若你放置了重生点或指挥所则从最近处出击，否则从编队起点出击。\n接管（合作模式）：战术机损失后，可接管地图上己方战术机编队中的机体。按 TAB 切换目标，按住 T 接管。每架机体仅可接管一次。若同时开启重生，以先触发者为准。\n模式：合作，或与编队成员进行 PvP：团队对抗（两队）或混战。BETA 仍会攻击所有人。PvP 中不出动 AI 僚机，且必须开启重生（未指定次数时默认为无限）。击杀目标：率先达到该击杀数的队伍或卫士获胜；选“无”则打到任务原本结束。\n“地图”打开战术地图编辑器。\n“保存”将改动存入文件，首次保存需输入名称。“另存为…”创建新副本。\n“打开自定义任务”先列出你的任务，再列出游戏自带示例。"
 
 #. interface
 #: scripts/custom_missions/operations_page.gd
 msgid "MAP: UNITS"
-msgstr "地图: UNITS"
+msgstr "地图 · 单位"
 
 #. interface
 #: scripts/custom_missions/operations_page.gd
@@ -11508,12 +11508,12 @@ msgid ""
 "Herds close together wake together. Only 320 BETA think at once (200 on THE SEAWALL), 100 of them kept for BETA near the pilots, and the rest wait in the mass. The panel warns when your herds would pass that: spread them out, or set ATTACKS for some.\n"
 "Delete removes your own units. The mission's own can be moved, but the ones its story needs can't be removed.\n"
 "Ctrl+Z undoes. RESET MAP puts everything back. The wheel zooms, right-drag pans."
-msgstr "点击单位可选中，拖动单位可移动。右侧面板会改变它的命令、规模和朝向。\n添加可以在点击处放置战车、步兵战车、A-10、炮兵、防御设施、BETA 虫群、BETA 出生点、光线级编队、重光线级、要塞级、指挥所、重生点或 TSF 编队。右键取消。\nBETA 虫群有规模（300 至 2000）、构成、可选的战车、要击级、战士级和突击级比例（选择无则排除该类）、随行光线级，以及从紧密到分散的展开程度。\n你的 BETA 虫群可以接受命令。攻击模式会等卫士靠近或等到指定时间，坚守模式会醒来并守住原地，推进模式会沿航线前进。点击航线后，再逐点点击地图。完成后右键。\n增长会在卫士看不见的位置定期增加 BETA，直到达到上限。重复会每隔几分钟从原地点派出一支新的虫群。\nTSF 编队由 2 至 4 台友方 AI TSF 组成。命令包括坚守原点、沿航线巡逻、护航你的编队或攻击你的虫群。最多两支编队。\n光线级编队可以从开始时就开火，也可以休眠至事件唤醒。要塞级会休眠到卫士进入 1.2 千米范围，或从开始时就进行猎杀。重光线级会攻击它能看见的任何 TSF。\n到场（虫群使用攻击）会让你的单位暂缓出场，直到战斗中的指定时间，或直到事件将其带入。\n靠得太近的虫群会同时醒来。一次最多有 320 只 BETA 思考（防潮堤任务为 200 只），其中 100 只保留给卫士附近的 BETA，其余会在群体中等待。面板会在虫群数量可能超过限制时警告你，此时请拉开距离，或为部分虫群设置延迟攻击。\n删除会移除你自己的单位。任务自带的单位可以移动，但剧情需要的单位不能删除。\nCtrl+Z 撤销。重置地图会恢复全部内容。滚轮缩放，按住右键拖动平移。"
+msgstr "点击单位选中，拖动可移动位置。右侧面板用于调整命令、规模和朝向。\n“添加”可在点击处放置战车、步兵战车、A-10、炮兵、防线设施、BETA 虫群、BETA 出生点、光线级群、重光线级、要塞级、指挥所、重生点或战术机编队。右键取消。\nBETA 虫群可设定规模（300 至 2000）、构成、可选的战车级/要击级/斗士级/突击级比例（选“无”则排除该种级）、随行光线级，以及从“密集”到“分散”的阵型宽度。\n你的 BETA 虫群可执行以下“命令”：进攻（休眠至卫士接近或到达指定时间）、坚守（保持苏醒并原地固守）或沿路线推进。点击“路线”后逐点点击地图，完成后右键结束。\n“持续增援”在存活数低于上限时，于卫士视野外定期补充 BETA。“重复出击”每隔几分钟从起点派出一支新虫群。\n战术机编队由 2 至 4 架友方 AI 战术机组成。命令可选：定点坚守、沿航线巡逻（循环往返，遇敌交战）、为你的编队护航，或攻击你部署的虫群。最多两支编队。\n光线级群可开战即开火，或休眠至事件“唤醒虫群”触发。要塞级休眠至卫士进入 1.2 公里内，或开战即主动猎杀。重光线级会向视野内的任何战术机开火。\n“到达时间”（虫群为“进攻时间”）可将单位暂留至战斗中指定时刻，或由事件调入。\n彼此靠近的虫群会一起苏醒。全场同时独立思考的 BETA 上限为 320 只（防潮堤为 200 只），其中 100 只预留给卫士附近，其余在虫群中等待。虫群超出上限时面板会提示警告：请拉大间距，或为部分虫群错开进攻时间。\n按 Delete 删除你放置的单位。任务自带单位可以移动，但剧情必需单位不可删除。\nCtrl+Z 撤销，“重置地图”恢复原状。滚轮缩放，按住右键拖动平移。"
 
 #. interface
 #: scripts/custom_missions/operations_page.gd
 msgid "MAP: EVENTS"
-msgstr "地图: 事件"
+msgstr "地图 · 事件"
 
 #. interface
 #: scripts/custom_missions/operations_page.gd
@@ -11541,7 +11541,7 @@ msgid ""
 "WATCH plays it with your TSF on the autopilot and a free camera: WASD moves, the mouse looks, the wheel zooms. Nothing can hurt your TSF while you watch. TAB follows each TSF of your flight in turn. F6 hands you the controls: on a wingmate, you take its place, and its pilot takes yours. F6 again goes back to watching. It works in FLY too.\n"
 "With your wing: on the mission board, pick it under CUSTOM MISSION, then prime the sortie as usual. Everyone flies the same one, even without the file.\n"
 "Custom missions are off the record. Nobody's pilot is lost, and nothing is credited."
-msgstr "Alone: 飞行 here, 或 自定义 MISSIONS 开启 该 main menu. EDIT there opens 任务 here.\nWATCH plays 它 与 你的 TSF 开启 该 autopilot 和 一免费 镜头: WASD moves, 该 mouse looks, 该 wheel zooms. Nothing 可以 hurt 你的 TSF while 你 watch. TAB follows 每个 TSF of 你的编队 在 转向. F6 hands 你 该 controls: 开启 一wingmate, 你 take 其 place, 和 其 卫士 takes yours. F6 再次 goes 后方 至 watching. 它 works 在 飞行 too.\n与 你的 wing: 开启 任务 board, pick 它 under 自定义 任务, then prime 该 出击 as usual. Everyone flies 该 same 一, even 没有 该 文件.\n自定义 missions 是 关闭 该 记录. Nobody's 卫士 是 失去, 和 nothing 是 credited."
+msgstr "单人游玩：直接在此点击“出击”，或从主菜单进入“自定义任务”（在那里点“编辑”也会回到此界面）。\n“观战”模式下你的战术机由自动驾驶控制，视角为自由镜头：WASD 移动、鼠标转向、滚轮缩放，观战期间机体不会受损。按 TAB 依次切换跟随编队各机。按 F6 接管控制：若正在跟随僚机，你会接替其机体，原卫士改飞你的机体；再按 F6 返回观战。此功能在“出击”中也可用。\n编队联机：在任务公告板的“自定义任务”栏中选中它，按常规流程准备出击。就算队友没有任务文件，所有人也会进入同一场任务。\n自定义任务不计入战绩：不会有卫士阵亡，也不记任何记录或奖励。"
 
 #. interface
 #: scripts/custom_missions/operations_page.gd
@@ -11553,17 +11553,17 @@ msgstr "分享"
 msgid ""
 "A custom mission is one small file in %APPDATA%\\Godot\\app_userdata\\NDIV\\operations. Send the file, and the other player puts it in the same folder.\n"
 "An AI agent can write one for you: see MISSION_KIT in the game folder."
-msgstr "一自定义 任务 是 一 小型 文件 在 %APPDATA%\\Godot\\app_userdata\\NDIV\\operations. Send 该 文件, 和 该 other player puts 它 在 该 same 文件夹.\n一AI agent 可以 write 一 用于 你: see MISSION_KIT 在 该 游戏 文件夹."
+msgstr "自定义任务保存在 %APPDATA%\\Godot\\app_userdata\\NDIV\\operations 目录下的单个小文件中。分享给其他玩家后，对方放进同一目录即可游玩。\nAI 助手也可以帮你编写任务：详见游戏目录中的 MISSION_KIT。"
 
 #. interface
 #: scripts/custom_missions/operations_page.gd
 msgid "OPEN A CUSTOM MISSION"
-msgstr "OPEN 一自定义 任务"
+msgstr "打开自定义任务"
 
 #. interface
 #: scripts/custom_missions/operations_page.gd
 msgid "SAVE AS"
-msgstr "保存 AS"
+msgstr "另存为"
 
 #. interface
 #: scripts/custom_missions/operations_page.gd
@@ -11578,7 +11578,7 @@ msgstr "1   任务"
 #. interface
 #: scripts/custom_missions/operations_page.gd
 msgid "2   RULES"
-msgstr "说明：2   RULES"
+msgstr "2   规则"
 
 #. interface
 #: scripts/custom_missions/operations_page.gd
@@ -11609,7 +11609,7 @@ msgstr "观战"
 #. interface
 #: scripts/custom_missions/operations_page.gd
 msgid "EDIT"
-msgstr "说明：EDIT"
+msgstr "编辑"
 
 #. interface
 #: scripts/custom_missions/operations_page.gd
@@ -11619,17 +11619,17 @@ msgstr "帮助"
 #. interface
 #: scripts/custom_missions/operations_page.gd
 msgid "No missions are available."
-msgstr "No missions 是 可用."
+msgstr "没有可用的任务。"
 
 #. interface
 #: scripts/custom_missions/operations_page.gd
 msgid "Hold for %s, then until the town is empty."
-msgstr "坚守 用于 %s, then until 该 town 是 empty."
+msgstr "坚守 %s，随后守至城镇全员撤离。"
 
 #. interface
 #: scripts/custom_missions/operations_page.gd
 msgid "Hold for %s, then RTB."
-msgstr "坚守 用于 %s, then RTB."
+msgstr "坚守 %s，随后返航。"
 
 #. interface
 #: scripts/custom_missions/operations_page.gd
@@ -11649,7 +11649,7 @@ msgstr "无剧情破防。"
 #. interface
 #: scripts/custom_missions/operations_page.gd
 msgid "Evacuation: until everyone is out."
-msgstr "Evacuation: until everyone 是 出局."
+msgstr "撤离：直至全员撤出。"
 
 #. interface
 #: scripts/custom_missions/operations_page.gd
@@ -11665,29 +11665,29 @@ msgstr "波次：， "
 #: scripts/custom_missions/operations_page.gd
 #, c-format
 msgid "Up to %d active BETA."
-msgstr "上 至 %d active BETA."
+msgstr "最多 %d 只活跃 BETA。"
 
 #. interface
 #: scripts/custom_missions/operations_page.gd
 #, c-format
 msgid "Respawns: %s."
-msgstr "说明：Respawns: %s."
+msgstr "重生：%s。"
 
 #. interface
 #: scripts/custom_missions/operations_page.gd
 #, c-format
 msgid "PvP: %s, %s."
-msgstr "说明：PvP: %s, %s."
+msgstr "PvP：%s，%s。"
 
 #. interface
 #: scripts/custom_missions/operations_page.gd
 msgid "Takeover on."
-msgstr "Takeover 开启."
+msgstr "已开启接管。"
 
 #. interface
 #: scripts/custom_missions/operations_page.gd
 msgid "Orbital drop."
-msgstr "说明：Orbital drop."
+msgstr "轨道空降。"
 
 #. interface
 #: scripts/custom_missions/operations_page.gd
@@ -11704,7 +11704,7 @@ msgstr "事件 %d 个%s。"
 #. interface
 #: scripts/custom_missions/operations_page.gd
 msgid "No changes."
-msgstr "No 更改."
+msgstr "无改动。"
 
 #. interface
 #: scripts/custom_missions/operations_page.gd
@@ -11714,7 +11714,7 @@ msgstr "固定随机种子"
 #. interface
 #: scripts/custom_missions/operations_page.gd
 msgid "   (NOT SAVED)"
-msgstr "说明：   (NOT SAVED)"
+msgstr "   （未保存）"
 
 #. interface
 #: scripts/custom_missions/operations_page.gd
@@ -11724,19 +11724,19 @@ msgstr "飞行"
 #. interface
 #: scripts/custom_missions/operations_page.gd
 msgid "Pick the mission to build on."
-msgstr "Pick 任务 至 build 开启."
+msgstr "选择作为基础的任务。"
 
 #. interface
 #: scripts/custom_missions/operations_page.gd
 #, c-format
 msgid "Your units and events are for %s. Start again on %s?"
-msgstr "你的 units 和 事件 是 用于 %s. 开始 再次 开启 %s?"
+msgstr "你当前的单位和事件适用于 %s。要改在 %s 上重新开始吗？"
 
 #. interface
 #: scripts/custom_missions/operations_page.gd
 #, c-format
 msgid "%s has unsaved changes. Replace it with %s?"
-msgstr "%s has unsaved 更改. Replace 它 与 %s?"
+msgstr "%s 有尚未保存的改动。要用 %s 替换吗？"
 
 #. interface
 #: scripts/custom_missions/operations_page.gd
@@ -11746,17 +11746,17 @@ msgstr "继续编辑"
 #. interface
 #: scripts/custom_missions/operations_page.gd
 msgid "REPLACE IT"
-msgstr "REPLACE 它"
+msgstr "替换"
 
 #. interface
 #: scripts/custom_missions/operations_page.gd
 msgid "START AGAIN"
-msgstr "开始 再次"
+msgstr "重新开始"
 
 #. interface
 #: scripts/custom_missions/operations_page.gd
 msgid "Left / right, or click, to change a rule. Changed rules are amber."
-msgstr "左 / 右, 或 点击, 至 更改 一rule. 已更改 rules 是 amber."
+msgstr "按左/右键或点击以修改规则。已修改的规则会显示为琥珀色。"
 
 #. interface
 #: scripts/custom_missions/operations_page.gd
@@ -11781,17 +11781,17 @@ msgstr "标准"
 #. interface
 #: scripts/custom_missions/operations_page.gd
 msgid "EVACUATION"
-msgstr "说明：EVACUATION"
+msgstr "撤离"
 
 #. interface
 #: scripts/custom_missions/operations_page.gd
 msgid "AS ORDERED"
-msgstr "说明：AS ORDERED"
+msgstr "按原定命令"
 
 #. interface
 #: scripts/custom_missions/operations_page.gd
 msgid "UNTIL ALL ARE OUT"
-msgstr "UNTIL 全部 是 出局"
+msgstr "直至全员撤离"
 
 #. interface
 #: scripts/custom_missions/operations_page.gd
@@ -11821,7 +11821,7 @@ msgstr "开始"
 #: scripts/custom_missions/operations_page.gd
 #: scripts/menu.gd
 msgid "ORBITAL DROP"
-msgstr "说明：ORBITAL DROP"
+msgstr "轨道空降"
 
 #. interface
 #: scripts/custom_missions/operations_page.gd
@@ -11841,7 +11841,7 @@ msgstr "BETA 波次"
 #. interface
 #: scripts/custom_missions/operations_page.gd
 msgid "ACTIVE BETA"
-msgstr "说明：ACTIVE BETA"
+msgstr "活跃 BETA 上限"
 
 #. interface
 #: scripts/custom_missions/operations_page.gd
@@ -11907,27 +11907,27 @@ msgstr "斗士级"
 #. interface
 #: scripts/custom_missions/operations_page.gd
 msgid "RESPAWNS AND PVP"
-msgstr "RESPAWNS 和 PVP"
+msgstr "重生与 PVP"
 
 #. interface
 #: scripts/custom_missions/operations_page.gd
 msgid "RESPAWNS"
-msgstr "说明：RESPAWNS"
+msgstr "重生"
 
 #. interface
 #: scripts/custom_missions/operations_page.gd
 msgid "3 EACH"
-msgstr "3 每个"
+msgstr "每人 3 次"
 
 #. interface
 #: scripts/custom_missions/operations_page.gd
 msgid "5 EACH"
-msgstr "5 每个"
+msgstr "每人 5 次"
 
 #. interface
 #: scripts/custom_missions/operations_page.gd
 msgid "10 EACH"
-msgstr "10 每个"
+msgstr "每人 10 次"
 
 #. interface
 #: scripts/custom_missions/operations_page.gd
@@ -11938,7 +11938,7 @@ msgstr "无限制"
 #. interface
 #: scripts/custom_missions/operations_page.gd
 msgid "TAKEOVER"
-msgstr "说明：TAKEOVER"
+msgstr "接管"
 
 #. interface, mission
 #: scripts/custom_missions/operations_page.gd
@@ -11952,12 +11952,12 @@ msgstr "模式"
 #. interface
 #: scripts/custom_missions/operations_page.gd
 msgid "CO-OP"
-msgstr "说明：CO-OP"
+msgstr "合作模式"
 
 #. interface
 #: scripts/custom_missions/operations_page.gd
 msgid "TEAMS"
-msgstr "说明：TEAMS"
+msgstr "团队对抗"
 
 #. interface
 #: scripts/custom_missions/operations_page.gd
@@ -11967,7 +11967,7 @@ msgstr "混战"
 #. interface
 #: scripts/custom_missions/operations_page.gd
 msgid "KILL GOAL"
-msgstr "说明：KILL GOAL"
+msgstr "击杀目标"
 
 #. interface
 #. Part of a longer text: joined to other words in the game.
@@ -11979,27 +11979,27 @@ msgstr "上一个 "
 #. Part of a longer text: joined to other words in the game.
 #: scripts/custom_missions/operations_page.gd
 msgid "Next "
-msgstr "说明：Next "
+msgstr "下一项："
 
 #. interface
 #: scripts/custom_missions/operations_page.gd
 msgid "PvP needs respawns. Set MODE to CO-OP to turn them off."
-msgstr "PvP 需要 respawns. Set MODE 至 CO-OP 至 转向 them 关闭."
+msgstr "PvP 模式必须开启重生。请将“模式”切回“合作模式”后再关闭重生。"
 
 #. interface
 #: scripts/custom_missions/operations_page.gd
 msgid "PvP needs respawns: RESPAWNS set to UNLIMITED."
-msgstr "PvP 需要 respawns: RESPAWNS set 至 UNLIMITED."
+msgstr "PvP 模式必须开启重生：已自动将“重生”设为无限。"
 
 #. interface
 #: scripts/custom_missions/operations_page.gd
 msgid "You changed the mission's own units on the MAP page, so GRADE and ROLL stay as they are. RESET MAP there frees them."
-msgstr "你 已更改 任务's 自有 units 开启 该 地图 page, so GRADE 和 ROLL 保持 as 它们 是. RESET 地图 there frees them."
+msgstr "你在“地图”页修改了任务自带单位，因此“评级”与“随机种子”保持锁定。在地图页点击“重置地图”即可解锁。"
 
 #. interface
 #: scripts/custom_missions/operations_page.gd
 msgid "Raise this with caution: every active BETA costs CPU. In multiplayer the host's PC does all of that work, so the host needs a good rig."
-msgstr "Raise 此 与 caution: 每 active BETA costs CPU. 在 multiplayer 该 host's PC does 全部 of 该 work, so 该 host 需要 一good rig."
+msgstr "请谨慎调高：每只活跃 BETA 都会消耗 CPU 性能。多人联机时所有运算均由主机承担，需要主机具备较高配置。"
 
 #. interface
 #: scripts/custom_missions/operations_page.gd
@@ -12015,18 +12015,18 @@ msgstr "：无时限"
 #: scripts/custom_missions/operations_page.gd
 #, c-format
 msgid "CUSTOM (%s)"
-msgstr "自定义 (%s)"
+msgstr "自定义（%s）"
 
 #. interface
 #. Part of a longer text: joined to other words in the game.
 #: scripts/custom_missions/operations_page.gd
 msgid "Could not save   /   "
-msgstr "Could not 保存   /   "
+msgstr "无法保存   /   "
 
 #. interface
 #: scripts/custom_missions/operations_page.gd
 msgid "Makes a new file. The ones you have are kept."
-msgstr "Makes 一新 文件. 该 ones 你 have 是 kept."
+msgstr "创建新文件，原有文件保持不变。"
 
 #. interface
 #: scripts/custom_missions/operations_page.gd
@@ -12036,53 +12036,53 @@ msgstr "名称中请包含字母或数字。"
 #. interface
 #: scripts/custom_missions/operations_page.gd
 msgid "Cannot open the custom missions folder."
-msgstr "无法 open 该 自定义 missions 文件夹."
+msgstr "无法打开自定义任务文件夹。"
 
 #. interface
 #: scripts/custom_missions/operations_page.gd
 msgid "YOURS"
-msgstr "说明：YOURS"
+msgstr "你的任务"
 
 #. interface
 #: scripts/custom_missions/operations_page.gd
 msgid "None yet. Pick an example and press EDIT to make your own."
-msgstr "无 yet. Pick 一example 和 press EDIT 至 make 你的 自有."
+msgstr "暂无任务。可选一个示例并点击“编辑”来创建你自己的任务。"
 
 #. interface
 #: scripts/custom_missions/operations_page.gd
 msgid "None yet. SAVE keeps the one you're making."
-msgstr "无 yet. 保存 keeps 该 一 你're making."
+msgstr "暂无任务。点击“保存”可保留你正在制作的任务。"
 
 #. interface
 #: scripts/custom_missions/operations_page.gd
 msgid "EXAMPLES"
-msgstr "说明：EXAMPLES"
+msgstr "示例任务"
 
 #. interface
 #. Part of a longer text: joined to other words in the game.
 #: scripts/custom_missions/operations_page.gd
 msgid "Invalid field in the file: "
-msgstr "无效 field 在 该 文件: "
+msgstr "文件中存在无效字段："
 
 #. interface
 #: scripts/custom_missions/operations_page.gd
 msgid "Invalid seed in the file."
-msgstr "无效 seed 在 该 文件."
+msgstr "文件中的随机种子无效。"
 
 #. interface
 #: scripts/custom_missions/operations_page.gd
 msgid "Invalid changes in the file."
-msgstr "无效 更改 在 该 文件."
+msgstr "文件中的改动内容无效。"
 
 #. interface
 #: scripts/custom_missions/operations_page.gd
 msgid "This mission is not available."
-msgstr "此 任务 是 not 可用."
+msgstr "此任务不可用。"
 
 #. interface
 #: scripts/custom_missions/operations_page.gd
 msgid "This mission cannot apply a timed hold."
-msgstr "此 任务 无法 apply 一timed 坚守."
+msgstr "此任务无法应用限时坚守。"
 
 #. interface
 #: scripts/custom_missions/operations_page.gd
@@ -12092,12 +12092,12 @@ msgstr "要保持堤防完好，须设置坚守时间或选择“无时限”。
 #. interface
 #: scripts/custom_missions/operations_page.gd
 msgid "This mission requires Laser-class targets."
-msgstr "此 任务 需要 光线级 targets."
+msgstr "此任务需要光线级目标。"
 
 #. interface
 #: scripts/custom_missions/operations_page.gd
 msgid "The mission could not be launched."
-msgstr "任务 could not be launched."
+msgstr "无法启动该任务。"
 
 #. interface
 #. Part of a longer text: joined to other words in the game.
@@ -12132,37 +12132,37 @@ msgstr "部署项名称不能包含“:”（%s）"
 #: scripts/custom_missions/placements.gd
 #, c-format
 msgid "At most %d forward command posts"
-msgstr "At 最多 %d forward command posts"
+msgstr "最多可设 %d 座前沿指挥所"
 
 #. interface
 #: scripts/custom_missions/placements.gd
 #, c-format
 msgid "At most %d respawn points"
-msgstr "At 最多 %d 重生 分数"
+msgstr "最多可设 %d 个重生点"
 
 #. interface
 #: scripts/custom_missions/placements.gd
 #, c-format
 msgid "At most %d TSF flights"
-msgstr "At 最多 %d TSF flights"
+msgstr "最多可设 %d 支战术机编队"
 
 #. interface
 #: scripts/custom_missions/placements.gd
 #, c-format
 msgid "At most %d placed Laser-class in all"
-msgstr "At 最多 %d placed 光线级 在 全部"
+msgstr "手动放置的光线级总数最多 %d 只"
 
 #. interface
 #: scripts/custom_missions/placements.gd
 #, c-format
 msgid "At most %d placed Fort-class in all"
-msgstr "At 最多 %d placed 要塞级 在 全部"
+msgstr "手动放置的要塞级总数最多 %d 只"
 
 #. interface
 #: scripts/custom_missions/placements.gd
 #, c-format
 msgid "At most %d placed Heavy Laser-class"
-msgstr "At 最多 %d placed 重光线级"
+msgstr "手动放置的重光线级最多 %d 只"
 
 #. interface
 #: scripts/custom_missions/placements.gd
@@ -12174,13 +12174,13 @@ msgstr "找不到要修改的项目：%s"
 #: scripts/custom_missions/placements.gd
 #, c-format
 msgid "%s: this map has no waves of its own: give it a wave set (WAVES)"
-msgstr "%s: 此 地图 has no 波次 of 其 自有: give 它 一波次组 (波次)"
+msgstr "%s：此地图没有自带波次，请在“波次”中为其创建波次组"
 
 #. interface
 #: scripts/custom_missions/placements.gd
 #, c-format
 msgid "\"route\" is a list of 1 to %d points, [[x, z], ...]"
-msgstr "\"航线\" 是 一列表 of 1 至 %d 分数, [[x, z], ...]"
+msgstr "“route”须为包含 1 至 %d 个坐标点的列表，格式为 [[x, z], ...]"
 
 #. interface
 #: scripts/custom_missions/placements.gd
@@ -12192,7 +12192,7 @@ msgstr "“%s”为群内占比，取值 0 至 %.1f"
 #: scripts/custom_missions/placements.gd
 #, c-format
 msgid "\"lasers\" is how many Laser-class go with the herd, 0 to %d"
-msgstr "\"lasers\" 是 how many 光线级 go 与 该 herd, 0 至 %d"
+msgstr "“lasers”表示随虫群出动的光线级数量，范围 0 至 %d"
 
 #. interface
 #: scripts/custom_missions/placements.gd
@@ -12204,7 +12204,7 @@ msgstr "“spread”范围为 %.1f 至 %.1f"
 #: scripts/custom_missions/placements.gd
 #, c-format
 msgid "%s%s (%d BETA) are close enough to wake together. Only %d BETA think at once, %d of them kept for BETA near the pilots; the rest wait in the mass. Spread them %d m or more apart, or hold some back (ATTACKS AT)."
-msgstr "%s%s (%d BETA) 是 close enough 至 wake together. 仅 %d BETA think at once, %d of them kept 用于 BETA 附近 该 pilots; 该 rest wait 在 该 mass. Spread them %d m 或 更多 apart, 或 坚守 some 后方 (ATTACKS AT)."
+msgstr "%s%s（%d 只 BETA）距离过近，会同时苏醒。全战场最多同时有 %d 只 BETA 独立思考（其中 %d 个名额预留给卫士附近），其余会在虫群中等待。请将间距拉大至 %d 米以上，或为部分虫群设置延迟进攻（进攻时间）。"
 
 #. interface
 #: scripts/custom_missions/placements.gd
@@ -12339,19 +12339,19 @@ msgstr "两个事件同名：%s"
 #: scripts/custom_missions/placements.gd
 #, c-format
 msgid "%s: raise names a placed Heavy Laser-class or Fort-class that arrives later (op_<its id>), not %s"
-msgstr "%s: raise names 一placed 重光线级 或 要塞级 该 arrives later (op_<其 id>), not %s"
+msgstr "%s：raise 须指定一个延迟到达的手动放置重光线级或要塞级（op_<其 id>），而不是 %s"
 
 #. interface
 #: scripts/custom_missions/placements.gd
 #, c-format
 msgid "%s: packsay's clip is res://data/custom_missions/<mod id>/audio/<file>.ogg, .mp3 or .wav, not %s"
-msgstr "%s: packsay's clip 是 res://data/custom_missions/<模组 id>/音频/<文件>.ogg, .mp3 或 .wav, not %s"
+msgstr "%s：packsay 的音频片段须为 res://data/custom_missions/<mod id>/audio/<file>.ogg、.mp3 或 .wav，而不是 %s"
 
 #. interface
 #: scripts/custom_missions/placements.gd
 #, c-format
 msgid "%s: sound's clip is res://data/custom_missions/<mod id>/audio/<file>.ogg, .mp3 or .wav, not %s"
-msgstr "%s: 声音's clip 是 res://data/custom_missions/<模组 id>/音频/<文件>.ogg, .mp3 或 .wav, not %s"
+msgstr "%s：sound 的音频片段须为 res://data/custom_missions/<mod id>/audio/<file>.ogg、.mp3 或 .wav，而不是 %s"
 
 #. interface
 #: scripts/custom_missions/placements.gd
@@ -12811,7 +12811,7 @@ msgstr "%s：坚守"
 #: scripts/custom_missions/variant.gd
 #, c-format
 msgid "Not a custom mission file (format %s)"
-msgstr "Not 一自定义 任务 文件 (format %s)"
+msgstr "不是有效的自定义任务文件（格式 %s）"
 
 #. interface
 #: scripts/custom_missions/variant.gd
@@ -12833,7 +12833,7 @@ msgstr "光线级"
 #. interface
 #: scripts/custom_missions/variant.gd
 msgid "the Heavy Laser-class"
-msgstr "该 重光线级"
+msgstr "重光线级"
 
 #. interface
 #: scripts/custom_missions/variant.gd
@@ -12848,7 +12848,7 @@ msgstr "移动或移除任务原有单位需要固定种子"
 #. interface
 #: scripts/custom_missions/variant.gd
 msgid "Until everyone is out needs a hold time or no end"
-msgstr "Until everyone 是 出局 需要 一坚守 time 或 no end"
+msgstr "选择“直至全员撤离”需要设定坚守时间或“不限”"
 
 #. interface
 #: scripts/custom_missions/variant.gd
@@ -12880,7 +12880,7 @@ msgstr "没有名为 %s 的天气"
 #. interface
 #: scripts/custom_missions/variant.gd
 msgid "A kill goal needs \"pvp\""
-msgstr "一kill goal 需要 \"pvp\""
+msgstr "设定击杀目标需要开启 \"pvp\""
 
 #. interface
 #: scripts/custom_missions/variant.gd
@@ -12892,7 +12892,7 @@ msgstr "未知改动“%s”"
 #. Part of a longer text: joined to other words in the game.
 #: scripts/custom_missions/variant.gd
 msgid "The waves: "
-msgstr "该 波次: "
+msgstr "波次："
 
 #. interface
 #: scripts/custom_missions/variant.gd
@@ -12907,17 +12907,17 @@ msgstr "标题长度须为 1 至 60 个字符"
 #. interface
 #: scripts/custom_missions/variant.gd
 msgid "Hold %s, then till the town is empty"
-msgstr "坚守 %s, then till 该 town 是 empty"
+msgstr "坚守 %s，随后守至城镇清空"
 
 #. interface
 #: scripts/custom_missions/variant.gd
 msgid "Hold %s, then RTB"
-msgstr "坚守 %s, then RTB"
+msgstr "坚守 %s，随后返航"
 
 #. interface
 #: scripts/custom_missions/variant.gd
 msgid "No end: hold till you withdraw"
-msgstr "No end: 坚守 till 你 withdraw"
+msgstr "无时限：坚守至你撤退"
 
 #. interface
 #: scripts/custom_missions/variant.gd
@@ -12927,7 +12927,7 @@ msgstr "无光线级"
 #. interface
 #: scripts/custom_missions/variant.gd
 msgid "no Heavy Laser-class"
-msgstr "no 重光线级"
+msgstr "无重光线级"
 
 #. interface
 #: scripts/custom_missions/variant.gd
@@ -12938,7 +12938,7 @@ msgstr "无要塞级"
 #: scripts/custom_missions/variant.gd
 #, c-format
 msgid "%d active BETA"
-msgstr "说明：%d active BETA"
+msgstr "%d 只活跃 BETA"
 
 #. interface
 #: scripts/custom_missions/variant.gd
@@ -12956,29 +12956,29 @@ msgstr "沿用原任务"
 #. interface
 #: scripts/custom_missions/variant.gd
 msgid "UNLIMITED RESPAWNS"
-msgstr "说明：UNLIMITED RESPAWNS"
+msgstr "无限重生"
 
 #. interface
 #: scripts/custom_missions/variant.gd
 #, c-format
 msgid "%d RESPAWN%s EACH"
-msgstr "%d 重生%s 每个"
+msgstr "每人 %d 次重生%s"
 
 #. interface
 #: scripts/custom_missions/variant.gd
 msgid "TEAMS PVP"
-msgstr "说明：TEAMS PVP"
+msgstr "团队 PVP"
 
 #. interface
 #: scripts/custom_missions/variant.gd
 msgid "FREE FOR ALL PVP"
-msgstr "免费 用于 全部 PVP"
+msgstr "混战 PVP"
 
 #. interface
 #: scripts/custom_missions/variant.gd
 #, c-format
 msgid ", FIRST TO %d KILLS"
-msgstr ", 第一 至 %d 击杀"
+msgstr "，率先 %d 杀获胜"
 
 #. interface, mission
 #: scripts/custom_missions/variant.gd
@@ -12989,7 +12989,7 @@ msgstr "坚守至城镇撤空"
 #. interface
 #: scripts/custom_missions/variant.gd
 msgid "THE LAST BUSES ARE LOADING"
-msgstr "该 最后 BUSES 是 LOADING"
+msgstr "最后一批撤离巴士正在登车"
 
 #. interface
 #: scripts/custom_missions/waves.gd
@@ -13010,7 +13010,7 @@ msgstr "仅战车级"
 #: scripts/custom_missions/waves.gd
 #, c-format
 msgid "%s (%d BETA) are close enough to wake together. Only %d think at once, %d of them kept for BETA near a pilot; the rest wait in the mass. Spread them %d m or more apart, or bring some in later (an arrival time or a reserve)."
-msgstr "%s (%d BETA) 是 close enough 至 wake together. 仅 %d think at once, %d of them kept 用于 BETA 附近 一卫士; 该 rest wait 在 该 mass. Spread them %d m 或 更多 apart, 或 bring some 在 later (一arrival time 或 一reserve)."
+msgstr "%s（%d 只 BETA）距离过近，会同时苏醒。最多同时有 %d 只独立思考（其中 %d 个名额预留给卫士附近），其余会在虫群中等待。请将间距拉大至 %d 米以上，或安排部分稍后到达（设置到达时间或设为预备队）。"
 
 #. interface
 #. Part of a longer text: joined to other words in the game.
@@ -13063,7 +13063,7 @@ msgstr "无法另存为 %s"
 #. interface
 #: scripts/custom_pilots.gd
 msgid "custom pilot md5"
-msgstr "自定义 卫士 md5"
+msgstr "自定义卫士 MD5"
 
 #. interface
 #: scripts/custom_pilots.gd
@@ -13241,7 +13241,7 @@ msgstr "模型有 %d 个三角面，上限为 %d 个"
 #. interface
 #: scripts/custom_pilots_page.gd
 msgid "Clothing may not fit a custom body, and wardrobe items may not show on it. Use this body anyway?"
-msgstr "Clothing may not fit 一自定义 机体, 和 wardrobe items may not show 开启 它. Use 此 机体 anyway?"
+msgstr "服装可能无法贴合自定义体型，衣橱中的装扮也可能无法显示。仍要使用此体型吗？"
 
 #. interface
 #: scripts/custom_pilots_page.gd
@@ -13267,7 +13267,7 @@ msgstr "将基地中的一名卫士替换为你自己的角色（VRM 或 GLB）�
 #. interface
 #: scripts/custom_pilots_page.gd
 msgid "Your own pilot too. In multiplayer the others see your picture, and your body only if they have the same file."
-msgstr "你的 自有 卫士 too. 在 multiplayer 该 others see 你的 图片, 和 你的 机体 仅 if 它们 have 该 same 文件."
+msgstr "也可用于你自己的卫士。多人联机时其他玩家能看到你的头像，但只有在对方也拥有相同文件时才能看到你的自定义体型。"
 
 #. interface
 #: scripts/custom_pilots_page.gd
@@ -13317,12 +13317,12 @@ msgstr "无法使用：%s。"
 msgid ""
 "%s\n"
 "you: a picture and a body"
-msgstr "%s\n你: 一图片 和 一机体"
+msgstr "%s\n你自己：头像与体型"
 
 #. interface
 #: scripts/custom_pilots_page.gd
 msgid "USE IT"
-msgstr "USE 它"
+msgstr "确认使用"
 
 #. interface
 #: scripts/custom_pilots_page.gd
@@ -13576,27 +13576,27 @@ msgstr "被击落：敌方 TSF"
 #. interface
 #: scripts/death_cause.gd
 msgid "CUT DOWN: HOSTILE TSF"
-msgstr "CUT 下: HOSTILE TSF"
+msgstr "遭斩杀：敌方 TSF"
 
 #. interface
 #: scripts/death_cause.gd
 msgid "IMPALED: FORT-CLASS"
-msgstr "IMPALED: 要塞级"
+msgstr "遭贯穿：要塞级"
 
 #. interface
 #: scripts/death_cause.gd
 msgid "CRUSHED: FORT-CLASS"
-msgstr "CRUSHED: 要塞级"
+msgstr "遭碾压：要塞级"
 
 #. interface
 #: scripts/death_cause.gd
 msgid "STRUCK DOWN: FORT-CLASS"
-msgstr "STRUCK 下: 要塞级"
+msgstr "遭重击：要塞级"
 
 #. interface
 #: scripts/death_cause.gd
 msgid "DISSOLVED: FORT-CLASS"
-msgstr "DISSOLVED: 要塞级"
+msgstr "遭酸液溶解：要塞级"
 
 #. interface
 #: scripts/death_cause.gd
@@ -13631,27 +13631,27 @@ msgstr "被敌方 TSF 击落"
 #. interface
 #: scripts/death_cause.gd
 msgid "Cut down by a hostile TSF"
-msgstr "Cut 下 by 一hostile TSF"
+msgstr "被敌方 TSF 斩杀"
 
 #. interface
 #: scripts/death_cause.gd
 msgid "Impaled by a Fort-class"
-msgstr "Impaled by 一要塞级"
+msgstr "被要塞级贯穿"
 
 #. interface
 #: scripts/death_cause.gd
 msgid "Crushed by a Fort-class"
-msgstr "Crushed by 一要塞级"
+msgstr "被要塞级碾压"
 
 #. interface
 #: scripts/death_cause.gd
 msgid "Struck down by a Fort-class"
-msgstr "Struck 下 by 一要塞级"
+msgstr "被要塞级重击致死"
 
 #. interface
 #: scripts/death_cause.gd
 msgid "Dissolved by Fort-class acid"
-msgstr "Dissolved by 要塞级 acid"
+msgstr "被要塞级酸液溶解"
 
 #. interface
 #: scripts/death_log.gd
@@ -13926,37 +13926,37 @@ msgstr "灾难性撞击"
 #. interface
 #: scripts/dive/insertion.gd
 msgid "PODS LOCKED"
-msgstr "说明：PODS LOCKED"
+msgstr "空降舱锁定"
 
 #. interface
 #: scripts/dive/insertion.gd
 msgid "POD RELEASE"
-msgstr "说明：POD RELEASE"
+msgstr "空降舱释放"
 
 #. interface
 #: scripts/dive/insertion.gd
 msgid "PAIR DIVERGENCE"
-msgstr "说明：PAIR DIVERGENCE"
+msgstr "双舱分离"
 
 #. interface
 #: scripts/dive/insertion.gd
 msgid "ORBITAL DIVE"
-msgstr "说明：ORBITAL DIVE"
+msgstr "轨道突入"
 
 #. interface
 #: scripts/dive/insertion.gd
 msgid "PLASMA  /  LINK DEGRADED"
-msgstr "说明：PLASMA  /  LINK DEGRADED"
+msgstr "等离子鞘  /  链路衰减"
 
 #. interface
 #: scripts/dive/insertion.gd
 msgid "CLOUD LAYER"
-msgstr "说明：CLOUD LAYER"
+msgstr "穿越云层"
 
 #. interface
 #: scripts/dive/insertion.gd
 msgid "CHAFF   /   LASER-CLASS"
-msgstr "CHAFF   /   光线级"
+msgstr "箔条散布   /   光线级警戒"
 
 #. interface
 #: scripts/dive/insertion.gd
@@ -13966,33 +13966,33 @@ msgstr "最终进近"
 #. interface
 #: scripts/dive/insertion.gd
 msgid "SHELL RELEASE"
-msgstr "说明：SHELL RELEASE"
+msgstr "外壳抛离"
 
 #. interface
 #: scripts/dive/insertion.gd
 msgid "MAX BURN"
-msgstr "说明：MAX BURN"
+msgstr "最大推力减速"
 
 #. interface
 #: scripts/dive/telemetry.gd
 msgid "SOUTH AVE"
-msgstr "说明：SOUTH AVE"
+msgstr "南大道"
 
 #. interface
 #: scripts/dive/telemetry.gd
 msgid "LZ A"
-msgstr "说明：LZ A"
+msgstr "着陆区 A"
 
 #. interface
 #: scripts/dive/telemetry.gd
 msgid "RCV  01   /   VENTRAL"
-msgstr "说明：RCV  01   /   VENTRAL"
+msgstr "再入舱 01   /   腹部视角"
 
 #. interface
 #. Part of a longer text: joined to other words in the game.
 #: scripts/dive/telemetry.gd
 msgid "EURASIA   /   "
-msgstr "说明：EURASIA   /   "
+msgstr "欧亚大陆   /   "
 
 #. interface, mission, place name
 #: scripts/dive/telemetry.gd
@@ -14007,32 +14007,32 @@ msgstr "南大街"
 #. interface
 #: scripts/dive/telemetry.gd
 msgid "LANDING ZONE A"
-msgstr "说明：LANDING ZONE A"
+msgstr "着陆区 A"
 
 #. interface
 #: scripts/dive/telemetry.gd
 msgid "AGL   M"
-msgstr "说明：AGL   M"
+msgstr "离地高   米"
 
 #. interface
 #: scripts/dive/telemetry.gd
 msgid "ALT   M"
-msgstr "说明：ALT   M"
+msgstr "高度   米"
 
 #. interface
 #: scripts/dive/telemetry.gd
 msgid "ALT   KM"
-msgstr "说明：ALT   KM"
+msgstr "高度   公里"
 
 #. interface
 #: scripts/dive/telemetry.gd
 msgid "SEC"
-msgstr "说明：SEC"
+msgstr "秒"
 
 #. interface
 #: scripts/dive/telemetry.gd
 msgid "PAIRED   /   02"
-msgstr "说明：PAIRED   /   02"
+msgstr "双机编组   /   02"
 
 #. interface
 #: scripts/dive/telemetry.gd
@@ -14043,80 +14043,80 @@ msgstr "编队   /   04"
 #: scripts/dive/telemetry.gd
 #, c-format
 msgid "DEFLECTED    %02d"
-msgstr "说明：DEFLECTED    %02d"
+msgstr "已偏折    %02d"
 
 #. interface
 #: scripts/dive/telemetry.gd
 #, c-format
 msgid "BETA DOWN    %03d"
-msgstr "BETA 下    %03d"
+msgstr "击杀 BETA    %03d"
 
 #. interface
 #: scripts/dive/telemetry.gd
 msgid "V   /   CINEMATIC      ENTER   /   SKIP"
-msgstr "说明：V   /   CINEMATIC      ENTER   /   SKIP"
+msgstr "V   /   电影视角      ENTER   /   跳过"
 
 #. interface
 #: scripts/dive/telemetry.gd
 msgid "ESC AGAIN   /   MENU"
-msgstr "ESC 再次   /   MENU"
+msgstr "再按 ESC   /   菜单"
 
 #. interface
 #: scripts/dive/telemetry.gd
 msgid "DROP"
-msgstr "说明：DROP"
+msgstr "空降"
 
 #. interface
 #: scripts/dive/telemetry.gd
 msgid "SPLIT"
-msgstr "说明：SPLIT"
+msgstr "分离"
 
 #. interface
 #: scripts/dive/telemetry.gd
 msgid "SHUTTLE   /   01"
-msgstr "说明：SHUTTLE   /   01"
+msgstr "穿梭机   /   01"
 
 #. interface
 #: scripts/dive/telemetry.gd
 msgid "RCV   /   EXTERNAL"
-msgstr "说明：RCV   /   EXTERNAL"
+msgstr "再入舱   /   外部视角"
 
 #. interface
 #: scripts/dive/telemetry.gd
 msgid "TSF   /   CHASE"
-msgstr "说明：TSF   /   CHASE"
+msgstr "战术机   /   追踪视角"
 
 #. interface
 #: scripts/dive/telemetry.gd
 msgid "ORBITAL   /   SURVEY"
-msgstr "说明：ORBITAL   /   SURVEY"
+msgstr "轨道   /   俯瞰视角"
 
 #. interface
 #. Part of a longer text: joined to other words in the game.
 #: scripts/dive/telemetry.gd
 msgid "LZ   /   "
-msgstr "说明：LZ   /   "
+msgstr "着陆区   /   "
 
 #. interface
 #: scripts/dive/telemetry.gd
 msgid "LZ A   /   GROUND"
-msgstr "说明：LZ A   /   GROUND"
+msgstr "着陆区 A   /   地面视角"
 
 #. interface
 #: scripts/dive/telemetry.gd
 msgid "RCV   /   HULL  02"
-msgstr "说明：RCV   /   HULL  02"
+msgstr "再入舱   /   舱体 02"
 
 #. interface
 #: scripts/dive/telemetry.gd
 #, c-format
 msgid "%05.1f KM"
-msgstr "说明：%05.1f KM"
+msgstr "%05.1f 公里"
 
 #. interface
 #: scripts/dive/telemetry.gd
 msgid "AGL"
-msgstr "说明：AGL"
+msgstr "离地高"
 
 #. interface
 #: scripts/dive/telemetry.gd
@@ -14136,17 +14136,17 @@ msgstr "下降"
 #. interface
 #: scripts/dive/telemetry.gd
 msgid "TSFs DOWN"
-msgstr "TSFs 下"
+msgstr "战术机着陆"
 
 #. interface
 #: scripts/dive/telemetry.gd
 msgid "V   /   POD CAM       ENTER   /   SKIP"
-msgstr "说明：V   /   POD CAM       ENTER   /   SKIP"
+msgstr "V   /   舱体镜头       ENTER   /   跳过"
 
 #. interface
 #: scripts/dive/telemetry.gd
 msgid "B  /  EAST"
-msgstr "说明：B  /  EAST"
+msgstr "B  /  东区"
 
 #. interface, radio, character
 #: scripts/drift_ambush.gd
@@ -14292,18 +14292,18 @@ msgstr "不是 JSON 对象"
 #: scripts/equipment.gd
 #, c-format
 msgid "\"picker\" must be one of %s: left out"
-msgstr "\"picker\" 必须 be 一 of %s: 忽略"
+msgstr "“picker”须为 %s 之一，已忽略"
 
 #. interface
 #: scripts/equipment.gd
 msgid "\"pylon\" must be an object: left out"
-msgstr "\"pylon\" 必须 be 一对象: 忽略"
+msgstr "“pylon”须为对象，已忽略"
 
 #. interface
 #: scripts/equipment.gd
 #, c-format
 msgid "pylon \"%s\" must be [x, y, z] (each within %d): left out"
-msgstr "pylon \"%s\" 必须 be [x, y, z] (每个 在……以内 %d): 忽略"
+msgstr "挂架“%s”须为 [x, y, z]（各分量在 ±%d 以内），已忽略"
 
 #. interface
 #: scripts/equipment.gd
@@ -14318,13 +14318,13 @@ msgstr "\"calibre\" 须填写毫米数或几个字母，已忽略"
 #. interface
 #: scripts/equipment.gd
 msgid "\"drag\" must be a number: left out"
-msgstr "\"拖动\" 必须 be 一数字: 忽略"
+msgstr "“drag”须为数字，已忽略"
 
 #. interface
 #: scripts/equipment.gd
 #, c-format
 msgid "\"drag\" %s -> %s (%s to %s)"
-msgstr "\"拖动\" %s -> %s (%s 至 %s)"
+msgstr "“drag”%s → %s（%s 至 %s）"
 
 #. interface
 #: scripts/equipment.gd
@@ -14391,12 +14391,12 @@ msgstr "\"sounds\" 必须是一个对象：已忽略"
 #. interface
 #: scripts/equipment.gd
 msgid "\"muzzle\" must be [x, y, z] in metres (each within 50): the model's origin"
-msgstr "\"muzzle\" 必须 be [x, y, z] 在 metres (每个 在……以内 50): 该 model's origin"
+msgstr "“muzzle”须为以米为单位的 [x, y, z]（各分量在 ±50 以内），已改用模型原点"
 
 #. interface
 #: scripts/equipment_picker.gd
 msgid "FAVOURITES"
-msgstr "说明：FAVOURITES"
+msgstr "收藏"
 
 #. interface
 #: scripts/equipment_picker.gd
@@ -14414,22 +14414,22 @@ msgstr "双手持刀"
 #. interface
 #: scripts/equipment_picker.gd
 msgid "BLADE"
-msgstr "说明：BLADE"
+msgstr "近战刀刃"
 
 #. interface
 #: scripts/equipment_picker.gd
 msgid "CLOSE  [ESC]"
-msgstr "说明：CLOSE  [ESC]"
+msgstr "关闭  [ESC]"
 
 #. interface
 #: scripts/equipment_picker.gd
 msgid "search: name, description or id"
-msgstr "search: 名称, description 或 id"
+msgstr "搜索：名称、说明或 ID"
 
 #. interface
 #: scripts/equipment_picker.gd
 msgid "NOTHING MATCHES"
-msgstr "说明：NOTHING MATCHES"
+msgstr "没有匹配项"
 
 #. interface
 #: scripts/equipment_picker.gd
@@ -14440,17 +14440,17 @@ msgstr "已装备"
 #. interface
 #: scripts/equipment_picker.gd
 msgid "%s  fit      %s  favourite      %s / %s  filter      %s  search      %s  close"
-msgstr "说明：%s  fit      %s  favourite      %s / %s  filter      %s  search      %s  close"
+msgstr "%s  装配      %s  收藏      %s / %s  筛选      %s  搜索      %s  关闭"
 
 #. interface
 #: scripts/equipment_picker.gd
 msgid "CLOSE  [%s]"
-msgstr "说明：CLOSE  [%s]"
+msgstr "关闭  [%s]"
 
 #. interface
 #: scripts/equipment_picker.gd
 msgid "CLICK / ENTER  fit      STAR / F  favourite      TAB  filter      ARROWS  move      TYPE  search      ESC  close"
-msgstr "点击 / ENTER  fit      STAR / F  favourite      TAB  filter      ARROWS  移动      TYPE  search      ESC  close"
+msgstr "点击 / ENTER  装配      星标 / F  收藏      TAB  筛选      方向键  移动      输入文字  搜索      ESC  关闭"
 
 #. interface, mission, place name
 #: scripts/evac.gd
@@ -15145,7 +15145,7 @@ msgstr "   风格 x%d"
 #. Part of a longer text: joined to other words in the game.
 #: scripts/evac_scooter.gd
 msgid "   BETA CLOSE x2"
-msgstr "说明：   BETA CLOSE x2"
+msgstr "   贴近 BETA x2"
 
 #. interface
 #: scripts/evac_scooter_model.gd
@@ -15892,7 +15892,7 @@ msgstr "无长机 - 编队链路中断"
 #. interface
 #: scripts/formation.gd
 msgid "FORMATION RELEASED - COLLISION WARNING"
-msgstr "FORMATION RELEASED - 碰撞 警告"
+msgstr "编队已解除 - 碰撞警告"
 
 #. interface
 #: scripts/formation.gd
@@ -17381,22 +17381,22 @@ msgstr "HAF 已授权  [U]"
 #. interface
 #: scripts/haf.gd
 msgid "TSA — NO NOE, LOW HOVER ONLY"
-msgstr "TSA——NO NOE, 低 HOVER 仅"
+msgstr "TSA — 无法 NOE 贴地飞行，仅可低空悬停"
 
 #. interface
 #: scripts/haf.gd
 msgid "TSA — NO HAF"
-msgstr "说明：TSA——NO HAF"
+msgstr "TSA — 无法执行高空飞行（HAF）"
 
 #. interface
 #: scripts/haf.gd
 msgid "TSA — NO DASHES"
-msgstr "说明：TSA——NO DASHES"
+msgstr "TSA — 无法冲刺"
 
 #. interface
 #: scripts/haf.gd
 msgid "TSA — NO SPINS OR VAULTS"
-msgstr "TSA——NO SPINS 或 VAULTS"
+msgstr "TSA — 无法旋身或翻越"
 
 #. interface
 #: scripts/hall_wall.gd
@@ -17734,37 +17734,37 @@ msgstr "玩家会直接连接你的电脑。即使设置了密码，任何点击
 #. interface
 #: scripts/host_settings.gd
 msgid "WING SIZE"
-msgstr "说明：WING SIZE"
+msgstr "编队规模"
 
 #. interface
 #: scripts/host_settings.gd
 msgid "4 PILOTS"
-msgstr "说明：4 PILOTS"
+msgstr "4 名卫士"
 
 #. interface
 #: scripts/host_settings.gd
 msgid "8 PILOTS (EXPERIMENTAL)"
-msgstr "说明：8 PILOTS (EXPERIMENTAL)"
+msgstr "8 名卫士（实验性）"
 
 #. interface
 #: scripts/host_settings.gd
 msgid "   LEAD"
-msgstr "说明：   LEAD"
+msgstr "   长机"
 
 #. interface
 #: scripts/host_settings.gd
 msgid "AI (YOU FLY 04)"
-msgstr "AI (你 飞行 04)"
+msgstr "AI（你驾驶 04 号机）"
 
 #. interface
 #: scripts/host_settings.gd
 msgid "YOU (YOU FLY 01)"
-msgstr "你 (你 飞行 01)"
+msgstr "你（你驾驶 01 号机）"
 
 #. interface
 #: scripts/host_settings.gd
 msgid "8 PILOTS: one flight of up to eight. The AI fill 01-04 only. Missions are tuned for four. LEAD YOU: you fly 01, the others follow you; it applies the next time you host."
-msgstr "8 PILOTS: 一 编队 of 上 至 eight. 该 AI fill 01-04 仅. Missions 是 tuned 用于 四. LEAD 你: 你 飞行 01, 该 others follow 你; 它 applies 该 next time 你 host."
+msgstr "8 名卫士：单支编队最多可容纳 8 人；AI 仅补位 01-04 号机，任务平衡仍按 4 人设计。长机选“你”时，你驾驶 01 号机领飞，其余队友跟随，下次建立房间时生效。"
 
 #. interface
 #: scripts/host_settings.gd
@@ -17879,18 +17879,18 @@ msgstr "\n编队：%d 名卫士%s     长机：%s"
 #. interface
 #: scripts/host_settings.gd
 msgid "you (01)"
-msgstr "你 (01)"
+msgstr "你（01）"
 
 #. interface
 #: scripts/host_settings.gd
 msgid "AI (you fly 04)"
-msgstr "AI (你 飞行 04)"
+msgstr "AI（你驾驶 04 号机）"
 
 #. interface
 #. Part of a longer text: joined to other words in the game.
 #: scripts/host_settings.gd
 msgid " (applies the next time you host)"
-msgstr " (applies 该 next time 你 host)"
+msgstr "（下次建房时生效）"
 
 #. interface
 #. Part of a longer text: joined to other words in the game.
@@ -18289,7 +18289,7 @@ msgstr "目视发现 - 保持低空 激光照射 0123456789"
 #. interface
 #: scripts/hud.gd
 msgid "低空維持 高度注意 TO SPARE BELOW CEILING m 0123456789"
-msgstr "低空維持 高度注意 至 SPARE BELOW CEILING m 0123456789"
+msgstr "低空维持 高度注意 裕度 低于激光限高 m 0123456789"
 
 #. interface
 #: scripts/hud.gd
@@ -18407,7 +18407,7 @@ msgstr "油量告急  %d%%"
 #. interface
 #: scripts/hud.gd
 msgid "ACTUATOR OVERLOAD - SAFETY LOCKOUT"
-msgstr "说明：ACTUATOR OVERLOAD - SAFETY LOCKOUT"
+msgstr "执行器过载 - 安全锁定"
 
 #. interface
 #: scripts/hud.gd
@@ -18737,12 +18737,12 @@ msgstr "加速已锁定"
 #. interface
 #: scripts/hud.gd
 msgid "SAFETY LOCKOUT"
-msgstr "说明：SAFETY LOCKOUT"
+msgstr "安全锁定"
 
 #. interface
 #: scripts/hud.gd
 msgid "SERVO"
-msgstr "说明：SERVO"
+msgstr "伺服"
 
 #. interface
 #: scripts/hud.gd
@@ -18815,7 +18815,7 @@ msgstr "晋升：%s"
 #: scripts/hud.gd
 #: scripts/settings_rows.gd
 msgid "OTHER FLIGHT"
-msgstr "OTHER 编队"
+msgstr "另一编队"
 
 #. interface
 #: scripts/hud.gd
@@ -19621,22 +19621,22 @@ msgstr "风格 x%d    分数 %d    最高 %d"
 #. interface
 #: scripts/hud.gd
 msgid "12 KM"
-msgstr "12 千米"
+msgstr "12 公里"
 
 #. interface
 #: scripts/hud.gd
 msgid "6 KM"
-msgstr "6 千米"
+msgstr "6 公里"
 
 #. interface
 #: scripts/hud.gd
 msgid "3 KM"
-msgstr "3 千米"
+msgstr "3 公里"
 
 #. interface
 #: scripts/hud.gd
 msgid "1.5 KM"
-msgstr "1.5 千米"
+msgstr "1.5 公里"
 
 #. interface
 #: scripts/hud.gd
@@ -19665,7 +19665,7 @@ msgstr "维持低空  距上限 %d m"
 #. interface
 #: scripts/hud.gd
 msgid "高度注意  %d m BELOW CEILING"
-msgstr "高度注意  %d m BELOW CEILING"
+msgstr "高度注意  低于上限 %d m"
 
 #. interface
 #: scripts/hud.gd
@@ -19751,13 +19751,13 @@ msgstr "另一编队"
 #: scripts/hud.gd
 #, c-format
 msgid "SLOT %02d"
-msgstr "位置 %02d"
+msgstr "机位 %02d"
 
 #. interface
 #: scripts/hud.gd
 #, c-format
 msgid "%s   %d / %d   SPACE / CLICK: next   RIGHT CLICK: back"
-msgstr "%s   %d / %d   SPACE / 点击: next   右 点击: 后方"
+msgstr "%s   %d / %d   空格 / 左键：下一项   右键：返回"
 
 #. interface
 #. Part of a longer text: joined to other words in the game.
@@ -21071,17 +21071,17 @@ msgstr "已购买：%s。\n已放入你房间的衣柜。"
 msgid ""
 "%s: %s.\n"
 "You carry it out of the machine."
-msgstr "%s: %s.\n你 carry 它 出局 of 该 machine."
+msgstr "%s：%s。\n你会随身带出驾驶舱。"
 
 #. interface
 #: scripts/iso_quarters.gd
 msgid "Bought"
-msgstr "说明：Bought"
+msgstr "已购入"
 
 #. interface
 #: scripts/iso_quarters.gd
 msgid "Carried"
-msgstr "说明：Carried"
+msgstr "已携带"
 
 #. interface
 #. Part of a longer text: joined to other words in the game.
@@ -21279,7 +21279,7 @@ msgstr "肩部机炮自动射击（自行索敌开火）"
 #. interface
 #: scripts/key_binds.gd
 msgid "EXTRA PYLONS: AUTO / FORWARD"
-msgstr "说明：EXTRA PYLONS: AUTO / FORWARD"
+msgstr "附加挂架：自动 / 前向"
 
 #. interface
 #: scripts/key_binds.gd
@@ -21323,7 +21323,7 @@ msgstr "握刀方式（单手 / 双手）"
 #. interface
 #: scripts/key_binds.gd
 msgid "PAULDRON RACKS: SALVO"
-msgstr "说明：PAULDRON RACKS: SALVO"
+msgstr "肩甲发射架：齐射"
 
 #. interface
 #: scripts/key_binds.gd
@@ -21380,7 +21380,7 @@ msgstr "传感器画面 关 / 开"
 #. interface
 #: scripts/key_binds.gd
 msgid "RADAR RANGE"
-msgstr "说明：RADAR RANGE"
+msgstr "雷达量程"
 
 #. interface
 #: scripts/key_binds.gd
@@ -22213,12 +22213,12 @@ msgstr "87 式"
 #. interface
 #: scripts/livery.gd
 msgid "L HAND %s"
-msgstr "L 手 %s"
+msgstr "左手 %s"
 
 #. interface
 #: scripts/livery.gd
 msgid "   R HAND %s"
-msgstr "   R 手 %s"
+msgstr "   右手 %s"
 
 #. interface
 #: scripts/livery.gd
@@ -22385,7 +22385,7 @@ msgstr "此挂架未挂载武装"
 #. interface
 #: scripts/loadout_editor.gd
 msgid "Pylon gun"
-msgstr "Pylon 武器"
+msgstr "挂架武器"
 
 #. interface
 #: scripts/loadout_editor.gd
@@ -22410,17 +22410,17 @@ msgstr "挂架炮位布局"
 #. interface
 #: scripts/loadout_editor.gd
 msgid "PAULDRON RACKS"
-msgstr "说明：PAULDRON RACKS"
+msgstr "肩甲发射架"
 
 #. interface
 #: scripts/loadout_editor.gd
 msgid "EXTRA LEFT PYLON"
-msgstr "EXTRA 左 PYLON"
+msgstr "附加左挂架"
 
 #. interface
 #: scripts/loadout_editor.gd
 msgid "EXTRA RIGHT PYLON"
-msgstr "EXTRA 右 PYLON"
+msgstr "附加右挂架"
 
 #. interface
 #: scripts/loadout_editor.gd
@@ -22471,7 +22471,7 @@ msgstr "枪械"
 #: scripts/loadout_editor.gd
 #, c-format
 msgid "%s NOW HOLDS THE %s TOO"
-msgstr "%s NOW HOLDS 该 %s TOO"
+msgstr "%s 现已同步装备 %s"
 
 #. interface
 #: scripts/loadout_editor.gd
@@ -22545,7 +22545,7 @@ msgstr "TSF-%02d   卫士 %s"
 #. interface
 #: scripts/loadout_editor.gd
 msgid "DRAG  turn      WHEEL  zoom      F / B  front / back      CTRL + MIDDLE DRAG  pan      R  reset view      Q / E  tabs      ESC  done"
-msgstr "拖动  转向      WHEEL  缩放      F / B  前方 / 后方      CTRL + MIDDLE 拖动  平移      R  重置视角      Q / E  tabs      ESC  done"
+msgstr "拖动  旋转      滚轮  缩放      F / B  前 / 后视图      CTRL + 中键拖动  平移      R  重置视角      Q / E  切换标签      ESC  完成"
 
 #. interface
 #: scripts/loadout_editor.gd
@@ -22555,7 +22555,7 @@ msgstr "机体"
 #. interface
 #: scripts/loadout_editor.gd
 msgid "No shield on this TSF: rifle carried"
-msgstr "No 护盾 开启 此 TSF: rifle carried"
+msgstr "此战术机未配护盾：改持突击炮"
 
 #. interface
 #: scripts/loadout_editor.gd
@@ -22586,7 +22586,7 @@ msgstr "臂盾"
 #. interface
 #: scripts/loadout_editor.gd
 msgid "Fixed to the hull: rotaries only"
-msgstr "Fixed 至 该 hull: rotaries 仅"
+msgstr "固定于机体：仅限多管机炮"
 
 #. interface
 #: scripts/loadout_editor.gd
@@ -22622,12 +22622,12 @@ msgstr "架设于双肩上方"
 #: scripts/loadout_editor.gd
 #, c-format
 msgid "AUTO all round or FORWARD on the triggers: %s"
-msgstr "AUTO 全部 round 或 FORWARD 开启 该 triggers: %s"
+msgstr "自动全向迎敌，或按扳机前向射击：%s"
 
 #. interface
 #: scripts/loadout_editor.gd
 msgid "Nothing on the shoulders"
-msgstr "Nothing 开启 该 shoulders"
+msgstr "肩部未挂载武装"
 
 #. interface
 #: scripts/loadout_editor.gd
@@ -25790,12 +25790,12 @@ msgstr "肩炮自动射击已关闭，手动扣动扳机开火"
 #. interface
 #: scripts/main.gd
 msgid "EXTRA PYLONS: AUTO, THEIR OWN TARGETS ALL ROUND"
-msgstr "EXTRA PYLONS: AUTO, 它们的 自有 TARGETS 全部 ROUND"
+msgstr "附加挂架：自动模式，全向自主索敌"
 
 #. interface
 #: scripts/main.gd
 msgid "EXTRA PYLONS: FORWARD, WITH THE PYLONS ON THE TRIGGERS"
-msgstr "EXTRA PYLONS: FORWARD, 与 该 PYLONS 开启 该 TRIGGERS"
+msgstr "附加挂架：前向模式，随主挂架扳机齐射"
 
 #. interface
 #: scripts/main.gd
@@ -25926,13 +25926,13 @@ msgstr "撞击树木"
 #: scripts/main_combat.gd
 #, c-format
 msgid " | %s looks %d trees ahead %d hits %d dmg %.0f hemmed %d lanes %d brakes %d%s"
-msgstr "说明： | %s looks %d trees ahead %d hits %d dmg %.0f hemmed %d lanes %d brakes %d%s"
+msgstr " | %s 视线 %d 前方树木 %d 命中 %d 伤害 %.0f 受阻 %d 通道 %d 制动 %d%s"
 
 #. interface
 #: scripts/main_combat.gd
 #, c-format
 msgid " DEAD (%s)"
-msgstr " 阵亡 (%s)"
+msgstr " 阵亡（%s）"
 
 #. interface
 #: scripts/main_combat.gd
@@ -27181,7 +27181,7 @@ msgstr "你的显卡（%s）不支持 DirectX 12 或 Vulkan，\n游戏已改用 
 msgid ""
 "This PC is low on memory (%s GB, %s GB free).\n"
 "The POTATO or LOW preset in GRAPHICS uses less of it."
-msgstr "此 PC 是 低 开启 内存 (%s GB, %s GB 免费).\n该 POTATO 或 低 preset 在 GRAPHICS uses 更少 of 它."
+msgstr "当前电脑内存不足（总计 %s GB，可用 %s GB）。\n在“画面设置”中选择 POTATO 或“低”预设可降低内存占用。"
 
 #. interface
 #: scripts/menu.gd
@@ -27452,7 +27452,7 @@ msgstr "导弹锁定"
 #: scripts/missile_lock.gd
 #, c-format
 msgid "LOCK %d / %d"
-msgstr "说明：LOCK %d / %d"
+msgstr "锁定 %d / %d"
 
 #. interface
 #: scripts/mission_board.gd
@@ -27483,7 +27483,7 @@ msgstr "（空缺）"
 #: scripts/mission_board.gd
 #, c-format
 msgid "%s   %s   ACE   MERC: THIS SORTIE ONLY"
-msgstr "%s   %s   ACE   MERC: 此 出击 仅"
+msgstr "%s   %s   王牌   雇佣兵：仅限本次出击"
 
 #. interface
 #: scripts/mission_board.gd
@@ -27612,13 +27612,13 @@ msgstr "雇佣王牌"
 msgid ""
 "Hire ACE mercenaries for this sortie only. They fly AI wing slots and never go down.\n"
 "The more you hire, the less the sortie pays: 1 halves it, 2 quarter it, 3 leave nothing."
-msgstr "Hire ACE mercenaries 用于 此 出击 仅. 它们 飞行 AI wing slots 和 never go 下.\n该 更多 你 hire, 该 更少 该 出击 pays: 1 halves 它, 2 quarter 它, 3 leave nothing."
+msgstr "雇佣仅限本次出击的王牌佣兵。他们会补位 AI 僚机且永不阵亡。\n雇佣人数越多，本次出击报酬越低：1 人减半，2 人剩四分之一，3 人无报酬。"
 
 #. interface
 #: scripts/mission_board.gd
 #, c-format
 msgid "   PAY: %s"
-msgstr "说明：   PAY: %s"
+msgstr "   报酬：%s"
 
 #. interface
 #: scripts/mission_board.gd
@@ -27646,7 +27646,7 @@ msgstr "   （%s 登机后使用此机位）"
 #: scripts/mission_board.gd
 #, c-format
 msgid "A MERC ACE flies 0%d this sortie. Hire fewer in MERC ACES to pick a pilot here."
-msgstr "一MERC ACE flies 0%d 此 出击. Hire fewer 在 MERC ACES 至 pick 一卫士 here."
+msgstr "本次出击由雇佣王牌驾驶 0%d 号机。如需在此指派卫士，请先在“雇佣王牌”中减少雇佣人数。"
 
 #. interface
 #: scripts/mission_board.gd
@@ -28167,7 +28167,7 @@ msgstr "%s %.0f 微秒（%d 个四边形）"
 #. interface
 #: scripts/mods.gd
 msgid "network settings can't be modded"
-msgstr "network settings 可以't be modded"
+msgstr "网络设置不可被模组修改"
 
 #. interface
 #: scripts/mods.gd
@@ -28177,7 +28177,7 @@ msgstr "安全模式：上次启用模组启动时未能进入主菜单，因此
 #. interface
 #: scripts/mods.gd
 msgid "SKIPPED: needs , "
-msgstr "跳过: 需要 , "
+msgstr "已跳过：需要 , "
 
 #. interface
 #: scripts/mods.gd
@@ -28201,7 +28201,7 @@ msgstr "MODS 探测 %s  文件 %d 字节 md5 %s"
 #: scripts/mods.gd
 #, c-format
 msgid "  (%s has a plain file here)"
-msgstr "  (%s has 一普通文件 here)"
+msgstr "  （%s 在此位置已有普通文件）"
 
 #. interface
 #: scripts/mods.gd
@@ -28213,54 +28213,54 @@ msgstr "  + 代码模组（%s）"
 #: scripts/mods.gd
 #, c-format
 msgid " +%d more"
-msgstr " +%d 更多"
+msgstr " 等共 +%d 项"
 
 #. interface
 #: scripts/mods.gd
 #, c-format
 msgid "MODS: patch %s %s"
-msgstr "模组: patch %s %s"
+msgstr "模组：补丁 %s %s"
 
 #. interface
 #: scripts/mods.gd
 #, c-format
 msgid "\"%s\" must stand alone in its object (the list's records go inside it)"
-msgstr "\"%s\" 必须 stand alone 在 其 对象 (该 列表's 记录 go inside 它)"
+msgstr "“%s”必须在所属对象中独立存在（列表记录应写入其内部）"
 
 #. interface
 #: scripts/mods.gd
 #, c-format
 msgid "\"%s\" stands where the file has no list"
-msgstr "\"%s\" stands where 该 文件 has no 列表"
+msgstr "“%s”所在位置在原文件中并非列表"
 
 #. interface
 #: scripts/mods.gd
 #, c-format
 msgid "\"%s\" must be a list of records"
-msgstr "\"%s\" 必须 be 一列表 of 记录"
+msgstr "“%s”必须是一个记录列表"
 
 #. interface
 #: scripts/mods.gd
 #, c-format
 msgid "a record in \"%s\" has no \"id\" (a word or a number)"
-msgstr "一记录 在 \"%s\" has no \"id\" (一word 或 一数字)"
+msgstr "“%s”中有一条记录缺少“id”（须为单词或数字）"
 
 #. interface
 #: scripts/mods.gd
 #, c-format
 msgid "patch %s:%s"
-msgstr "说明：patch %s:%s"
+msgstr "补丁 %s:%s"
 
 #. interface
 #: scripts/mods.gd
 msgid "not a PNG, JPEG or WebP picture of at most 8192 pixels a side"
-msgstr "not 一PNG, JPEG 或 WebP 图片 of at 最多 8192 pixels 一侧"
+msgstr "不是单边不超过 8192 像素的 PNG、JPEG 或 WebP 图片"
 
 #. interface
 #: scripts/mods.gd
 #, c-format
 msgid "not a %s sound the game can read (save it in the format its name says)"
-msgstr "not a %s 声音 该 游戏 可以 read (保存 它 在 该 format 其 名称 says)"
+msgstr "不是游戏可读取的 %s 音频（请按扩展名对应的真实格式保存）"
 
 #. interface
 #: scripts/mods.gd
@@ -28313,19 +28313,19 @@ msgstr "（未提供）"
 #: scripts/mods.gd
 #, c-format
 msgid "\"%s\" (not in the mods folder)"
-msgstr "\"%s\" (not 在 该 模组 文件夹)"
+msgstr "“%s”（不在 mods 文件夹中）"
 
 #. interface
 #: scripts/mods.gd
 #, c-format
 msgid "%s (not ticked)"
-msgstr "%s (not 已勾选)"
+msgstr "%s（未勾选）"
 
 #. interface
 #: scripts/mods.gd
 #, c-format
 msgid "%s (didn't load before it)"
-msgstr "%s (didn't 加载 在……之前 它)"
+msgstr "%s（未在其之前加载）"
 
 #. interface
 #: scripts/mods.gd
@@ -28529,7 +28529,7 @@ msgstr " 另有 %d 个文件%s"
 #: scripts/mods_page.gd
 #, c-format
 msgid "%s WON'T LOAD: it needs %s."
-msgstr "%s 无法加载: 它 需要 %s."
+msgstr "%s 无法加载：它依赖 %s。"
 
 #. interface
 #: scripts/mods_page.gd
@@ -28545,7 +28545,7 @@ msgstr "需要 , "
 #. interface
 #: scripts/mods_page.gd
 msgid "needs: , "
-msgstr "需要: , "
+msgstr "需要：, "
 
 #. interface
 #: scripts/mods_page.gd
@@ -28573,14 +28573,14 @@ msgstr "下次启动时开启"
 #, c-format
 msgid ""
 "Ticked %s too: %s needs %s.\n"
-msgstr "已勾选 %s too: %s 需要 %s.\n"
+msgstr "已一并勾选 %s：%s 依赖 %s。\n"
 
 #. interface
 #: scripts/mods_page.gd
 #, c-format
 msgid ""
 "Unticked %s too: %s %s %s.\n"
-msgstr "已取消勾选 %s too: %s %s %s.\n"
+msgstr "已一并取消勾选 %s：%s %s %s。\n"
 
 #. interface
 #: scripts/mods_page.gd
@@ -28991,28 +28991,28 @@ msgstr "胧"
 #. interface
 #: scripts/op_flights.gd
 msgid "MOZU"
-msgstr "说明：MOZU"
+msgstr "百舌"
 
 #. interface
 #: scripts/op_flights.gd
 msgid "FUKURO"
-msgstr "说明：FUKURO"
+msgstr "枭"
 
 #. interface
 #: scripts/op_flights.gd
 msgid "OPFLIGHT"
-msgstr "说明：OPFLIGHT"
+msgstr "作战编队"
 
 #. interface
 #: scripts/op_flights.gd
 msgid "BETA in reach: down to fight"
-msgstr "BETA 在 reach: 下 至 fight"
+msgstr "BETA 进入射程：下降迎战"
 
 #. interface
 #: scripts/op_respawn.gd
 #, c-format
 msgid "%s: RESERVE PILOT %s IN A FRESH TSF"
-msgstr "%s: RESERVE 卫士 %s 在 一新的 TSF"
+msgstr "%s：预备卫士 %s 驾驶新战术机投入战斗"
 
 #. interface
 #: scripts/op_respawn.gd
@@ -29023,98 +29023,98 @@ msgstr "预备卫士"
 #: scripts/op_respawn.gd
 #, c-format
 msgid "YOU NOW FLY %s: %s %s"
-msgstr "你 NOW 飞行 %s: %s %s"
+msgstr "你现正驾驶 %s：%s %s"
 
 #. interface
 #: scripts/op_respawn.gd
 #, c-format
 msgid "RESERVE PILOT: %s %s"
-msgstr "RESERVE 卫士: %s %s"
+msgstr "预备卫士：%s %s"
 
 #. interface
 #: scripts/op_respawn.gd
 #, c-format
 msgid "FORWARD COMMAND POST   REFITTED   [%s] LOADOUT"
-msgstr "FORWARD COMMAND POST   REFITTED   [%s] 配装"
+msgstr "前沿指挥所   整备完成   [%s] 配装"
 
 #. interface
 #: scripts/op_respawn.gd
 #, c-format
 msgid "FORWARD COMMAND POST   REFIT %d%%   [%s] LOADOUT"
-msgstr "FORWARD COMMAND POST   REFIT %d%%   [%s] 配装"
+msgstr "前沿指挥所   整备中 %d%%   [%s] 配装"
 
 #. interface
 #: scripts/op_respawn.gd
 #, c-format
 msgid "FORWARD COMMAND POST   STAND STILL TO REFIT   [%s] LOADOUT"
-msgstr "FORWARD COMMAND POST   保持静止 至 REFIT   [%s] 配装"
+msgstr "前沿指挥所   停稳以整备   [%s] 配装"
 
 #. interface
 #: scripts/op_respawn.gd
 msgid "FORWARD COMMAND POST: REFITTED"
-msgstr "说明：FORWARD COMMAND POST: REFITTED"
+msgstr "前沿指挥所：整备完成"
 
 #. interface
 #: scripts/op_respawn.gd
 msgid "LOADOUT: NEEDS YOUR OWN PILOT"
-msgstr "配装: 需要 你的 自有 卫士"
+msgstr "配装：需要由你自己的卫士操作"
 
 #. interface
 #: scripts/op_respawn.gd
 msgid "FORWARD COMMAND POST   on your machine as you close this"
-msgstr "FORWARD COMMAND POST   开启 你的 machine as 你 close 此"
+msgstr "前沿指挥所   关闭此界面后即应用到你的机体"
 
 #. interface
 #: scripts/op_respawn.gd
 #, c-format
 msgid "RESERVE TSF IN %d"
-msgstr "RESERVE TSF 在 %d"
+msgstr "预备战术机还有 %d 秒到达"
 
 #. interface
 #: scripts/op_respawn.gd
 msgid "RESPAWNS: UNLIMITED"
-msgstr "说明：RESPAWNS: UNLIMITED"
+msgstr "重生：无限"
 
 #. interface
 #: scripts/op_respawn.gd
 #, c-format
 msgid "RESPAWNS LEFT %d"
-msgstr "RESPAWNS 左 %d"
+msgstr "剩余重生 %d 次"
 
 #. interface
 #: scripts/op_respawn.gd
 msgid "NO RESPAWNS LEFT"
-msgstr "NO RESPAWNS 左"
+msgstr "已无剩余重生"
 
 #. interface
 #: scripts/op_takeover.gd
 #, c-format
 msgid "TAKE OVER %s"
-msgstr "说明：TAKE OVER %s"
+msgstr "接管 %s"
 
 #. interface
 #: scripts/op_takeover.gd
 #, c-format
 msgid "TAKING OVER %s..."
-msgstr "说明：TAKING OVER %s..."
+msgstr "正在接管 %s……"
 
 #. interface
 #: scripts/op_takeover.gd
 #, c-format
 msgid "%s  NEXT (%d FREE)     HOLD %s  TAKE CONTROL"
-msgstr "%s  NEXT (%d 免费)     坚守 %s  TAKE CONTROL"
+msgstr "%s  切换下一架（%d 架可用）     按住 %s  接管控制"
 
 #. interface
 #: scripts/op_takeover.gd
 #, c-format
 msgid "TSF %d"
-msgstr "说明：TSF %d"
+msgstr "战术机 %d"
 
 #. interface
 #: scripts/op_takeover.gd
 #, c-format
 msgid "%s TOOK OVER %s"
-msgstr "说明：%s TOOK OVER %s"
+msgstr "%s 接管了 %s"
 
 #. interface
 #: scripts/operation.gd
@@ -29727,7 +29727,7 @@ msgstr "后视"
 #: scripts/pauldron_rack.gd
 #, c-format
 msgid "%s %d / %d   [%s] SALVO"
-msgstr "说明：%s %d / %d   [%s] SALVO"
+msgstr "%s %d / %d   [%s] 齐射"
 
 #. interface
 #: scripts/pauldron_rack.gd
@@ -30795,7 +30795,7 @@ msgstr "降低高度并减速放下"
 #. interface
 #: scripts/pod_pickup.gd
 msgid "NOT ON THE WATER - FIND LAND OR A DECK"
-msgstr "NOT 开启 该 WATER - FIND LAND 或 一DECK"
+msgstr "无法在水面操作 - 请寻找陆地或甲板"
 
 #. interface
 #: scripts/pod_pickup.gd
@@ -31467,7 +31467,7 @@ msgstr "%s 队"
 #: scripts/projectile_pass.gd
 #, c-format
 msgid " | its target moved %.0f m since the launch, the burst %.1f m from it, %.1f s flown"
-msgstr " | 其 目标 moved %.0f m since 该 launch, 该 burst %.1f m 从 它, %.1f s flown"
+msgstr " | 目标自发射后移动 %.0f 米，弹群距目标 %.1f 米，飞行 %.1f 秒"
 
 #. interface
 #: scripts/projector.gd
@@ -31703,43 +31703,43 @@ msgstr "Bravo 点"
 #: scripts/pvp_match.gd
 #, c-format
 msgid "HIT: %s"
-msgstr "说明：HIT: %s"
+msgstr "命中：%s"
 
 #. interface
 #: scripts/pvp_match.gd
 #, c-format
 msgid "%s [color=%s]KILLED[/color] %s"
-msgstr "说明：%s [color=%s]KILLED[/color] %s"
+msgstr "%s [color=%s]击杀了[/color] %s"
 
 #. interface
 #: scripts/pvp_match.gd
 #, c-format
 msgid "%s [color=%s]DOWN: BETA[/color]"
-msgstr "%s [color=%s]下: BETA[/color]"
+msgstr "%s [color=%s]阵亡：BETA[/color]"
 
 #. interface
 #: scripts/pvp_match.gd
 #, c-format
 msgid "%s [color=%s]EJECTED[/color]"
-msgstr "说明：%s [color=%s]EJECTED[/color]"
+msgstr "%s [color=%s]弹射逃生[/color]"
 
 #. interface
 #: scripts/pvp_match.gd
 #, c-format
 msgid "%s [color=%s]DOWN[/color]"
-msgstr "%s [color=%s]下[/color]"
+msgstr "%s [color=%s]被击落[/color]"
 
 #. interface
 #: scripts/pvp_match.gd
 #, c-format
 msgid "YOU KILLED %s"
-msgstr "你 KILLED %s"
+msgstr "你击杀了 %s"
 
 #. interface
 #: scripts/pvp_match.gd
 #, c-format
 msgid "KILLED BY %s"
-msgstr "说明：KILLED BY %s"
+msgstr "被 %s 击杀"
 
 #. interface, mission
 #: scripts/pvp_match.gd
@@ -31753,13 +31753,13 @@ msgstr "拔刀"
 #, c-format
 msgid ""
 "[color=%s]PVP RESULTS   /   %s   /   OFF THE RECORD[/color]\n"
-msgstr "[color=%s]PVP RESULTS   /   %s   /   关闭 该 记录[/color]\n"
+msgstr "[color=%s]PVP 战果   /   %s   /   不计入战绩[/color]\n"
 
 #. interface
 #: scripts/pvp_match.gd
 #, c-format
 msgid "FIRST TO %d KILL%s"
-msgstr "第一 至 %d KILL%s"
+msgstr "率先达到 %d 次击杀%s"
 
 #. interface
 #: scripts/pvp_match.gd
@@ -31770,7 +31770,7 @@ msgstr "任务结束"
 #: scripts/pvp_match.gd
 #, c-format
 msgid "[%s] RETURN TO BASE"
-msgstr "[%s] RETURN 至 基地"
+msgstr "[%s] 返回基地"
 
 #. interface
 #: scripts/pvp_match.gd
@@ -31781,19 +31781,19 @@ msgstr "等待主机"
 #: scripts/pvp_match.gd
 #, c-format
 msgid "[color=%s]FREE FOR ALL[/color]"
-msgstr "[color=%s]免费 用于 全部[/color]"
+msgstr "[color=%s]混战[/color]"
 
 #. interface
 #: scripts/pvp_match.gd
 #, c-format
 msgid "[color=%s]FIRST TO %d[/color]"
-msgstr "[color=%s]第一 至 %d[/color]"
+msgstr "[color=%s]率先 %d 杀[/color]"
 
 #. interface
 #: scripts/pvp_match.gd
 #, c-format
 msgid "[color=%s]NO KILL GOAL[/color]"
-msgstr "说明：[color=%s]NO KILL GOAL[/color]"
+msgstr "[color=%s]无击杀目标[/color]"
 
 #. interface
 #: scripts/pvp_match.gd
@@ -31821,7 +31821,7 @@ msgstr "无击杀目标"
 #: scripts/pylon_fcs.gd
 #, c-format
 msgid "PYLON FCS: profile \"%s\""
-msgstr "说明：PYLON FCS: profile \"%s\""
+msgstr "挂架火控：配置“%s”"
 
 #. interface
 #: scripts/quaternius_females.gd
@@ -31863,7 +31863,7 @@ msgstr "展开 / 收回肩部机炮"
 #. interface
 #: scripts/quick_menu.gd
 msgid "EXTRA PYLONS"
-msgstr "说明：EXTRA PYLONS"
+msgstr "附加挂架"
 
 #. interface
 #: scripts/quick_menu.gd
@@ -32095,7 +32095,7 @@ msgstr "HUD 尺寸"
 #. interface
 #: scripts/quick_setup.gd
 msgid "100% suits most monitors. Try 125% on a laptop, 150% on a TV."
-msgstr "多数显示器适合 100%。笔记本可试试 125%，电视可试试 150%。"
+msgstr "多数显示器适合默认缩放（100% scale）。笔记本可试 125%，电视可试 150%。"
 
 #. interface
 #: scripts/quick_setup.gd
@@ -32282,23 +32282,23 @@ msgstr "不在名单中"
 #. interface
 #: scripts/recruitment.gd
 msgid "ALREADY IN THE WING"
-msgstr "ALREADY 在 该 WING"
+msgstr "已在编队中"
 
 #. interface
 #: scripts/recruitment.gd
 msgid "THE HOST DECIDES"
-msgstr "该 HOST DECIDES"
+msgstr "由主机决定"
 
 #. interface
 #: scripts/recruitment.gd
 msgid "NOT IN THE WING"
-msgstr "NOT 在 该 WING"
+msgstr "不在编队中"
 
 #. interface
 #. Part of a longer text: joined to other words in the game.
 #: scripts/recruitment.gd
 msgid "OUT WITH "
-msgstr "出局 与 "
+msgstr "正随出击："
 
 #. interface
 #: scripts/recruitment.gd
@@ -32496,115 +32496,115 @@ msgstr "OPENGL"
 #. interface
 #: scripts/research.gd
 msgid "skipped: not a JSON object"
-msgstr "跳过: not 一JSON 对象"
+msgstr "已跳过：不是 JSON 对象"
 
 #. interface
 #: scripts/research.gd
 msgid "skipped: \"tree\" (or the file name) must be 1-40 of a-z, 0-9, - and _"
-msgstr "跳过: \"树\" (或 该 文件 名称) 必须 be 1-40 of a-z, 0-9, - 和 _"
+msgstr "已跳过：“tree”（或文件名）须为 1–40 个字符，仅限 a-z、0-9、- 和 _"
 
 #. interface
 #: scripts/research.gd
 msgid "\"currencies\" must be a list: left out"
-msgstr "\"currencies\" 必须 be 一列表: 忽略"
+msgstr "“currencies”须为列表，已忽略"
 
 #. interface
 #: scripts/research.gd
 #, c-format
 msgid "earn \"%s\": left out (an id of a-z, 0-9, - and _, and an object)"
-msgstr "earn \"%s\": 忽略 (一id of a-z, 0-9, - 和 _, 和 一对象)"
+msgstr "earn“%s”：已忽略（须为 a-z、0-9、-、_ 组成的 ID 且对应对象）"
 
 #. interface
 #: scripts/research.gd
 #, c-format
 msgid "earn \"%s\": replaces the row read before"
-msgstr "earn \"%s\": replaces 该 row read 在……之前"
+msgstr "earn“%s”：覆盖了先前读取的条目"
 
 #. interface
 #: scripts/research.gd
 msgid "\"earn\" must be an object: left out"
-msgstr "\"earn\" 必须 be 一对象: 忽略"
+msgstr "“earn”须为对象，已忽略"
 
 #. interface
 #: scripts/research.gd
 msgid "\"nodes\" must be a list: left out"
-msgstr "\"nodes\" 必须 be 一列表: 忽略"
+msgstr "“nodes”须为列表，已忽略"
 
 #. interface
 #: scripts/research.gd
 msgid "a currency's \"id\" must be 1-40 of a-z, 0-9, - and _: left out"
-msgstr "一货币's \"id\" 必须 be 1-40 of a-z, 0-9, - 和 _: 忽略"
+msgstr "货币的“id”须为 1–40 个字符，仅限 a-z、0-9、- 和 _，已忽略"
 
 #. interface
 #: scripts/research.gd
 #, c-format
 msgid "currency %s: \"icon\" must be a res:// picture in the game or the mod: left out"
-msgstr "货币 %s: \"图标\" 必须 be 一res:// 图片 在 该 游戏 或 该 模组: 忽略"
+msgstr "货币 %s：“icon”须为游戏或模组中的 res:// 图片，已忽略"
 
 #. interface
 #: scripts/research.gd
 #, c-format
 msgid "currency %s: replaces the one read before (tree %s)"
-msgstr "货币 %s: replaces 该 一 read 在……之前 (树 %s)"
+msgstr "货币 %s：覆盖了先前读取的条目（研究树 %s）"
 
 #. interface
 #: scripts/research.gd
 #, c-format
 msgid "\"%s\" must be an object: left out"
-msgstr "\"%s\" 必须 be 一对象: 忽略"
+msgstr "“%s”须为对象，已忽略"
 
 #. interface
 #: scripts/research.gd
 #, c-format
 msgid "\"%s\": \"%s\" isn't one of %s: left out"
-msgstr "\"%s\": \"%s\" 不是 一 of %s: 忽略"
+msgstr "“%s”：“%s”不在 %s 范围内，已忽略"
 
 #. interface
 #: scripts/research.gd
 msgid "a node's \"id\" must be 1-40 of a-z, 0-9, - and _: left out"
-msgstr "一节点's \"id\" 必须 be 1-40 of a-z, 0-9, - 和 _: 忽略"
+msgstr "节点的“id”须为 1–40 个字符，仅限 a-z、0-9、- 和 _，已忽略"
 
 #. interface
 #: scripts/research.gd
 #, c-format
 msgid "node %s: \"cost\" must be an object: free"
-msgstr "节点 %s: \"花费\" 必须 be 一对象: 免费"
+msgstr "节点 %s：“cost”须为对象，已按无消耗处理"
 
 #. interface
 #: scripts/research.gd
 #, c-format
 msgid "node %s: \"%s\" holds \"%s\", not an id: left out"
-msgstr "节点 %s: \"%s\" holds \"%s\", not 一id: 忽略"
+msgstr "节点 %s：“%s”中的“%s”不是有效 ID，已忽略"
 
 #. interface
 #: scripts/research.gd
 #, c-format
 msgid "node %s: replaces the one read before (tree %s)"
-msgstr "节点 %s: replaces 该 一 read 在……之前 (树 %s)"
+msgstr "节点 %s：覆盖了先前读取的条目（研究树 %s）"
 
 #. interface
 #: scripts/research.gd
 #, c-format
 msgid "node %s can't be researched: it %s"
-msgstr "节点 %s 可以't be researched: 它 %s"
+msgstr "无法研究节点 %s：%s"
 
 #. interface
 #: scripts/research.gd
 #, c-format
 msgid "earn \"%s\": no tree declares that currency: left out"
-msgstr "earn \"%s\": no 树 declares 该 货币: 忽略"
+msgstr "earn“%s”：没有研究树声明该货币，已忽略"
 
 #. interface
 #: scripts/research.gd
 #, c-format
 msgid "\"%s\" must be a number: %s"
-msgstr "\"%s\" 必须 be 一数字: %s"
+msgstr "“%s”须为数字：%s"
 
 #. interface
 #: scripts/research.gd
 #, c-format
 msgid "\"%s\" %s -> %s (%s to %s)"
-msgstr "\"%s\" %s -> %s (%s 至 %s)"
+msgstr "“%s”%s → %s（%s 至 %s）"
 
 #. interface
 #: scripts/research.gd
@@ -32621,18 +32621,18 @@ msgstr "不可用"
 #. Part of a longer text: joined to other words in the game.
 #: scripts/research.gd
 msgid "NOT ENOUGH "
-msgstr "说明：NOT ENOUGH "
+msgstr "不足："
 
 #. interface
 #: scripts/research.gd
 msgid " (FULL)"
-msgstr " (已满)"
+msgstr "（已满）"
 
 #. interface
 #: scripts/research_page.gd
 #, c-format
 msgid "%s RESEARCHED"
-msgstr "说明：%s RESEARCHED"
+msgstr "%s 研究完成"
 
 #. interface
 #: scripts/research_page.gd
@@ -32643,7 +32643,7 @@ msgstr "研究"
 #. interface
 #: scripts/research_page.gd
 msgid "Earn points on sorties. Research stays with your account."
-msgstr "Earn 分数 开启 sorties. 研究 stays 与 你的 account."
+msgstr "通过出击赚取点数。研究进度会随账号永久保留。"
 
 #. interface
 #: scripts/resupply.gd
@@ -32726,13 +32726,13 @@ msgstr "没有空闲手部"
 #: scripts/resupply.gd
 #, c-format
 msgid "[%s] TAKE %s SHIELD"
-msgstr "[%s] TAKE %s 护盾"
+msgstr "[%s] 取用 %s 护盾"
 
 #. interface
 #: scripts/resupply.gd
 #, c-format
 msgid "SHIELD: %s"
-msgstr "护盾: %s"
+msgstr "护盾：%s"
 
 #. interface
 #: scripts/resupply.gd
@@ -32744,17 +32744,17 @@ msgstr "[%s] 取用 79 式 ×%d"
 #: scripts/resupply.gd
 #, c-format
 msgid "TYPE-79: %s"
-msgstr "说明：TYPE-79: %s"
+msgstr "79 式：%s"
 
 #. interface
 #: scripts/resupply.gd
 msgid "RIFLE RACK: NO SHIELD OR SWORD"
-msgstr "RIFLE RACK: NO 护盾 或 剑"
+msgstr "步枪架：没有护盾或长刀"
 
 #. interface
 #: scripts/resupply.gd
 msgid "RACK SMASHED: NOTHING TO TAKE"
-msgstr "RACK SMASHED: NOTHING 至 TAKE"
+msgstr "补给架已毁：无可用装备"
 
 #. interface
 #: scripts/resupply.gd
@@ -32764,17 +32764,17 @@ msgstr "已无剩余"
 #. interface
 #: scripts/resupply.gd
 msgid "LAND AND STAND STILL TO TAKE GEAR"
-msgstr "LAND 和 保持静止 至 TAKE GEAR"
+msgstr "着陆并停稳以取用装备"
 
 #. interface
 #: scripts/resupply.gd
 msgid "STAND STILL TO TAKE GEAR"
-msgstr "保持静止 至 TAKE GEAR"
+msgstr "停稳以取用装备"
 
 #. interface
 #: scripts/resupply.gd
 msgid "WAIT FOR IT TO OPEN"
-msgstr "WAIT 用于 它 至 OPEN"
+msgstr "请等待补给舱展开"
 
 #. interface
 #: scripts/resupply.gd
@@ -33048,7 +33048,7 @@ msgstr "奖励 / 报酬"
 #. interface
 #: scripts/reward_strip.gd
 msgid "REWARDS  /  報酬   -   Kept by your account"
-msgstr "REWARDS  /  報酬   -   Kept by 你的 account"
+msgstr "奖励 / 报酬   -   由账号永久保留"
 
 #. interface
 #. Part of a longer text: joined to other words in the game.
@@ -33494,7 +33494,7 @@ msgstr " 公共列表：无法连接。"
 #: scripts/server_browser.gd
 #, c-format
 msgid " Public list: couldn't reach it (%s)."
-msgstr " Public 列表: couldn't reach 它 (%s)."
+msgstr " 公共列表：无法连接（%s）。"
 
 #. interface
 #: scripts/server_browser.gd
@@ -33694,12 +33694,12 @@ msgstr "无法向 %s 的对局发送加入请求。请等待一分钟后再试�
 #. interface
 #: scripts/server_browser.gd
 msgid "You can't join %s: your mods that change the game's data aren't the same as theirs. Ask them which ones they have."
-msgstr "你 可以't join %s: 你的 模组 该 更改 该 游戏's data aren't 该 same as theirs. Ask them which ones 它们 have."
+msgstr "无法加入 %s：你启用的数据修改类模组与对方不一致，请询问对方启用了哪些模组。"
 
 #. interface
 #: scripts/server_browser.gd
 msgid "Couldn't get through to %s's game: too many tries through the relay. Wait an hour, then try again."
-msgstr "Couldn't get through 至 %s's 游戏: too many tries through 该 relay. Wait 一小时, then try 再次."
+msgstr "无法连接到 %s 的游戏：通过中继服务器的尝试次数过多。请等待一小时后再试。"
 
 #. interface
 #: scripts/servo_strain.gd
@@ -33709,13 +33709,13 @@ msgstr "执行器过载"
 #. interface
 #: scripts/servo_strain.gd
 msgid "isn't a move the game knows: left out"
-msgstr "不是 一移动 该 游戏 knows: 忽略"
+msgstr "不是游戏可识别的动作，已忽略"
 
 #. interface
 #: scripts/servo_strain.gd
 #, c-format
 msgid "isn't a number 0 to 100 (strain) or one of %s (joints): left out"
-msgstr "不是 一数字 0 至 100 (strain) 或 一 of %s (joints): 忽略"
+msgstr "不是 0 至 100 的数字（负荷值）或 %s 之一（关节名），已忽略"
 
 #. interface
 #: scripts/set4_hold.gd
@@ -34028,7 +34028,7 @@ msgstr "滑板车风格计"
 #. interface
 #: scripts/settings_rows.gd
 msgid "On the W.E.E.V. scooter: the style meter (tricks and drifts fill it, it drains, and it multiplies your points), the score and your best this session. OFF hides them; points are still counted.  Applies at once."
-msgstr "开启 该 W.E.E.V. scooter: 该 风格 meter (tricks 和 drifts fill 它, 它 drains, 和 它 multiplies 你的 分数), 该 分数 和 你的 最高 此 session. 关闭 hides them; 分数 是 still counted.  立即生效."
+msgstr "在 W.E.E.V. 滑板车上显示风格计（特技和漂移可充能，随时间衰减并倍增得分）、当前分数与本次最高分。关闭后隐藏显示，但分数仍会照常累计。  立即生效。"
 
 #. interface
 #: scripts/settings_rows.gd
@@ -34104,7 +34104,7 @@ msgstr "驾驶舱语音"
 #. interface
 #: scripts/settings_rows.gd
 msgid "The language your TSF's computer speaks. On JAPANESE, a modded TSF may bring its own.  Applies at once."
-msgstr "该 语言 你的 TSF's computer speaks. 开启 JAPANESE, 一modded TSF may bring 其 自有.  立即生效."
+msgstr "战术机机载电脑的语音语言。设为日语时，模组战术机可能使用自带语音。  立即生效。"
 
 #. interface
 #: scripts/settings_rows.gd
@@ -34177,7 +34177,7 @@ msgstr "空气阻力（试验）"
 #. interface
 #: scripts/settings_rows.gd
 msgid "A trial (0.7.10). ON: in NOE each TSF's shape and what it carries set its drag: the chunky F-4 or a shield and pylon guns top out slower and coast down sooner, the slim Shiranui goes faster. A sideways slide you aren't pushing bleeds off harder, so a skid or a turn-round is shorter and easier to judge; A / D and the dodges keep their reach. OFF: as before.  Applies at once."
-msgstr "试验功能（0.7.10）。开启：在 NOE 中，每台 TSF 的外形和携带的装备会决定空气阻力。笨重的 F-4，或携带护盾和挂架武器的 TSF，最高速度更低，减速滑行也更快。轻巧的不知火速度更快。你没有持续推动的横向滑行会更快损失速度，因此侧滑和转身距离更短，也更容易判断。A / D 和闪避动作的距离保持不变。关闭：沿用原来的行为。立即生效。"
+msgstr "试验功能（0.7.10）。开启：NOE 贴地飞行时，每架战术机的气动外形与挂载决定空气阻力——敦实的 F-4 或携带护盾与挂架武器的机体极速更低、减速更快，修长的不知火则速度更快。未持续施推的横向滑行会更快衰减，使侧滑与急转距离更短、更易把控；A / D 与闪避距离不变。关闭：沿用旧版表现。  立即生效。"
 
 #. interface
 #: scripts/settings_rows.gd
@@ -34223,7 +34223,7 @@ msgstr "跳跃斩辅助"
 #. interface
 #: scripts/settings_rows.gd
 msgid "In Jump Mode, lower normal sword swings for short BETA in front of you. Aim up to keep the cut high. Switch OFF for manual aim."
-msgstr "在 Jump Mode, lower normal 剑 swings 用于 短 BETA 在 前方 of 你. Aim 上 至 keep 该 cut 高. Switch 关闭 用于 manual aim."
+msgstr "在跳跃模式下，面对前方低矮 BETA 时自动压低常规斩击高度；向上瞄准可保持高位斩击。关闭则改为纯手动瞄准。"
 
 #. interface
 #: scripts/settings_rows.gd
@@ -34296,7 +34296,7 @@ msgstr "其他玩家的照片"
 #. interface
 #: scripts/settings_rows.gd
 msgid "The pictures other players chose for their pilots (MODS > CUSTOM PILOTS), on the radio and in the base. HIDDEN: none are taken, their usual faces show. Back to SHOWN: from your next time in the base."
-msgstr "该 pictures other players chose 用于 它们的 pilots (模组 > 自定义 PILOTS), 开启 该 radio 和 在 该 基地. HIDDEN: 无 是 taken, 它们的 usual faces show. 后方 至 SHOWN: 从 你的 next time 在 该 基地."
+msgstr "其他玩家在“模组 > 自定义卫士”中为其卫士设置的头像，显示于无线电和基地中。设为“隐藏”时不会接收并显示默认立绘；切回“显示”后将在下次进入基地时生效。"
 
 #. interface
 #: scripts/settings_rows.gd
@@ -34351,12 +34351,12 @@ msgstr "追踪镜头滚转"
 #. interface
 #: scripts/settings_rows.gd
 msgid "Third person only. HORIZON: the view keeps the horizon level. FOLLOW TSF: the view rolls with your TSF, so upside down it stays the right way up on screen and the world turns over instead. The cockpit is the same either way.  Applies at once."
-msgstr "Third person 仅. 水平线: 该 view keeps 该 水平线 level. FOLLOW TSF: 该 view rolls 与 你的 TSF, so upside 下 它 stays 该 右 way 上 开启 screen 和 该 world turns over instead. 该 cockpit 是 该 same either way.  立即生效."
+msgstr "仅适用于第三人称。“水平线”：镜头始终保持地平线水平。“跟随战术机”：镜头随战术机一同滚转，倒飞时机体在画面中保持正向，改为世界翻转。驾驶舱视角不受影响。  立即生效。"
 
 #. interface
 #: scripts/settings_rows.gd
 msgid "FOLLOW TSF"
-msgstr "跟随 TSF"
+msgstr "跟随战术机"
 
 #. interface
 #: scripts/settings_rows.gd
@@ -34371,7 +34371,7 @@ msgstr "飞行路径标记"
 #. interface
 #: scripts/settings_rows.gd
 msgid "ON: a small winged circle on the HUD shows where your TSF is actually going, apart from where it points and aims. A crossed circle: you're flying backwards. Only when flying or jumping at speed.  Applies at once."
-msgstr "开启: 一小型 winged circle 开启 该 HUD shows where 你的 TSF 是 actually going, apart 从 where 它 分数 和 aims. 一crossed circle: 你're flying backwards. 仅 when flying 或 jumping at speed.  立即生效."
+msgstr "开启：HUD 上会以带翼小圆显示战术机的实际飞行矢量方向（区分于机头朝向和准星）；圆内带叉表示正在倒飞。仅在高速飞行或跳跃时显示。  立即生效。"
 
 #. interface
 #: scripts/settings_rows.gd
@@ -34381,12 +34381,12 @@ msgstr "碰撞警告"
 #. interface
 #: scripts/settings_rows.gd
 msgid "ON: if your course will hit a big BETA, a wall, a building or the ground in about 2 seconds, the flight path marker turns red with COLLISION, and a red arrow points to it when it's off the screen, with a tone.  Applies at once."
-msgstr "开启: if 你的 course 将 hit 一big BETA, 一wall, 一building 或 该 ground 在 about 2 秒, 该 编队 path marker turns red 与 碰撞, 和 一red arrow 分数 至 它 when 它's 关闭 该 screen, 与 一tone.  立即生效."
+msgstr "开启：若当前航迹预计约 2 秒后撞上大型 BETA、墙体、建筑或地面，飞行路径标记会变红并提示“碰撞”；超出屏幕时以红色箭头指示，并伴随警报音。  立即生效。"
 
 #. interface
 #: scripts/settings_rows.gd
 msgid "NORTH UP: the scope stays fixed, N at the top. HEADING UP: the scope turns so the way your TSF faces is always up, and N moves round the edge. The zoom key changes the range.  Applies at once."
-msgstr "北 上: 该 scope stays fixed, N at 该 top. 航向 上: 该 scope turns so 该 way 你的 TSF faces 是 always 上, 和 N moves round 该 edge. 该 缩放 key 更改 该 range.  立即生效."
+msgstr "北方朝上：雷达画面固定，正北始终在上方。航向朝上：雷达随战术机朝向旋转，机头方向始终朝上，正北标记沿边缘移动。按缩放键可切换量程。  立即生效。"
 
 #. interface
 #: scripts/settings_rows.gd
@@ -34416,7 +34416,7 @@ msgstr "醒目"
 #. interface
 #: scripts/settings_rows.gd
 msgid "ONE LINE: the other flight shows as one line on the roster, \"SHIDEN FLIGHT 3/4\". EACH PILOT: a row for every pilot of it, under your own flight's.  Applies at once."
-msgstr "单行：另一编队在名册中显示为一行，例如“紫电编队 3/4”。每名卫士：在你自己的编队下方，为另一编队的每名卫士显示一行。立即生效。"
+msgstr "单行显示：另一支编队在名单中合并为一行（如“紫电小队 3/4”）。每名卫士：在你自己编队的下方，为另一编队的每名卫士单独列出一条。  立即生效。"
 
 #. interface
 #: scripts/settings_rows.gd
@@ -34600,7 +34600,7 @@ msgstr "完美格挡"
 #: scripts/sidearm.gd
 #, c-format
 msgid "SIDEARM: [%s] DRAW   [%s] FIRE   [%s] RELOAD"
-msgstr "SIDEARM: [%s] 拔出   [%s] 开火   [%s] 装弹"
+msgstr "手枪：[%s] 拔枪   [%s] 开火   [%s] 换弹"
 
 #. interface
 #: scripts/sidearm.gd
@@ -34612,13 +34612,13 @@ msgstr "换弹中"
 #: scripts/sidearm.gd
 #, c-format
 msgid "HOLSTERED   [%s] DRAW"
-msgstr "HOLSTERED   [%s] 拔出"
+msgstr "已入套   [%s] 拔枪"
 
 #. interface
 #: scripts/sidearm.gd
 #, c-format
 msgid "ROUNDS %d   MAGS %d"
-msgstr "说明：ROUNDS %d   MAGS %d"
+msgstr "弹药 %d   弹匣 %d"
 
 #. interface
 #: scripts/sim_bout.gd
@@ -35603,17 +35603,17 @@ msgstr "  %s 阵亡"
 #: scripts/story_groups.gd
 #, c-format
 msgid "  %s %+.0f m up %.0f %s"
-msgstr "  %s %+.0f m 上 %.0f %s"
+msgstr "  %s %+.0f m 高度 %.0f %s"
 
 #. interface
 #: scripts/story_groups.gd
 msgid " NOT ON THE LINE'S"
-msgstr " NOT 开启 该 线'S"
+msgstr " 未处于防线位置"
 
 #. interface
 #: scripts/story_groups.gd
 msgid " REARMING"
-msgstr "说明： REARMING"
+msgstr " 正在补给"
 
 #. interface
 #: scripts/story_groups.gd
@@ -36033,7 +36033,7 @@ msgstr "近战刀不可用"
 #: scripts/sword_cqb.gd
 #, c-format
 msgid "%s RIFLE HOLSTERED"
-msgstr "说明：%s RIFLE HOLSTERED"
+msgstr "%s突击炮已收起"
 
 #. interface
 #: scripts/sword_cqb.gd
@@ -36133,7 +36133,7 @@ msgstr "79 式 已挂于挂架   [H + CLICK] 突击炮   LMB 抓取"
 #: scripts/sword_cqb.gd
 #, c-format
 msgid "%s DRAWN"
-msgstr "说明：%s DRAWN"
+msgstr "%s已拔出"
 
 #. interface
 #: scripts/sword_cqb.gd
@@ -37299,7 +37299,7 @@ msgstr "焰流向外"
 #. interface
 #: scripts/tsf_builder.gd
 msgid "The flame's place, moved from the nozzle. Both units."
-msgstr "该 flame's place, moved 从 该 nozzle. Both units."
+msgstr "焰流相对喷口的位置偏移。同时作用于左右跳跃单元。"
 
 #. interface
 #: scripts/tsf_builder.gd
@@ -37319,7 +37319,7 @@ msgstr "焰流俯仰"
 #. interface
 #: scripts/tsf_builder.gd
 msgid "Tip the flame up (+) or down (-), in degrees."
-msgstr "Tip 该 flame 上 (+) 或 下 (-), 在 degrees."
+msgstr "调整焰流向上（+）或向下（-）的俯仰角度（单位：度）。"
 
 #. interface
 #: scripts/tsf_builder.gd
@@ -37329,7 +37329,7 @@ msgstr "焰流偏航"
 #. interface
 #: scripts/tsf_builder.gd
 msgid "Turn the flame outward (+) or inward (-), in degrees."
-msgstr "转向 该 flame outward (+) 或 inward (-), 在 degrees."
+msgstr "调整焰流向外（+）或向内（-）的偏航角度（单位：度）。"
 
 #. interface
 #: scripts/tsf_builder.gd
@@ -37339,7 +37339,7 @@ msgstr "焰流大小"
 #. interface
 #: scripts/tsf_builder.gd
 msgid "The flame's width and length, a multiple."
-msgstr "该 flame's width 和 length, 一multiple."
+msgstr "焰流的宽度与长度倍率。"
 
 #. interface
 #: scripts/tsf_builder.gd
@@ -37389,7 +37389,7 @@ msgstr "模块向外"
 #. interface
 #: scripts/tsf_builder.gd
 msgid "The base's cockpit block moved sideways."
-msgstr "该 基地's cockpit block moved sideways."
+msgstr "基础机体的驾驶舱模块横向偏移。"
 
 #. interface
 #: scripts/tsf_builder.gd
@@ -37446,7 +37446,7 @@ msgstr "已将 %s 保存至 %s 模组。请在机库中选择：挂载配置 > �
 msgid ""
 "Leave without saving?\n"
 "The changes since the last save are lost."
-msgstr "Leave 没有 saving?\n该 更改 since 该 最后 保存 是 失去."
+msgstr "不保存直接离开吗？\n上次保存后的所有修改都将丢失。"
 
 #. interface
 #: scripts/tsf_builder.gd
@@ -37496,7 +37496,7 @@ msgstr "隐藏基础驾驶舱"
 #. interface
 #: scripts/tsf_builder.gd
 msgid "Don't draw the base machine's cockpit block, bay and hatch face on the outside. The cockpit view is unaffected."
-msgstr "Don't 拔出 该 基地 machine's cockpit block, bay 和 hatch face 开启 该 outside. 该 cockpit view 是 unaffected."
+msgstr "不在外部渲染基础机体的驾驶舱模块、座舱槽与舱门表面。不影响驾驶舱内视角。"
 
 #. interface
 #: scripts/tsf_builder.gd
@@ -37531,7 +37531,7 @@ msgstr "关闭焰流"
 #. interface
 #: scripts/tsf_builder.gd
 msgid "The jump units' plumes lit in every view, to place them by eye."
-msgstr "该 jump units' plumes lit 在 每 view, 至 place them by eye."
+msgstr "在所有视角下持续点亮跳跃单元喷口焰流，便于目视微调位置。"
 
 #. interface
 #: scripts/tsf_builder.gd
@@ -37569,7 +37569,7 @@ msgstr "选择你的 TSF 模型"
 #. interface
 #: scripts/tsf_builder.gd
 msgid "%.0f deg"
-msgstr "说明：%.0f deg"
+msgstr "%.0f 度"
 
 #. interface
 #: scripts/tsf_custom.gd
@@ -37592,7 +37592,7 @@ msgstr "本版本不含基础机型 %s，改用 F-4"
 #: scripts/tsf_custom.gd
 #, c-format
 msgid "\"cockpit_voice\" %s isn't one of japanese, american, russian, german, chinese: left Japanese"
-msgstr "\"cockpit_voice\" %s 不是 一 of japanese, american, russian, german, chinese: 左 Japanese"
+msgstr "“cockpit_voice”值 %s 不在 japanese、american、russian、german、chinese 之中，已保留默认日语"
 
 #. interface
 #. Part of a longer text: joined to other words in the game.
@@ -38112,7 +38112,7 @@ msgstr "购买"
 #. interface
 #: scripts/tsf_net.gd
 msgid "AWARDS:$.RECORD"
-msgstr "授勋：记录"
+msgstr "AWARDS:$.RECORD"
 
 #. interface
 #: scripts/tsf_net.gd
@@ -38122,7 +38122,7 @@ msgstr "服役勋章"
 #. interface
 #: scripts/tsf_net.gd
 msgid "RESEARCH:$.PROGRAMMES"
-msgstr "研究：项目"
+msgstr "RESEARCH:$.PROGRAMMES"
 
 #. interface
 #: scripts/tsf_os_console.gd
@@ -38252,25 +38252,25 @@ msgstr " 已隐藏"
 #: scripts/tsf_stats.gd
 #, c-format
 msgid "%s \"%s\" isn't one the game knows: left out"
-msgstr "%s \"%s\" 不是 一 该 游戏 knows: 忽略"
+msgstr "%s“%s”游戏无法识别，已忽略"
 
 #. interface
 #: scripts/tsf_stats.gd
 #, c-format
 msgid "%s \"%s\" must be a number: left out"
-msgstr "%s \"%s\" 必须 be 一数字: 忽略"
+msgstr "%s“%s”须为数字，已忽略"
 
 #. interface
 #: scripts/tsf_stats.gd
 #, c-format
 msgid "%s \"%s\" %s -> %s (%s to %s)"
-msgstr "%s \"%s\" %s -> %s (%s 至 %s)"
+msgstr "%s“%s”%s → %s（%s 至 %s）"
 
 #. interface
 #: scripts/tsf_stats.gd
 #, c-format
 msgid "TSF STATS %s: %s"
-msgstr "说明：TSF STATS %s: %s"
+msgstr "战术机数值 %s：%s"
 
 #. interface
 #: scripts/tsf_stats.gd
@@ -38295,7 +38295,7 @@ msgstr "冲刺"
 #. interface
 #: scripts/tsf_stats.gd
 msgid "TSF STATS: , "
-msgstr "说明：TSF STATS: , "
+msgstr "战术机数值：, "
 
 #. interface
 #: scripts/tsf_terminal.gd
@@ -39496,7 +39496,7 @@ msgstr "弹射（倒计时期间或机体瘫痪时）"
 #. interface
 #: data/controls_card.json:combos.3.0.rows.0.1
 msgid "draw / sheathe (gun to hip and back)"
-msgstr "拔出 / 收剑 (武器 至 hip 和 后方)"
+msgstr "拔刀 / 收刀（突击炮挂腰或复位）"
 
 #. interface
 #: data/controls_card.json:combos.3.0.rows.1.1
@@ -39906,7 +39906,7 @@ msgstr "攻击背后 - 保持机动"
 #. mission
 #: data/missions/intro_exercise.json:story.beats.13.cues.10.2
 msgid "DESTROYER-CLASS: STEP ASIDE - HIT ITS BACK"
-msgstr "突击级: STEP ASIDE - HIT 其 后方"
+msgstr "突击级：侧身闪避 - 攻击其背部"
 
 #. mission
 #: data/missions/intro_exercise.json:story.beats.14.objective
@@ -41133,12 +41133,12 @@ msgstr "跳跃模式 - 降落至阵位   在萤-1 下令前保持武器保险"
 #. mission
 #: data/missions/story_01.json:story.beats.5.cues.9.2
 msgid "HOLD THE EAST SIDE"
-msgstr "坚守 该 EAST 侧"
+msgstr "守住东侧"
 
 #. mission
 #: data/missions/story_01.json:story.beats.5.cues.9.3
 msgid "SAFETIES OFF - WEAPONS FREE   KEEP THEM OFF THE VILLAGE"
-msgstr "SAFETIES 关闭 - WEAPONS 免费   KEEP THEM 关闭 该 VILLAGE"
+msgstr "解除保险 - 自由开火   绝不能让它们靠近村庄"
 
 #. mission
 #: data/missions/story_01.json:story.beats.6.key
@@ -41168,12 +41168,12 @@ msgstr "围绕油罐布防 - 挡住敌群"
 #. mission
 #: data/missions/story_01.json:story.beats.8.cues.26.2
 msgid "GRAPPLERS - JUMP MODE"
-msgstr "说明：GRAPPLERS - JUMP MODE"
+msgstr "要击级 - 切入跳跃模式"
 
 #. mission
 #: data/missions/story_01.json:story.beats.8.cues.26.3
 msgid "SPACE, SPACE / X: JUMP MODE - GET OFF THE GROUND"
-msgstr "SPACE, SPACE / X: JUMP MODE - GET 关闭 该 GROUND"
+msgstr "连按两下空格 / X：跳跃模式 - 立刻离地升空"
 
 #. mission
 #: data/missions/story_01.json:story.beats.8.cues.80.2
@@ -41184,7 +41184,7 @@ msgstr "撤退——爬升至 600 m，萤-1 的命令"
 #. mission
 #: data/missions/story_01.json:story.beats.8.cues.80.3
 msgid "SPACE: CLIMB (NOE)"
-msgstr "说明：SPACE: CLIMB (NOE)"
+msgstr "空格：爬升（NOE）"
 
 #. mission
 #: data/missions/story_01.json:story.beats.9.key
@@ -41206,7 +41206,7 @@ msgstr "C：俯冲  -  降至激光限高以下"
 #. mission
 #: data/missions/story_01.json:story.beats.10.cues.22.2
 msgid "HIT THE DECK - NOE"
-msgstr "HIT 该 DECK - NOE"
+msgstr "压低高度 - 转入 NOE"
 
 #. mission
 #: data/missions/story_01.json:story.beats.10.cues.22.3
@@ -41226,7 +41226,7 @@ msgstr "跟紧萤-5 - 全速推进，保持低空"
 #. mission
 #: data/missions/story_01.json:story.beats.11.cues.4.2
 msgid "RUN - UNDER THE CEILING"
-msgstr "RUN - UNDER 该 CEILING"
+msgstr "全速撤离 - 保持在限高以下"
 
 #. mission
 #: data/missions/story_01.json:story.beats.11.cues.4.3
@@ -41246,7 +41246,7 @@ msgstr "跟随萤-5，保持低空"
 #. mission
 #: data/missions/story_01.json:story.beats.11.cues.31.2
 msgid "LAND AT THE FARMHOUSE"
-msgstr "LAND AT 该 FARMHOUSE"
+msgstr "在农舍处着陆"
 
 #. mission
 #: data/missions/story_01.json:story.beats.11.cues.31.3
@@ -41267,17 +41267,17 @@ msgstr "背靠背，朝外围警戒"
 #. mission
 #: data/missions/story_01.json:story.beats.12.cues.5.2
 msgid "SET DOWN AT THE FARMHOUSE"
-msgstr "SET 下 AT 该 FARMHOUSE"
+msgstr "在农舍处降落"
 
 #. mission
 #: data/missions/story_01.json:story.beats.12.cues.5.3
 msgid "JUMP MODE - DOWN ON YOUR POST"
-msgstr "JUMP MODE - 下 开启 你的 POST"
+msgstr "跳跃模式 - 降落至你的防位"
 
 #. mission
 #: data/missions/story_01.json:story.beats.12.cues.11.2
 msgid "BETA INBOUND - TAKE YOUR POST"
-msgstr "BETA INBOUND - TAKE 你的 POST"
+msgstr "BETA 来袭 - 各就各位"
 
 #. mission
 #: data/missions/story_01.json:story.beats.13.objective
@@ -42569,7 +42569,7 @@ msgstr "三只正在压制舰队 - 保持低空，射击晶状体"
 #: data/sorties/hive_landing/beach_guns.json:beats.4.cues.9.2
 #: data/sorties/hive_landing/beach_guns.json:beats.4.cues.11.2
 msgid "KILL A HEAVY LASER-CLASS - NOW"
-msgstr "KILL 一重光线级 - NOW"
+msgstr "立刻消灭一只重光线级"
 
 #. mission
 #: data/sorties/hive_landing/beach_armour.json:beats.4.cues.9.3
@@ -42578,7 +42578,7 @@ msgstr "KILL 一重光线级 - NOW"
 #: data/sorties/hive_landing_horde/heavy_trench.json:beats.1.cues.9.3
 #: data/sorties/hive_landing_horde/heavy_trench.json:beats.2.cues.6.3
 msgid "THE SHIPS ARE GOING DOWN"
-msgstr "该 SHIPS 是 GOING 下"
+msgstr "舰队正在沉没"
 
 #. mission
 #: data/sorties/hive_landing/beach_armour.json:beats.4.cues.11.3
@@ -42586,7 +42586,7 @@ msgstr "该 SHIPS 是 GOING 下"
 #: data/sorties/hive_landing/beach_guns.json:beats.4.cues.11.3
 #: data/sorties/hive_landing_horde/heavy_trench.json:beats.2.cues.8.3
 msgid "THE FLEET CAN'T TAKE MUCH MORE"
-msgstr "该 FLEET 可以'T TAKE MUCH 更多"
+msgstr "舰队撑不了多久了"
 
 #. mission
 #: data/sorties/hive_landing/beach_armour.json:beats.5.objective
@@ -43373,7 +43373,7 @@ msgstr "西侧沟壕"
 #. mission
 #: data/sorties/hive_landing_horde/heavy_trench.json:beats.1.cues.9.2
 msgid "THE WEST TRENCH - HURRY"
-msgstr "该 WEST TRENCH - HURRY"
+msgstr "西侧战壕 - 快点"
 
 #. mission
 #: data/sorties/hive_landing_horde/heavy_trench.json:beats.2.objective
@@ -43389,7 +43389,7 @@ msgstr "射击晶状体 - 当心护卫敌群"
 #: data/sorties/hive_landing_horde/heavy_trench.json:beats.2.cues.6.2
 #: data/sorties/hive_landing_horde/heavy_trench.json:beats.2.cues.8.2
 msgid "KILL THE HEAVY LASER-CLASS - NOW"
-msgstr "KILL 该 重光线级 - NOW"
+msgstr "立刻消灭那只重光线级"
 
 #. mission
 #: data/sorties/hive_landing_horde/heavy_trench.json:beats.3.objective
@@ -55941,19 +55941,19 @@ msgstr "啊啊啊啊！不，不要！救命！妈妈——"
 #. Japanese in the game: いやだ、いやだぁっ！離れろっ！誰か—— 撃って、撃ってくれぇっ——
 #: data/radio_lines_breach.json:lines.me_breached_drag__b.en
 msgid "No, no, NO! Get it off me! Somebody— shoot it, SHOOT IT—"
-msgstr "No, no, NO! Get 它 关闭 me! Somebody— shoot 它, SHOOT 它—"
+msgstr "不、不、不要！把它弄下去！来人啊——打死它，快打死它——"
 
 #. radio. Speaker: ME
 #. Japanese in the game: 捕まった！引きずり出される—— 助けてっ！お願い、まだ死にたく——
 #: data/radio_lines_breach.json:lines.me_breached_drag__c.en
 msgid "It's got me! It's pulling me out— HELP! Please, I don't want to—"
-msgstr "它's got me! 它's pulling me 出局— HELP! Please, I don't want 至—"
+msgstr "它抓住我了！它在把我拖出去——救命！求求你们，我不想——"
 
 #. radio. Speaker: ME
 #. Japanese in the game: うわあぁっ！離せ！離せよぉっ！誰か、お願いっ——
 #: data/radio_lines_breach.json:lines.me_breached_drag__d.en
 msgid "AAAH! Let go! LET GO OF ME! Someone, PLEASE—"
-msgstr "说明：AAAH! Let go! LET GO OF ME! Someone, PLEASE—"
+msgstr "啊啊啊！放开！放开我！有没有人，求求你——"
 
 #. radio. Speaker: 01
 #. Japanese in the game: 撃って！撃って、早く引き剥がしてぇっ！
@@ -79288,7 +79288,7 @@ msgstr "杀了足足两千只，居然还剩这么多。"
 #: data/pilot_pool.json:lines.sk_01_in.a.en
 #: data/radio_lines_strike.json:lines.st_sk_01_in.en
 msgid "Taka One, copy. Everyone stay right down on the deck. Don't let the Laser-class see us."
-msgstr "鹰-1，收到。所有人紧贴甲板低飞。别让光线级发现我们。"
+msgstr "鹰-1，收到。所有人紧贴地面超低空飞行。别让光线级发现我们。"
 
 #. character, radio. Speaker: 02
 #. Japanese in the game: 静かすぎる……誰もいない田舎が、こんなに気味悪いとは思わなかった。
@@ -82448,12 +82448,12 @@ msgstr "雇佣王牌"
 #. loadout
 #: data/loadouts.json:merc_ace.guns
 msgid "Type-79 sword (right hand)  +  AC Type 87 (left hand)  +  57 mm autocannon x2 (pylons)"
-msgstr "Type-79 剑 (右 手)  +  AC Type 87 (左 手)  +  57 mm autocannon x2 (pylons)"
+msgstr "79 式长刀（右手）  +  87 式突击炮（左手）  +  57 毫米机炮 ×2（挂架）"
 
 #. loadout
 #: data/loadouts.json:merc_ace.about
 msgid "A hired ace's fit (list item 39, PilotGen.MERC_LOADOUT: Main._slot_loadout): the Type-79 in the right hand from the launch, a Type 87 in the left, a 57 mm autocannon on each pylon for the big ones. Not in the hangar's order."
-msgstr "一hired ace's fit (列表 item 39, PilotGen.MERC_LOADOUT: Main._slot_loadout): 该 Type-79 在 该 右 手 从 该 launch, 一Type 87 在 该 左, 一57 mm autocannon 开启 每个 pylon 用于 该 big ones. Not 在 该 机库's order."
+msgstr "雇佣王牌专用配装（列表第 39 项，PilotGen.MERC_LOADOUT：Main._slot_loadout）：出击即右手持 79 式长刀、左手持 87 式突击炮，双肩挂架各配一门 57 毫米机炮用于对付大型种。不列入机库默认序列。"
 
 #. archive
 #: data/lore.json:categories.0.pages.0.title
@@ -84118,3 +84118,2311 @@ msgstr "制式配发"
 #, c-format
 msgid "%d objects"
 msgstr "%d 个项目"
+
+#. Supplemental display line
+msgid "FOUR PAINT HITS AND A MACHINE IS OUT"
+msgstr "被彩弹命中四次即判出局"
+
+#. Supplemental display line
+msgid "LEFT / RIGHT CLICK: FIRE - the balls drop: aim a little high"
+msgstr "鼠标左键 / 右键：开火——弹丸有下坠，略微抬高瞄准"
+
+#. Supplemental display line
+msgid "Use the houses for cover"
+msgstr "利用房屋作掩体"
+
+#. Supplemental display line
+msgid "PLYWOOD BETA"
+msgstr "木板 BETA 靶标"
+
+#. Supplemental display line
+msgid "115 / 150 / 600 m"
+msgstr "115 / 150 / 600 m"
+
+#. Supplemental display line
+msgid "MOUSE: LOOK AROUND"
+msgstr "鼠标：环顾四周"
+
+#. Supplemental display line
+msgid "left / right turns the machine     up / down: the aim"
+msgstr "左右移动控制机体转向     上下移动控制瞄准俯仰"
+
+#. Supplemental display line
+msgid "CAPS LOCK: STEADY WALK"
+msgstr "CAPS LOCK：平稳步行"
+
+#. Supplemental display line
+msgid "then W: walk on, past the ground crew"
+msgstr "再按 W 继续前进，走过地勤人员身旁"
+
+#. Supplemental display line
+msgid "CAPS LOCK: BACK TO THE RUN"
+msgstr "CAPS LOCK：恢复奔跑"
+
+#. Supplemental display line
+msgid "HOLD SHIFT + W: SKIM ALONG THE GROUND"
+msgstr "按住 SHIFT + W：贴地滑行"
+
+#. Supplemental display line
+msgid "F1: THE CONTROLS CARD"
+msgstr "F1：键位说明卡"
+
+#. Supplemental display line
+msgid "have a look, then F1 again to put it away"
+msgstr "查看完毕后，再按一次 F1 收起"
+
+#. Supplemental display line
+msgid "SPACE: JUMP (once)"
+msgstr "SPACE：跳跃（单次）"
+
+#. Supplemental display line
+msgid "on the legs alone"
+msgstr "仅靠双足发力"
+
+#. Supplemental display line
+msgid "SPACE, SPACE: JUMP MODE"
+msgstr "SPACE、SPACE：跳跃模式"
+
+#. Supplemental display line
+msgid "(again at the top of the jump)     or   X: JUMP MODE + TERRAIN ASSIST"
+msgstr "（起跳至最高点时再按一次）     或   X：跳跃模式 + 地形辅助"
+
+#. Supplemental display line
+msgid "JUMP MODE - HOLD IT THERE"
+msgstr "跳跃模式——保持悬停"
+
+#. Supplemental display line
+msgid "SPACE: up     C: down     W A S D: move"
+msgstr "SPACE：上升     C：下降     W A S D：移动"
+
+#. Supplemental display line
+msgid "take it in the knees"
+msgstr "用膝关节缓冲着陆"
+
+#. Supplemental display line
+msgid "W A S D: FLY IT LOW TO THE MARKER"
+msgstr "W A S D：低空飞向标记点"
+
+#. Supplemental display line
+msgid "(X: the assist on, if it's off)"
+msgstr "（若辅助关闭，按 X 开启）"
+
+#. Supplemental display line
+msgid "ALT + A or D: HARD DASH SIDEWAYS"
+msgstr "ALT + A 或 D：横向冲刺"
+
+#. Supplemental display line
+msgid "(a skim of ~150 m, then a hard plant)"
+msgstr "（贴地滑行约 150 m 后急停落地）"
+
+#. Supplemental display line
+msgid "Q + D  (or A + E) TOGETHER: THE PIVOT BURN"
+msgstr "同时按 Q + D（或 A + E）：喷射急转"
+
+#. Supplemental display line
+msgid "a half turn on the spot"
+msgstr "原地转向 180 度"
+
+#. Supplemental display line
+msgid "W: THROTTLE     MOUSE: STEER     SPACE / C: HEIGHT"
+msgstr "W：加速     鼠标：转向     SPACE / C：高度"
+
+#. Supplemental display line
+msgid "low: out to the marker in the north"
+msgstr "保持低空：飞向北面标记点"
+
+#. Supplemental display line
+msgid "BACK TO THE RANGE: LOW AND FAST"
+msgstr "返回靶场：低空高速"
+
+#. Supplemental display line
+msgid "S: slow down as you get there"
+msgstr "S：接近目标区时减速"
+
+#. Supplemental display line
+msgid "S: BRAKE - SLOW RIGHT DOWN OVER THE MARKER"
+msgstr "S：制动——在标记点上方彻底减速"
+
+#. Supplemental display line
+msgid "(slow enough, it drops into JUMP MODE)"
+msgstr "（速度足够低时将自动转入跳跃模式）"
+
+#. Supplemental display line
+msgid "W A S D: over the marker"
+msgstr "W A S D：移至标记点正上方"
+
+#. Supplemental display line
+msgid "1: ARM THE HAND GUNS (TYPE 87)"
+msgstr "1：解除 87 式突击炮保险"
+
+#. Supplemental display line
+msgid "(the HUD says SAFE / ARMED)"
+msgstr "（HUD 将在保险 / 待发间切换）"
+
+#. Supplemental display line
+msgid "LEFT / RIGHT CLICK: FIRE THE TYPE 87s"
+msgstr "鼠标左键 / 右键：用 87 式突击炮开火"
+
+#. Supplemental display line
+msgid "put the reticle on the plywood     (4: the fire selector, AUTO / SEMI / BURST)"
+msgstr "将准星对准木靶     （按 4 切换全自动 / 单发 / 点射）"
+
+#. Supplemental display line
+msgid "G: THE TYPE 87's OTHER MODE - THE 120 mm SLUG"
+msgstr "G：切换至 87 式突击炮的 120 mm 炮管"
+
+#. Supplemental display line
+msgid "six rounds a gun, no reload in the field"
+msgstr "每门炮备弹 6 发，战场上无法装填"
+
+#. Supplemental display line
+msgid "LEFT / RIGHT CLICK: THE 120 mm INTO THE CLUSTER"
+msgstr "鼠标左键 / 右键：用 120 mm 轰击密集靶群"
+
+#. Supplemental display line
+msgid "(G again: back to the 36 mm)"
+msgstr "（再按 G：切回 36 mm）"
+
+#. Supplemental display line
+msgid "THE POSITIONS (later): GUN SWEEPER, HEAVY SWEEPER, STORM VANGUARD"
+msgstr "战术定位（稍后分配）：火力清道夫、重火力清道夫、突击先锋"
+
+#. Supplemental display line
+msgid "YOURS: TYPE 87 x2"
+msgstr "你的配置：87 式突击炮 x2"
+
+#. Supplemental display line
+msgid "MELEE (the knife, 5): NOT FOR CADETS"
+msgstr "近战武器（格斗刀，5）：学员禁用"
+
+#. Supplemental display line
+msgid "Z: OPTICAL ZOOM ON / OFF"
+msgstr "Z：开关光学变焦"
+
+#. Supplemental display line
+msgid "find the Soldier-class 600 m out"
+msgstr "找出 600 米外的兵士级"
+
+#. Supplemental display line
+msgid "LEFT / RIGHT CLICK: SHOOT THE FAR TARGET"
+msgstr "左键 / 右键：射击远距离目标"
+
+#. Supplemental display line
+msgid "(mouse wheel: closer)"
+msgstr "（鼠标滚轮：提高倍率）"
+
+#. Supplemental display line
+msgid "HOTARU 01-07"
+msgstr "萤-01～07"
+
+#. Supplemental display line
+msgid "FORMATION LOCK ON"
+msgstr "编队锁定开启"
+
+#. Supplemental display line
+msgid "CIVILIANS EVACUATED"
+msgstr "平民已于上周"
+
+#. Supplemental display line
+msgid "LAST WEEK"
+msgstr "全部撤离"
+
+#. Supplemental display line
+msgid "FUEL AND AMMUNITION"
+msgstr "负责补给该战区防线的"
+
+#. Supplemental display line
+msgid "FOR THE SECTOR LINE"
+msgstr "燃料与弹药"
+
+#. Supplemental display line
+msgid "SUPPLIES THE"
+msgstr "负责补给"
+
+#. Supplemental display line
+msgid "FORWARD LINE"
+msgstr "前沿防线"
+
+#. Supplemental display line
+msgid "NOTHING BEHIND IT"
+msgstr "其后方已无屏障"
+
+#. Supplemental display line
+msgid "BUT THE BASE"
+msgstr "直通基地"
+
+#. Supplemental display line
+msgid "LASER-CLASS: NONE REPORTED"
+msgstr "光线级：暂无目击报告"
+
+#. Supplemental display line
+msgid "IF BETA APPEAR: HOTARU-1'S ORDERS"
+msgstr "若出现 BETA：听从萤-1 命令"
+
+#. Supplemental display line
+msgid "TANK-CLASS: SMALL, IN NUMBERS"
+msgstr "战车级：体型小、数量多"
+
+#. Supplemental display line
+msgid "LATCHED ON? SHAKE THEM OFF"
+msgstr "被攀附？立刻甩脱"
+
+#. Supplemental display line
+msgid "PROPELLANT: NO HOVERING"
+msgstr "推进剂有限：严禁悬停"
+
+#. Supplemental display line
+msgid "FOR THE SCENERY"
+msgstr "观光看风景"
+
+#. Supplemental display line
+msgid "ON POP-UP RIGS"
+msgstr "升降靶架"
+
+#. Supplemental display line
+msgid "LASER-CLASS: NONE WITHIN 200 KM"
+msgstr "光线级：200 km 内无报告"
+
+#. Supplemental display line
+msgid "TODAY ONLY"
+msgstr "仅限今日"
+
+#. Supplemental display line
+msgid "W: WALK     A / D: STRAFE"
+msgstr "W：步行     A / D：横向平移"
+
+#. Supplemental display line
+msgid "Follow Hotaru-3 out of the hangar - fall in on the pad"
+msgstr "跟随萤-3 走出机库——在停机坪列队"
+
+#. Supplemental display line
+msgid "or   X: JUMP MODE + TERRAIN ASSIST"
+msgstr "或   X：跳跃模式 + 地形辅助"
+
+#. Supplemental display line
+msgid "Take off and form on Hotaru-1"
+msgstr "起飞并向萤-1 靠拢编队"
+
+#. Supplemental display line
+msgid "W: THROTTLE     SHIFT: BOOST     MOUSE: STEER"
+msgstr "W：加速     SHIFT：推进     鼠标：转向"
+
+#. Supplemental display line
+msgid "Form on Hotaru-1"
+msgstr "向萤-1 靠拢编队"
+
+#. Supplemental display line
+msgid "The flight's leaving - after Hotaru-1"
+msgstr "小队要出发了——跟上萤-1"
+
+#. Supplemental display line
+msgid "S: BRAKE - SLOW RIGHT DOWN OVER YOUR MARKER"
+msgstr "S：制动——在你的标记点上方彻底减速"
+
+#. Supplemental display line
+msgid "W A S D: over your marker"
+msgstr "W A S D：对准你的标记点上方"
+
+#. Supplemental display line
+msgid "TEAM ASAKURA (PINK)"
+msgstr "朝仓队（粉色）"
+
+#. Supplemental display line
+msgid "stand by: a minute on the clock, first team to tag a board scores"
+msgstr "做好准备：限时一分钟，率先击中靶板的队伍得分"
+
+#. Supplemental display line
+msgid "A BOARD POPS UP: FIRST TEAM TO TAG IT SCORES"
+msgstr "靶板弹起：先击中的一队得分"
+
+#. Supplemental display line
+msgid "SPACE: CLIMB TO 600 m"
+msgstr "SPACE：爬升至 600 m"
+
+#. Supplemental display line
+msgid "Stay on Hotaru-1's wing"
+msgstr "紧跟萤-1 翼侧"
+
+#. Supplemental display line
+msgid "MOUSE: TURN WITH HER - HEADING 180"
+msgstr "鼠标：随她转向——航向 180"
+
+#. Supplemental display line
+msgid "SPACE / C: HOLD 600 m"
+msgstr "SPACE / C：保持高度 600 m"
+
+#. Supplemental display line
+msgid "U: HIGH ALTITUDE FLIGHT"
+msgstr "U：HAF 高空飞行"
+
+#. Supplemental display line
+msgid "(above 300 m: SPACE to climb)"
+msgstr "（高度高于 300 m：按 SPACE 爬升）"
+
+#. Supplemental display line
+msgid "S: BRAKE - SLOW RIGHT DOWN OVER YOUR SPOT"
+msgstr "S：制动——在你的机位上方彻底减速"
+
+#. Supplemental display line
+msgid "W A S D: over your numbered spot"
+msgstr "W A S D：对准你的编号机位上方"
+
+#. Supplemental display line
+msgid "AL (CHAFF) ROUNDS REFUSED"
+msgstr "拒批 AL（箔条）弹"
+
+#. Supplemental display line
+msgid "THE PREFECTURE'S FARMLAND"
+msgstr "县内农田保护区"
+
+#. Supplemental display line
+msgid "THEY SHOOT THE SHELLS"
+msgstr "它们会拦截炮弹"
+
+#. Supplemental display line
+msgid "THEN THEY RECHARGE: GO IN"
+msgstr "随后进入充能：趁机突入"
+
+#. Supplemental display line
+msgid "CORPS GUNS REDEPLOYED"
+msgstr "军团火炮已调离"
+
+#. Supplemental display line
+msgid "NO FIRE MISSION"
+msgstr "无火力任务"
+
+#. Supplemental display line
+msgid "SATELLITES TRACKING THE WAVE"
+msgstr "卫星正在追踪波次"
+
+#. Supplemental display line
+msgid "THE GUNS GO IN ON THE AREA"
+msgstr "火炮将覆盖该区域"
+
+#. Supplemental display line
+msgid "A GROUP THAT FIRES IS MARKED"
+msgstr "开火的敌群将被标记"
+
+#. Supplemental display line
+msgid "CEILING ON THE RIDGE: LOW"
+msgstr "山脊限高：极低"
+
+#. Supplemental display line
+msgid "DOWN THE SLOPE AT ONCE"
+msgstr "立刻下坡压低高度"
+
+#. Supplemental display line
+msgid "SUPPLY SALVO: ON CALL x1"
+msgstr "补给齐射：可呼叫 1 次"
+
+#. Supplemental display line
+msgid "~40 S, SOME LOST"
+msgstr "约 40 秒抵达，部分会损毁"
+
+#. Supplemental display line
+msgid "NO FIRE SUPPORT"
+msgstr "无火力支援"
+
+#. Supplemental display line
+msgid "NO"
+msgstr "否"
+
+#. Supplemental display line
+msgid "HIVE BEACH: HORDE (THE HIVE COAST)"
+msgstr "巢穴海滩：BETA 潮（巢穴海岸）"
+
+#. Supplemental display line
+msgid "HIVE BEACH: HORDE, THE BIGGER HORDE (TRIAL)"
+msgstr "巢穴海滩：更大规模的 BETA 潮（试用）"
+
+#. Supplemental display line
+msgid ". From today, one of us. Make them welcome."
+msgstr "。从今天起，这位就是我们的队友了。大家欢迎！"
+
+#. Supplemental display line
+msgid " From today, one of us. Make them welcome."
+msgstr " 从今天起，这位就是我们的队友了。大家欢迎！"
+
+#. Supplemental display line
+msgid "First — welcome to our new pilot: {names}. From today, one of us. Make them welcome."
+msgstr "首先——欢迎我们的新任卫士：{names}。从今天起，这位就是我们的队友了。大家欢迎！"
+
+#. Supplemental display line
+msgid ".  From today, one of us. Make them welcome."
+msgstr "。从今天起，这位就是我们的队友了。大家欢迎！"
+
+#. Supplemental display line
+msgid "  From today, one of us. Make them welcome."
+msgstr " 从今天起，这位就是我们的队友了。大家欢迎！"
+
+#. Supplemental display line
+msgid "First — welcome to our new pilot: {names}.  From today, one of us. Make them welcome."
+msgstr "首先——欢迎我们的新任卫士：{names}。从今天起，这位就是我们的队友了。大家欢迎！"
+
+#. Supplemental display line
+msgid ". From today, they're all one of us. Make them welcome."
+msgstr "。从今天起，他们就是我们的队友了。大家欢迎！"
+
+#. Supplemental display line
+msgid " From today, they're all one of us. Make them welcome."
+msgstr " 从今天起，他们就是我们的队友了。大家欢迎！"
+
+#. Supplemental display line
+msgid "First — welcome to our new pilots: {names}. From today, they're all one of us. Make them welcome."
+msgstr "首先——欢迎我们的新任卫士：{names}。从今天起，他们就是我们的队友了。大家欢迎！"
+
+#. Supplemental display line
+msgid ".  From today, they're all one of us. Make them welcome."
+msgstr "。从今天起，他们就是我们的队友了。大家欢迎！"
+
+#. Supplemental display line
+msgid "  From today, they're all one of us. Make them welcome."
+msgstr " 从今天起，他们就是我们的队友了。大家欢迎！"
+
+#. Supplemental display line
+msgid "First — welcome to our new pilots: {names}.  From today, they're all one of us. Make them welcome."
+msgstr "首先——欢迎我们的新任卫士：{names}。从今天起，他们就是我们的队友了。大家欢迎！"
+
+#. Supplemental display line
+msgid ". From today, your new flight lead."
+msgstr "。从今天起，由这位担任你们的新队长。"
+
+#. Supplemental display line
+msgid " From today, your new flight lead."
+msgstr " 从今天起，由这位担任你们的新队长。"
+
+#. Supplemental display line
+msgid "First — welcome to our new pilot: {names}. From today, your new flight lead."
+msgstr "首先——欢迎我们的新任卫士：{names}。从今天起，由这位担任你们的新队长。"
+
+#. Supplemental display line
+msgid ".  From today, your new flight lead."
+msgstr "。从今天起，由这位担任你们的新队长。"
+
+#. Supplemental display line
+msgid "  From today, your new flight lead."
+msgstr " 从今天起，由这位担任你们的新队长。"
+
+#. Supplemental display line
+msgid "First — welcome to our new pilot: {names}.  From today, your new flight lead."
+msgstr "首先——欢迎我们的新任卫士：{names}。从今天起，由这位担任你们的新队长。"
+
+#. Supplemental display line
+msgid "AC TYPE 87 (HIP)"
+msgstr "87 式突击炮（挂腰）"
+
+#. Supplemental display line
+msgid "TYPE-79 SWORD (2H)"
+msgstr "79 式长刀（双手）"
+
+#. Supplemental display line
+msgid "FROG 0/4"
+msgstr "青蛙小队 0/4"
+
+#. Supplemental display line
+msgid "FROG 1/4"
+msgstr "青蛙小队 1/4"
+
+#. Supplemental display line
+msgid "FROG 2/4"
+msgstr "青蛙小队 2/4"
+
+#. Supplemental display line
+msgid "FROG 3/4"
+msgstr "青蛙小队 3/4"
+
+#. Supplemental display line
+msgid "FROG 4/4"
+msgstr "青蛙小队 4/4"
+
+#. Supplemental display line
+msgid "ZERO 0/4"
+msgstr "零小队 0/4"
+
+#. Supplemental display line
+msgid "ZERO 1/4"
+msgstr "零小队 1/4"
+
+#. Supplemental display line
+msgid "ZERO 2/4"
+msgstr "零小队 2/4"
+
+#. Supplemental display line
+msgid "ZERO 3/4"
+msgstr "零小队 3/4"
+
+#. Supplemental display line
+msgid "ZERO 4/4"
+msgstr "零小队 4/4"
+
+#. Supplemental display line
+msgid "TAKA 0/4"
+msgstr "鹰小队 0/4"
+
+#. Supplemental display line
+msgid "TAKA 1/4"
+msgstr "鹰小队 1/4"
+
+#. Supplemental display line
+msgid "TAKA 2/4"
+msgstr "鹰小队 2/4"
+
+#. Supplemental display line
+msgid "TAKA 3/4"
+msgstr "鹰小队 3/4"
+
+#. Supplemental display line
+msgid "TAKA 4/4"
+msgstr "鹰小队 4/4"
+
+#. Supplemental display line
+msgid "HOTARU 0/4"
+msgstr "萤小队 0/4"
+
+#. Supplemental display line
+msgid "HOTARU 1/4"
+msgstr "萤小队 1/4"
+
+#. Supplemental display line
+msgid "HOTARU 2/4"
+msgstr "萤小队 2/4"
+
+#. Supplemental display line
+msgid "HOTARU 3/4"
+msgstr "萤小队 3/4"
+
+#. Supplemental display line
+msgid "HOTARU 4/4"
+msgstr "萤小队 4/4"
+
+#. Supplemental display line
+msgid "HAYATE 0/4"
+msgstr "疾风小队 0/4"
+
+#. Supplemental display line
+msgid "HAYATE 1/4"
+msgstr "疾风小队 1/4"
+
+#. Supplemental display line
+msgid "HAYATE 2/4"
+msgstr "疾风小队 2/4"
+
+#. Supplemental display line
+msgid "HAYATE 3/4"
+msgstr "疾风小队 3/4"
+
+#. Supplemental display line
+msgid "HAYATE 4/4"
+msgstr "疾风小队 4/4"
+
+#. Supplemental display line
+msgid "SHIDEN 0/4"
+msgstr "紫电小队 0/4"
+
+#. Supplemental display line
+msgid "SHIDEN 1/4"
+msgstr "紫电小队 1/4"
+
+#. Supplemental display line
+msgid "SHIDEN 2/4"
+msgstr "紫电小队 2/4"
+
+#. Supplemental display line
+msgid "SHIDEN 3/4"
+msgstr "紫电小队 3/4"
+
+#. Supplemental display line
+msgid "SHIDEN 4/4"
+msgstr "紫电小队 4/4"
+
+#. Supplemental display line
+msgid "SHIGURE 0/4"
+msgstr "时雨小队 0/4"
+
+#. Supplemental display line
+msgid "SHIGURE 1/4"
+msgstr "时雨小队 1/4"
+
+#. Supplemental display line
+msgid "SHIGURE 2/4"
+msgstr "时雨小队 2/4"
+
+#. Supplemental display line
+msgid "SHIGURE 3/4"
+msgstr "时雨小队 3/4"
+
+#. Supplemental display line
+msgid "SHIGURE 4/4"
+msgstr "时雨小队 4/4"
+
+#. Supplemental display line
+msgid "OBORO 0/4"
+msgstr "胧小队 0/4"
+
+#. Supplemental display line
+msgid "OBORO 1/4"
+msgstr "胧小队 1/4"
+
+#. Supplemental display line
+msgid "OBORO 2/4"
+msgstr "胧小队 2/4"
+
+#. Supplemental display line
+msgid "OBORO 3/4"
+msgstr "胧小队 3/4"
+
+#. Supplemental display line
+msgid "OBORO 4/4"
+msgstr "胧小队 4/4"
+
+#. Supplemental display line
+msgid "HOMURA 0/4"
+msgstr "焰小队 0/4"
+
+#. Supplemental display line
+msgid "HOMURA 1/4"
+msgstr "焰小队 1/4"
+
+#. Supplemental display line
+msgid "HOMURA 2/4"
+msgstr "焰小队 2/4"
+
+#. Supplemental display line
+msgid "HOMURA 3/4"
+msgstr "焰小队 3/4"
+
+#. Supplemental display line
+msgid "HOMURA 4/4"
+msgstr "焰小队 4/4"
+
+#. Supplemental display line
+msgid "TSURUGI 0/4"
+msgstr "剑小队 0/4"
+
+#. Supplemental display line
+msgid "TSURUGI 1/4"
+msgstr "剑小队 1/4"
+
+#. Supplemental display line
+msgid "TSURUGI 2/4"
+msgstr "剑小队 2/4"
+
+#. Supplemental display line
+msgid "TSURUGI 3/4"
+msgstr "剑小队 3/4"
+
+#. Supplemental display line
+msgid "TSURUGI 4/4"
+msgstr "剑小队 4/4"
+
+#. Supplemental display line
+msgid "MOZU 0/4"
+msgstr "百舌小队 0/4"
+
+#. Supplemental display line
+msgid "MOZU 1/4"
+msgstr "百舌小队 1/4"
+
+#. Supplemental display line
+msgid "MOZU 2/4"
+msgstr "百舌小队 2/4"
+
+#. Supplemental display line
+msgid "MOZU 3/4"
+msgstr "百舌小队 3/4"
+
+#. Supplemental display line
+msgid "MOZU 4/4"
+msgstr "百舌小队 4/4"
+
+#. Supplemental display line
+msgid "FUKURO 0/4"
+msgstr "枭小队 0/4"
+
+#. Supplemental display line
+msgid "FUKURO 1/4"
+msgstr "枭小队 1/4"
+
+#. Supplemental display line
+msgid "FUKURO 2/4"
+msgstr "枭小队 2/4"
+
+#. Supplemental display line
+msgid "FUKURO 3/4"
+msgstr "枭小队 3/4"
+
+#. Supplemental display line
+msgid "FUKURO 4/4"
+msgstr "枭小队 4/4"
+
+#. Supplemental display line
+msgid "VIPER 0/4"
+msgstr "毒蛇小队 0/4"
+
+#. Supplemental display line
+msgid "VIPER 1/4"
+msgstr "毒蛇小队 1/4"
+
+#. Supplemental display line
+msgid "VIPER 2/4"
+msgstr "毒蛇小队 2/4"
+
+#. Supplemental display line
+msgid "VIPER 3/4"
+msgstr "毒蛇小队 3/4"
+
+#. Supplemental display line
+msgid "VIPER 4/4"
+msgstr "毒蛇小队 4/4"
+
+#. Supplemental display line
+msgid "WRAITH 0/4"
+msgstr "幽灵小队 0/4"
+
+#. Supplemental display line
+msgid "WRAITH 1/4"
+msgstr "幽灵小队 1/4"
+
+#. Supplemental display line
+msgid "WRAITH 2/4"
+msgstr "幽灵小队 2/4"
+
+#. Supplemental display line
+msgid "WRAITH 3/4"
+msgstr "幽灵小队 3/4"
+
+#. Supplemental display line
+msgid "WRAITH 4/4"
+msgstr "幽灵小队 4/4"
+
+#. Supplemental display line
+msgid "BANSHEE 0/4"
+msgstr "女妖小队 0/4"
+
+#. Supplemental display line
+msgid "BANSHEE 1/4"
+msgstr "女妖小队 1/4"
+
+#. Supplemental display line
+msgid "BANSHEE 2/4"
+msgstr "女妖小队 2/4"
+
+#. Supplemental display line
+msgid "BANSHEE 3/4"
+msgstr "女妖小队 3/4"
+
+#. Supplemental display line
+msgid "BANSHEE 4/4"
+msgstr "女妖小队 4/4"
+
+#. Supplemental display line
+msgid "HALBERD 0/4"
+msgstr "长戟小队 0/4"
+
+#. Supplemental display line
+msgid "HALBERD 1/4"
+msgstr "长戟小队 1/4"
+
+#. Supplemental display line
+msgid "HALBERD 2/4"
+msgstr "长戟小队 2/4"
+
+#. Supplemental display line
+msgid "HALBERD 3/4"
+msgstr "长戟小队 3/4"
+
+#. Supplemental display line
+msgid "HALBERD 4/4"
+msgstr "长戟小队 4/4"
+
+#. Supplemental display line
+msgid "WING PILOTS: NEW EACH START"
+msgstr "僚机来源：每次出击重新生成"
+
+#. Supplemental display line
+msgid "WING PILOTS: KEEP THIS SET"
+msgstr "僚机来源：沿用这组僚机"
+
+#. Supplemental display line
+msgid "WING PILOTS: YOUR ROSTER"
+msgstr "僚机来源：使用基地花名册"
+
+#. Supplemental display line
+msgid "WING PILOTS: NONE: FLY ALONE"
+msgstr "僚机来源：无僚机，单独出击"
+
+#. Supplemental display line
+msgid "YOUR WING (TAKA): AS ROLLED"
+msgstr "你的机队（鹰）：按任务默认分配"
+
+#. Supplemental display line
+msgid "YOUR WING (TAKA): RANDOM"
+msgstr "你的机队（鹰）：随机分配"
+
+#. Supplemental display line
+msgid "YOUR WING (TAKA): ALL ROOKIES"
+msgstr "你的机队（鹰）：全员新兵"
+
+#. Supplemental display line
+msgid "YOUR WING (TAKA): ALL VETERANS"
+msgstr "你的机队（鹰）：全员老兵"
+
+#. Supplemental display line
+msgid "YOUR WING (TAKA): ALL ACES"
+msgstr "你的机队（鹰）：全员王牌"
+
+#. Supplemental display line
+msgid "SHIDEN: AS ROLLED"
+msgstr "紫电：按任务默认分配"
+
+#. Supplemental display line
+msgid "SHIDEN: RANDOM"
+msgstr "紫电：随机分配"
+
+#. Supplemental display line
+msgid "SHIDEN: ALL ROOKIES"
+msgstr "紫电：全员新兵"
+
+#. Supplemental display line
+msgid "SHIDEN: ALL VETERANS"
+msgstr "紫电：全员老兵"
+
+#. Supplemental display line
+msgid "SHIDEN: ALL ACES"
+msgstr "紫电：全员王牌"
+
+#. Supplemental display line
+msgid "NEXT WING: %s"
+msgstr "下次出击的僚机：%s"
+
+#. Supplemental display line
+msgid "NEXT WING: none. You fly alone; the other flights still fly."
+msgstr "无僚机。你将单独出击，其他小队照常出击。"
+
+#. Supplemental display line
+msgid "ASHFALL: SOUTH AVENUE"
+msgstr "灰烬坠落：南大街"
+
+#. Supplemental display line
+msgid "Fly the ruined city from the southern approach. The avenues run all the way to the edge of the map. Clear the rooftops or land on the surviving blocks. No BETA."
+msgstr "从南面飞入城市废墟。大街一路延伸到地图边缘。可飞越屋顶，也可在尚且完好的街区降落。无 BETA。"
+
+#. Supplemental display line
+msgid "ASHFALL: THE BREACH"
+msgstr "灰烬坠落：突破口"
+
+#. Supplemental display line
+msgid "A mixed horde pours down South Avenue from the crater. Break sideways through the collapsed estates or take the roofs. Invulnerable, no lasers."
+msgstr "混合 BETA 潮从坑口沿南大街涌来。可从倒塌的住宅区向侧翼突围，也可从屋顶通过。机体无敌，无激光照射。"
+
+#. Supplemental display line
+msgid "ASHFALL: THE OPEN SHAFT"
+msgstr "灰烬坠落：敞开的竖井"
+
+#. Supplemental display line
+msgid "At the crater lip, looking across the emergence pits towards the Phase 3 monument. Surface exploration only."
+msgstr "从坑口边缘望去，越过 BETA 涌出的坑洞，可见第三阶段巢穴的纪念碑。仅限地表探索。"
+
+#. Supplemental display line
+msgid "SADO: MANO BAY"
+msgstr "佐渡岛：真野湾"
+
+#. Supplemental display line
+msgid "Climb over both walls and follow the diagonal avenues northeast towards the lake. Free flight. No BETA."
+msgstr "爬升越过两道墙，沿斜向延伸的大街飞往东北方的湖泊。自由飞行，无 BETA。"
+
+#. Supplemental display line
+msgid "SADO: MANO AVENUES"
+msgstr "佐渡岛：真野大街"
+
+#. Supplemental display line
+msgid "Follow the 90 m central avenue out of Mano. Take the pass on your left for the shelter. Free flight. No BETA."
+msgstr "沿 90 米宽的中央大街飞出真野，穿过左侧山口即可抵达避难所。自由飞行，无 BETA。"
+
+#. Supplemental display line
+msgid "SADO: KINPOKU SHELTER"
+msgstr "佐渡岛：金北山避难所"
+
+#. Supplemental display line
+msgid "Fly between the two shelter aprons and follow the road right, around the shoulder of the ridge. Free flight. No BETA."
+msgstr "从避难所的两处停机坪之间飞过，沿公路向右绕过山脊。自由飞行，无 BETA。"
+
+#. Supplemental display line
+msgid "SADO: RYOTSU PORT"
+msgstr "佐渡岛：两津港"
+
+#. Supplemental display line
+msgid "Fly east over Lake Kamo and turn left for three ferry piers. The pad is inland of the western pier. Free flight. No BETA."
+msgstr "向东飞越加茂湖，左转即可看到三座渡轮码头。起降坪在西侧码头靠内陆的一边。自由飞行，无 BETA。"
+
+#. Supplemental display line
+msgid "EXAMPLE: THE LINE: TWENTY MINUTES"
+msgstr "示例：防线：坚守二十分钟"
+
+#. Supplemental display line
+msgid "THE LINE: TWENTY MINUTES"
+msgstr "防线：坚守二十分钟"
+
+#. Supplemental display line
+msgid "EXAMPLE: THE SEAWALL: HOLD OUT"
+msgstr "示例：防潮堤：坚守"
+
+#. Supplemental display line
+msgid "THE SEAWALL: HOLD OUT"
+msgstr "防潮堤：坚守"
+
+#. Supplemental display line
+msgid "Grade A"
+msgstr "评级 A"
+
+#. Supplemental display line
+msgid "Grade B"
+msgstr "评级 B"
+
+#. Supplemental display line
+msgid "Grade C"
+msgstr "评级 C"
+
+#. Supplemental display line
+msgid "Grade S"
+msgstr "评级 S"
+
+#. Supplemental display line
+msgid "Rain"
+msgstr "雨天"
+
+#. Supplemental display line
+msgid "Hold for 20 min. Continuous waves. No Fort-class."
+msgstr "坚守 20 分钟。BETA 持续来袭。无要塞级。"
+
+#. Supplemental display line
+msgid "Hold for 15 min. Continuous waves. No scripted breach. No Laser-class (incl. Heavy) or Fort-class."
+msgstr "坚守 15 分钟。BETA 持续来袭。无预设的防线突破事件。无光线级、重光线级或要塞级。"
+
+#. Supplemental display line
+msgid "Taka, this is CP. You're cleared to launch. It's thirteen kilometres to the line and NOE all the way, so don't waste your propellant."
+msgstr "鹰，这里是指挥所。准许起飞。距防线十三公里，全程贴地飞行，注意节省推进剂。"
+
+#. Supplemental display line
+msgid "Taka, this is CP. You're cleared to launch. It's a long way to the line and NOE all the way, so don't waste your propellant."
+msgstr "鹰，这里是指挥所。准许起飞。距防线还很远，全程贴地飞行，注意节省推进剂。"
+
+#. Supplemental display line
+msgid "CP"
+msgstr "指挥所"
+
+#. Supplemental display line
+msgid "FORT-CLASS - GO FOR THE KNEES"
+msgstr "要塞级 - 瞄准膝关节"
+
+#. Supplemental display line
+msgid "高度を下げろ"
+msgstr "立即下降"
+
+#. Supplemental display line
+msgid "FROG 0/1"
+msgstr "青蛙小队 0/1"
+
+#. Supplemental display line
+msgid "FROG 1/1"
+msgstr "青蛙小队 1/1"
+
+#. Supplemental display line
+msgid "FROG 0/2"
+msgstr "青蛙小队 0/2"
+
+#. Supplemental display line
+msgid "FROG 1/2"
+msgstr "青蛙小队 1/2"
+
+#. Supplemental display line
+msgid "FROG 2/2"
+msgstr "青蛙小队 2/2"
+
+#. Supplemental display line
+msgid "FROG 0/3"
+msgstr "青蛙小队 0/3"
+
+#. Supplemental display line
+msgid "FROG 1/3"
+msgstr "青蛙小队 1/3"
+
+#. Supplemental display line
+msgid "FROG 2/3"
+msgstr "青蛙小队 2/3"
+
+#. Supplemental display line
+msgid "FROG 3/3"
+msgstr "青蛙小队 3/3"
+
+#. Supplemental display line
+msgid "ZERO 0/1"
+msgstr "零小队 0/1"
+
+#. Supplemental display line
+msgid "ZERO 1/1"
+msgstr "零小队 1/1"
+
+#. Supplemental display line
+msgid "ZERO 0/2"
+msgstr "零小队 0/2"
+
+#. Supplemental display line
+msgid "ZERO 1/2"
+msgstr "零小队 1/2"
+
+#. Supplemental display line
+msgid "ZERO 2/2"
+msgstr "零小队 2/2"
+
+#. Supplemental display line
+msgid "ZERO 0/3"
+msgstr "零小队 0/3"
+
+#. Supplemental display line
+msgid "ZERO 1/3"
+msgstr "零小队 1/3"
+
+#. Supplemental display line
+msgid "ZERO 2/3"
+msgstr "零小队 2/3"
+
+#. Supplemental display line
+msgid "ZERO 3/3"
+msgstr "零小队 3/3"
+
+#. Supplemental display line
+msgid "TAKA 0/1"
+msgstr "鹰小队 0/1"
+
+#. Supplemental display line
+msgid "TAKA 1/1"
+msgstr "鹰小队 1/1"
+
+#. Supplemental display line
+msgid "TAKA 0/2"
+msgstr "鹰小队 0/2"
+
+#. Supplemental display line
+msgid "TAKA 1/2"
+msgstr "鹰小队 1/2"
+
+#. Supplemental display line
+msgid "TAKA 2/2"
+msgstr "鹰小队 2/2"
+
+#. Supplemental display line
+msgid "TAKA 0/3"
+msgstr "鹰小队 0/3"
+
+#. Supplemental display line
+msgid "TAKA 1/3"
+msgstr "鹰小队 1/3"
+
+#. Supplemental display line
+msgid "TAKA 2/3"
+msgstr "鹰小队 2/3"
+
+#. Supplemental display line
+msgid "TAKA 3/3"
+msgstr "鹰小队 3/3"
+
+#. Supplemental display line
+msgid "HOTARU 0/1"
+msgstr "萤小队 0/1"
+
+#. Supplemental display line
+msgid "HOTARU 1/1"
+msgstr "萤小队 1/1"
+
+#. Supplemental display line
+msgid "HOTARU 0/2"
+msgstr "萤小队 0/2"
+
+#. Supplemental display line
+msgid "HOTARU 1/2"
+msgstr "萤小队 1/2"
+
+#. Supplemental display line
+msgid "HOTARU 2/2"
+msgstr "萤小队 2/2"
+
+#. Supplemental display line
+msgid "HOTARU 0/3"
+msgstr "萤小队 0/3"
+
+#. Supplemental display line
+msgid "HOTARU 1/3"
+msgstr "萤小队 1/3"
+
+#. Supplemental display line
+msgid "HOTARU 2/3"
+msgstr "萤小队 2/3"
+
+#. Supplemental display line
+msgid "HOTARU 3/3"
+msgstr "萤小队 3/3"
+
+#. Supplemental display line
+msgid "HAYATE 0/1"
+msgstr "疾风小队 0/1"
+
+#. Supplemental display line
+msgid "HAYATE 1/1"
+msgstr "疾风小队 1/1"
+
+#. Supplemental display line
+msgid "HAYATE 0/2"
+msgstr "疾风小队 0/2"
+
+#. Supplemental display line
+msgid "HAYATE 1/2"
+msgstr "疾风小队 1/2"
+
+#. Supplemental display line
+msgid "HAYATE 2/2"
+msgstr "疾风小队 2/2"
+
+#. Supplemental display line
+msgid "HAYATE 0/3"
+msgstr "疾风小队 0/3"
+
+#. Supplemental display line
+msgid "HAYATE 1/3"
+msgstr "疾风小队 1/3"
+
+#. Supplemental display line
+msgid "HAYATE 2/3"
+msgstr "疾风小队 2/3"
+
+#. Supplemental display line
+msgid "HAYATE 3/3"
+msgstr "疾风小队 3/3"
+
+#. Supplemental display line
+msgid "SHIDEN 0/1"
+msgstr "紫电小队 0/1"
+
+#. Supplemental display line
+msgid "SHIDEN 1/1"
+msgstr "紫电小队 1/1"
+
+#. Supplemental display line
+msgid "SHIDEN 0/2"
+msgstr "紫电小队 0/2"
+
+#. Supplemental display line
+msgid "SHIDEN 1/2"
+msgstr "紫电小队 1/2"
+
+#. Supplemental display line
+msgid "SHIDEN 2/2"
+msgstr "紫电小队 2/2"
+
+#. Supplemental display line
+msgid "SHIDEN 0/3"
+msgstr "紫电小队 0/3"
+
+#. Supplemental display line
+msgid "SHIDEN 1/3"
+msgstr "紫电小队 1/3"
+
+#. Supplemental display line
+msgid "SHIDEN 2/3"
+msgstr "紫电小队 2/3"
+
+#. Supplemental display line
+msgid "SHIDEN 3/3"
+msgstr "紫电小队 3/3"
+
+#. Supplemental display line
+msgid "SHIGURE 0/1"
+msgstr "时雨小队 0/1"
+
+#. Supplemental display line
+msgid "SHIGURE 1/1"
+msgstr "时雨小队 1/1"
+
+#. Supplemental display line
+msgid "SHIGURE 0/2"
+msgstr "时雨小队 0/2"
+
+#. Supplemental display line
+msgid "SHIGURE 1/2"
+msgstr "时雨小队 1/2"
+
+#. Supplemental display line
+msgid "SHIGURE 2/2"
+msgstr "时雨小队 2/2"
+
+#. Supplemental display line
+msgid "SHIGURE 0/3"
+msgstr "时雨小队 0/3"
+
+#. Supplemental display line
+msgid "SHIGURE 1/3"
+msgstr "时雨小队 1/3"
+
+#. Supplemental display line
+msgid "SHIGURE 2/3"
+msgstr "时雨小队 2/3"
+
+#. Supplemental display line
+msgid "SHIGURE 3/3"
+msgstr "时雨小队 3/3"
+
+#. Supplemental display line
+msgid "OBORO 0/1"
+msgstr "胧小队 0/1"
+
+#. Supplemental display line
+msgid "OBORO 1/1"
+msgstr "胧小队 1/1"
+
+#. Supplemental display line
+msgid "OBORO 0/2"
+msgstr "胧小队 0/2"
+
+#. Supplemental display line
+msgid "OBORO 1/2"
+msgstr "胧小队 1/2"
+
+#. Supplemental display line
+msgid "OBORO 2/2"
+msgstr "胧小队 2/2"
+
+#. Supplemental display line
+msgid "OBORO 0/3"
+msgstr "胧小队 0/3"
+
+#. Supplemental display line
+msgid "OBORO 1/3"
+msgstr "胧小队 1/3"
+
+#. Supplemental display line
+msgid "OBORO 2/3"
+msgstr "胧小队 2/3"
+
+#. Supplemental display line
+msgid "OBORO 3/3"
+msgstr "胧小队 3/3"
+
+#. Supplemental display line
+msgid "HOMURA 0/1"
+msgstr "焰小队 0/1"
+
+#. Supplemental display line
+msgid "HOMURA 1/1"
+msgstr "焰小队 1/1"
+
+#. Supplemental display line
+msgid "HOMURA 0/2"
+msgstr "焰小队 0/2"
+
+#. Supplemental display line
+msgid "HOMURA 1/2"
+msgstr "焰小队 1/2"
+
+#. Supplemental display line
+msgid "HOMURA 2/2"
+msgstr "焰小队 2/2"
+
+#. Supplemental display line
+msgid "HOMURA 0/3"
+msgstr "焰小队 0/3"
+
+#. Supplemental display line
+msgid "HOMURA 1/3"
+msgstr "焰小队 1/3"
+
+#. Supplemental display line
+msgid "HOMURA 2/3"
+msgstr "焰小队 2/3"
+
+#. Supplemental display line
+msgid "HOMURA 3/3"
+msgstr "焰小队 3/3"
+
+#. Supplemental display line
+msgid "TSURUGI 0/1"
+msgstr "剑小队 0/1"
+
+#. Supplemental display line
+msgid "TSURUGI 1/1"
+msgstr "剑小队 1/1"
+
+#. Supplemental display line
+msgid "TSURUGI 0/2"
+msgstr "剑小队 0/2"
+
+#. Supplemental display line
+msgid "TSURUGI 1/2"
+msgstr "剑小队 1/2"
+
+#. Supplemental display line
+msgid "TSURUGI 2/2"
+msgstr "剑小队 2/2"
+
+#. Supplemental display line
+msgid "TSURUGI 0/3"
+msgstr "剑小队 0/3"
+
+#. Supplemental display line
+msgid "TSURUGI 1/3"
+msgstr "剑小队 1/3"
+
+#. Supplemental display line
+msgid "TSURUGI 2/3"
+msgstr "剑小队 2/3"
+
+#. Supplemental display line
+msgid "TSURUGI 3/3"
+msgstr "剑小队 3/3"
+
+#. Supplemental display line
+msgid "MOZU 0/1"
+msgstr "百舌小队 0/1"
+
+#. Supplemental display line
+msgid "MOZU 1/1"
+msgstr "百舌小队 1/1"
+
+#. Supplemental display line
+msgid "MOZU 0/2"
+msgstr "百舌小队 0/2"
+
+#. Supplemental display line
+msgid "MOZU 1/2"
+msgstr "百舌小队 1/2"
+
+#. Supplemental display line
+msgid "MOZU 2/2"
+msgstr "百舌小队 2/2"
+
+#. Supplemental display line
+msgid "MOZU 0/3"
+msgstr "百舌小队 0/3"
+
+#. Supplemental display line
+msgid "MOZU 1/3"
+msgstr "百舌小队 1/3"
+
+#. Supplemental display line
+msgid "MOZU 2/3"
+msgstr "百舌小队 2/3"
+
+#. Supplemental display line
+msgid "MOZU 3/3"
+msgstr "百舌小队 3/3"
+
+#. Supplemental display line
+msgid "FUKURO 0/1"
+msgstr "枭小队 0/1"
+
+#. Supplemental display line
+msgid "FUKURO 1/1"
+msgstr "枭小队 1/1"
+
+#. Supplemental display line
+msgid "FUKURO 0/2"
+msgstr "枭小队 0/2"
+
+#. Supplemental display line
+msgid "FUKURO 1/2"
+msgstr "枭小队 1/2"
+
+#. Supplemental display line
+msgid "FUKURO 2/2"
+msgstr "枭小队 2/2"
+
+#. Supplemental display line
+msgid "FUKURO 0/3"
+msgstr "枭小队 0/3"
+
+#. Supplemental display line
+msgid "FUKURO 1/3"
+msgstr "枭小队 1/3"
+
+#. Supplemental display line
+msgid "FUKURO 2/3"
+msgstr "枭小队 2/3"
+
+#. Supplemental display line
+msgid "FUKURO 3/3"
+msgstr "枭小队 3/3"
+
+#. Supplemental display line
+msgid "VIPER 0/1"
+msgstr "毒蛇小队 0/1"
+
+#. Supplemental display line
+msgid "VIPER 1/1"
+msgstr "毒蛇小队 1/1"
+
+#. Supplemental display line
+msgid "VIPER 0/2"
+msgstr "毒蛇小队 0/2"
+
+#. Supplemental display line
+msgid "VIPER 1/2"
+msgstr "毒蛇小队 1/2"
+
+#. Supplemental display line
+msgid "VIPER 2/2"
+msgstr "毒蛇小队 2/2"
+
+#. Supplemental display line
+msgid "VIPER 0/3"
+msgstr "毒蛇小队 0/3"
+
+#. Supplemental display line
+msgid "VIPER 1/3"
+msgstr "毒蛇小队 1/3"
+
+#. Supplemental display line
+msgid "VIPER 2/3"
+msgstr "毒蛇小队 2/3"
+
+#. Supplemental display line
+msgid "VIPER 3/3"
+msgstr "毒蛇小队 3/3"
+
+#. Supplemental display line
+msgid "WRAITH 0/1"
+msgstr "幽灵小队 0/1"
+
+#. Supplemental display line
+msgid "WRAITH 1/1"
+msgstr "幽灵小队 1/1"
+
+#. Supplemental display line
+msgid "WRAITH 0/2"
+msgstr "幽灵小队 0/2"
+
+#. Supplemental display line
+msgid "WRAITH 1/2"
+msgstr "幽灵小队 1/2"
+
+#. Supplemental display line
+msgid "WRAITH 2/2"
+msgstr "幽灵小队 2/2"
+
+#. Supplemental display line
+msgid "WRAITH 0/3"
+msgstr "幽灵小队 0/3"
+
+#. Supplemental display line
+msgid "WRAITH 1/3"
+msgstr "幽灵小队 1/3"
+
+#. Supplemental display line
+msgid "WRAITH 2/3"
+msgstr "幽灵小队 2/3"
+
+#. Supplemental display line
+msgid "WRAITH 3/3"
+msgstr "幽灵小队 3/3"
+
+#. Supplemental display line
+msgid "BANSHEE 0/1"
+msgstr "女妖小队 0/1"
+
+#. Supplemental display line
+msgid "BANSHEE 1/1"
+msgstr "女妖小队 1/1"
+
+#. Supplemental display line
+msgid "BANSHEE 0/2"
+msgstr "女妖小队 0/2"
+
+#. Supplemental display line
+msgid "BANSHEE 1/2"
+msgstr "女妖小队 1/2"
+
+#. Supplemental display line
+msgid "BANSHEE 2/2"
+msgstr "女妖小队 2/2"
+
+#. Supplemental display line
+msgid "BANSHEE 0/3"
+msgstr "女妖小队 0/3"
+
+#. Supplemental display line
+msgid "BANSHEE 1/3"
+msgstr "女妖小队 1/3"
+
+#. Supplemental display line
+msgid "BANSHEE 2/3"
+msgstr "女妖小队 2/3"
+
+#. Supplemental display line
+msgid "BANSHEE 3/3"
+msgstr "女妖小队 3/3"
+
+#. Supplemental display line
+msgid "HALBERD 0/1"
+msgstr "长戟小队 0/1"
+
+#. Supplemental display line
+msgid "HALBERD 1/1"
+msgstr "长戟小队 1/1"
+
+#. Supplemental display line
+msgid "HALBERD 0/2"
+msgstr "长戟小队 0/2"
+
+#. Supplemental display line
+msgid "HALBERD 1/2"
+msgstr "长戟小队 1/2"
+
+#. Supplemental display line
+msgid "HALBERD 2/2"
+msgstr "长戟小队 2/2"
+
+#. Supplemental display line
+msgid "HALBERD 0/3"
+msgstr "长戟小队 0/3"
+
+#. Supplemental display line
+msgid "HALBERD 1/3"
+msgstr "长戟小队 1/3"
+
+#. Supplemental display line
+msgid "HALBERD 2/3"
+msgstr "长戟小队 2/3"
+
+#. Supplemental display line
+msgid "HALBERD 3/3"
+msgstr "长戟小队 3/3"
+
+#. Supplemental display line
+msgid "The real sortie from the start, a fresh roll each time, your flight as normal (not invulnerable). Off the record: no deaths, credits or awards kept."
+msgstr "完整出击。每次从头随机生成任务，机体正常受损。阵亡、信用点和奖励均不计入记录。"
+
+#. Supplemental display line
+msgid "CULLING OPERATION: THE LINE on THE SAKAIGAWA LINE from the start, a fresh roll each time, your flight as normal (not invulnerable). Off the record: no deaths, credits or awards kept."
+msgstr "在境川防线执行“清剿作战：防线”。每次从头随机生成任务，机体正常受损。阵亡、信用点和奖励均不计入记录。"
+
+#. Supplemental display line
+msgid "The same sortie from the start with 2.2 times the BETA: about 3,600 awake on the beach at once (1,650 now). A trial: the real mission is unchanged. Off the record."
+msgstr "从头出击，BETA 数量增至 2.2 倍，海滩上同时活动的 BETA 从约 1,650 只增至约 3,600 只。仅供试玩，不影响正式任务，不计战绩。"
+
+#. Supplemental display line
+msgid "KITAYAMA"
+msgstr "北山"
+
+#. Supplemental display line
+msgid "THE COAST"
+msgstr "海岸"
+
+#. Supplemental display line
+msgid "LASERJAGD - HORDE on Kitayama from the start, a fresh roll each time, your flight as normal (not invulnerable), SHIDEN flight with you. Off the record: no deaths, credits or awards kept."
+msgstr "在北山迎击 BETA 潮，紫电小队随行。每次从头随机生成任务，机体正常受损。阵亡、信用点和奖励均不计入记录。"
+
+#. Supplemental display line
+msgid "LASERJAGD - HORDE on the coast from the start, a fresh roll each time, your flight as normal (not invulnerable), SHIDEN flight with you. Off the record: no deaths, credits or awards kept."
+msgstr "在海岸迎击 BETA 潮，紫电小队随行。每次从头随机生成任务，机体正常受损。阵亡、信用点和奖励均不计入记录。"
+
+#. Supplemental display line
+msgid "LASERJAGD - HORDE on THE SAKAIGAWA LINE (LASERJAGD - THE LINE: the heavier trench line, the busier front) from the start, a fresh roll each time, your flight as normal (not invulnerable), SHIDEN flight with you. Off the record: no deaths, credits or awards kept."
+msgstr "在境川防线（战壕更坚固，战况更激烈）迎击 BETA 潮，紫电小队随行。每次从头随机生成任务，机体正常受损。阵亡、信用点和奖励均不计入记录。"
+
+#. Supplemental display line
+msgid "TUTORIAL 1: BASIC FLIGHT"
+msgstr "第 1 课：基础飞行"
+
+#. Supplemental display line
+msgid "TUTORIAL 2: ADVANCED MANOEUVRES"
+msgstr "第 2 课：高阶机动"
+
+#. Supplemental display line
+msgid "TUTORIAL 3: COMBAT SURVIVAL"
+msgstr "第 3 课：战场生存"
+
+#. Supplemental display line
+msgid "TUTORIAL 4: CLOSE COMBAT"
+msgstr "第 4 课：近身格斗"
+
+#. Supplemental display line
+msgid "Walk  >  jump  >  hover  >  boost  >  NOE  >  roll  >  terrain-follow  >  laser ceiling  >  pylon guns"
+msgstr "步行 > 跳跃 > 悬停 > 推进 > 贴地飞行（NOE） > 翻滚 > 地形跟随 > 激光限高 > 挂架机炮"
+
+#. Supplemental display line
+msgid "1 V 1: REGULAR"
+msgstr "1 对 1：常规战"
+
+#. Supplemental display line
+msgid "You alone against one VETERAN, to the last. TAKANE's basin floor, 7 km apart, ruined KAMIOKA between you. Not invulnerable. Off the record. Log: --tsf-log."
+msgstr "单挑一名老兵，战至一方倒下。高根盆地，双方隔上冈废墟相距 7 公里。机体正常受损，不计战绩。日志 --tsf-log。"
+
+#. Supplemental display line
+msgid "1 V 1: ACE"
+msgstr "1 对 1：王牌战"
+
+#. Supplemental display line
+msgid "You alone against one ACE, to the last. TAKANE's basin floor, 7 km apart, ruined KAMIOKA between you. Not invulnerable. Off the record. Log: --tsf-log."
+msgstr "单挑一名王牌，战至一方倒下。高根盆地，双方隔上冈废墟相距 7 公里。机体正常受损，不计战绩。日志 --tsf-log。"
+
+#. Supplemental display line
+msgid "1 V 2: REGULAR"
+msgstr "1 对 2：常规战"
+
+#. Supplemental display line
+msgid "You alone against two regulars, to the last. TAKANE's basin floor, 7 km apart, ruined KAMIOKA between you. Not invulnerable. Off the record. Log: --tsf-log."
+msgstr "独自迎战两名普通卫士，战至一方全灭。高根盆地，双方隔上冈废墟相距 7 公里。机体正常受损，不计战绩。日志 --tsf-log。"
+
+#. Supplemental display line
+msgid "4 V 4: REGULAR"
+msgstr "4 对 4：常规战"
+
+#. Supplemental display line
+msgid "Your flight against four regulars. Half of them down or their leader, and the rest run for the north floor: chase them. TAKANE's basin floor, 7 km apart, ruined KAMIOKA between you. Not invulnerable. Off the record. Log: --tsf-log."
+msgstr "全队迎战四名普通卫士。击破半数敌机或敌方长机后，向北追击余敌。高根盆地，双方隔上冈废墟相距 7 公里。机体正常受损，不计战绩。日志 --tsf-log。"
+
+#. Supplemental display line
+msgid "4 V 4: ELITE"
+msgstr "4 对 4：精英战"
+
+#. Supplemental display line
+msgid "Your flight against an ACE leading three VETERANs. Half of them down or their leader, and the rest run for the north floor: chase them. TAKANE's basin floor, 7 km apart, ruined KAMIOKA between you. Not invulnerable. Off the record. Log: --tsf-log."
+msgstr "敌方由一名王牌率领三名老兵。击破半数敌机或敌方长机后，向北追击余敌。高根盆地，双方隔上冈废墟相距 7 公里。机体正常受损，不计战绩。日志 --tsf-log。"
+
+#. Supplemental display line
+msgid "4 V 6: REGULAR"
+msgstr "4 对 6：常规战"
+
+#. Supplemental display line
+msgid "Your flight against six regulars. Half of them down or their leader, and the rest run for the north floor: chase them. TAKANE's basin floor, 7 km apart, ruined KAMIOKA between you. Not invulnerable. Off the record. Log: --tsf-log."
+msgstr "全队迎战六名普通卫士。击破半数敌机或敌方长机后，向北追击余敌。高根盆地，双方隔上冈废墟相距 7 公里。机体正常受损，不计战绩。日志 --tsf-log。"
+
+#. Supplemental display line
+msgid "4 V 8: ELITE"
+msgstr "4 对 8：精英战"
+
+#. Supplemental display line
+msgid "Your flight against eight, two ACEs among them. Half of them down or their leader, and the rest run for the north floor: chase them. TAKANE's basin floor, 7 km apart, ruined KAMIOKA between you. Not invulnerable. Off the record. Log: --tsf-log."
+msgstr "迎战八名卫士，其中两名为王牌。击破半数敌机或敌方长机后，向北追击余敌。高根盆地，双方隔上冈废墟相距 7 公里。机体正常受损，不计战绩。日志 --tsf-log。"
+
+#. Supplemental display line
+msgid "4 V 4: REGULAR, TO THE LAST"
+msgstr "4 对 4：常规战，死战到底"
+
+#. Supplemental display line
+msgid "Your flight against four regulars who never break off. TAKANE's basin floor, 7 km apart, ruined KAMIOKA between you. Not invulnerable. Off the record. Log: --tsf-log."
+msgstr "全队迎战四名普通卫士，敌方将死战到底。高根盆地，双方隔上冈废墟相距 7 公里。机体正常受损，不计战绩。日志 --tsf-log。"
+
+#. Supplemental display line
+msgid "An exceptional sortie: carried the fight after the flight broke, at a kill count few pilots ever see. (%d kills)"
+msgstr "非凡之战：在小队溃散后独力撑起战局，创下极少有卫士能企及的击杀数。（击杀 %d）"
+
+#. Supplemental display line
+msgid "An exceptional sortie: carried the fight after the flight broke, at a kill count few pilots ever see. (%d kills, %d Laser-class)"
+msgstr "非凡之战：在小队溃散后独力撑起战局，创下极少有卫士能企及的击杀数。（击杀 %d，%d 只光线级）"
+
+#. Supplemental display line
+msgid "An exceptional sortie: carried the fight after the flight broke, at a kill count few pilots ever see. (%d kills, %d Destroyer-class)"
+msgstr "非凡之战：在小队溃散后独力撑起战局，创下极少有卫士能企及的击杀数。（击杀 %d，%d 只突击级）"
+
+#. Supplemental display line
+msgid "An exceptional sortie: carried the fight after the flight broke, at a kill count few pilots ever see. (%d kills, %d Laser-class, %d Destroyer-class)"
+msgstr "非凡之战：在小队溃散后独力撑起战局，创下极少有卫士能企及的击杀数。（击杀 %d，%d 只光线级，%d 只突击级）"
+
+#. Supplemental display line
+msgid "Two commendations' worth in one sortie, or an outstanding sortie on a hard (A / S grade) mission. (%d kills)"
+msgstr "单次出击立下双倍嘉奖之功，或在高难度（A / S 级）任务中表现卓绝。（击杀 %d）"
+
+#. Supplemental display line
+msgid "Two commendations' worth in one sortie, or an outstanding sortie on a hard (A / S grade) mission. (%d kills, %d Laser-class)"
+msgstr "单次出击立下双倍嘉奖之功，或在高难度（A / S 级）任务中表现卓绝。（击杀 %d，%d 只光线级）"
+
+#. Supplemental display line
+msgid "Two commendations' worth in one sortie, or an outstanding sortie on a hard (A / S grade) mission. (%d kills, %d Destroyer-class)"
+msgstr "单次出击立下双倍嘉奖之功，或在高难度（A / S 级）任务中表现卓绝。（击杀 %d，%d 只突击级）"
+
+#. Supplemental display line
+msgid "Two commendations' worth in one sortie, or an outstanding sortie on a hard (A / S grade) mission. (%d kills, %d Laser-class, %d Destroyer-class)"
+msgstr "单次出击立下双倍嘉奖之功，或在高难度（A / S 级）任务中表现卓绝。（击杀 %d，%d 只光线级，%d 只突击级）"
+
+#. Supplemental display line
+msgid "Stayed in the fight after the flight broke (two or more of the flight lost) and saw the objective through. (%d kills)"
+msgstr "小队溃散后（损失两名及以上队员）仍坚守战场并最终完成作战目标。（击杀 %d）"
+
+#. Supplemental display line
+msgid "Stayed in the fight after the flight broke (two or more of the flight lost) and saw the objective through. (%d kills, %d Laser-class)"
+msgstr "小队溃散后（损失两名及以上队员）仍坚守战场并最终完成作战目标。（击杀 %d，%d 只光线级）"
+
+#. Supplemental display line
+msgid "Stayed in the fight after the flight broke (two or more of the flight lost) and saw the objective through. (%d kills, %d Destroyer-class)"
+msgstr "小队溃散后（损失两名及以上队员）仍坚守战场并最终完成作战目标。（击杀 %d，%d 只突击级）"
+
+#. Supplemental display line
+msgid "Stayed in the fight after the flight broke (two or more of the flight lost) and saw the objective through. (%d kills, %d Laser-class, %d Destroyer-class)"
+msgstr "小队溃散后（损失两名及以上队员）仍坚守战场并最终完成作战目标。（击杀 %d，%d 只光线级，%d 只突击级）"
+
+#. Supplemental display line
+msgid "An outstanding sortie: kills far above the rest of the flight's, on a sortie that got the job done. (%d kills)"
+msgstr "杰出出击：在完成任务的战斗中，击杀数远超同队其余成员。（击杀 %d）"
+
+#. Supplemental display line
+msgid "An outstanding sortie: kills far above the rest of the flight's, on a sortie that got the job done. (%d kills, %d Laser-class)"
+msgstr "杰出出击：在完成任务的战斗中，击杀数远超同队其余成员。（击杀 %d，%d 只光线级）"
+
+#. Supplemental display line
+msgid "An outstanding sortie: kills far above the rest of the flight's, on a sortie that got the job done. (%d kills, %d Destroyer-class)"
+msgstr "杰出出击：在完成任务的战斗中，击杀数远超同队其余成员。（击杀 %d，%d 只突击级）"
+
+#. Supplemental display line
+msgid "An outstanding sortie: kills far above the rest of the flight's, on a sortie that got the job done. (%d kills, %d Laser-class, %d Destroyer-class)"
+msgstr "杰出出击：在完成任务的战斗中，击杀数远超同队其余成员。（击杀 %d，%d 只光线级，%d 只突击级）"
+
+#. Supplemental display line
+msgid "The whole flight: an A or S grade sortie won with nobody lost. Every member of the flight wears it. (%d kills)"
+msgstr "属于整支小队：无一人阵亡赢得 A 或 S 级出击，全员共享此殊荣。（击杀 %d）"
+
+#. Supplemental display line
+msgid "The whole flight: an A or S grade sortie won with nobody lost. Every member of the flight wears it. (%d kills, %d Laser-class)"
+msgstr "属于整支小队：无一人阵亡赢得 A 或 S 级出击，全员共享此殊荣。（击杀 %d，%d 只光线级）"
+
+#. Supplemental display line
+msgid "The whole flight: an A or S grade sortie won with nobody lost. Every member of the flight wears it. (%d kills, %d Destroyer-class)"
+msgstr "属于整支小队：无一人阵亡赢得 A 或 S 级出击，全员共享此殊荣。（击杀 %d，%d 只突击级）"
+
+#. Supplemental display line
+msgid "The whole flight: an A or S grade sortie won with nobody lost. Every member of the flight wears it. (%d kills, %d Laser-class, %d Destroyer-class)"
+msgstr "属于整支小队：无一人阵亡赢得 A 或 S 级出击，全员共享此殊荣。（击杀 %d，%d 只光线级，%d 只突击级）"
+
+#. Supplemental display line
+msgid "Crippled or ejected in action, and lived to come home. (%d kills)"
+msgstr "战斗中机体瘫痪或被迫弹射，但仍活着平安归来。（击杀 %d）"
+
+#. Supplemental display line
+msgid "Crippled or ejected in action, and lived to come home. (%d kills, %d Laser-class)"
+msgstr "战斗中机体瘫痪或被迫弹射，但仍活着平安归来。（击杀 %d，%d 只光线级）"
+
+#. Supplemental display line
+msgid "Crippled or ejected in action, and lived to come home. (%d kills, %d Destroyer-class)"
+msgstr "战斗中机体瘫痪或被迫弹射，但仍活着平安归来。（击杀 %d，%d 只突击级）"
+
+#. Supplemental display line
+msgid "Crippled or ejected in action, and lived to come home. (%d kills, %d Laser-class, %d Destroyer-class)"
+msgstr "战斗中机体瘫痪或被迫弹射，但仍活着平安归来。（击杀 %d，%d 只光线级，%d 只突击级）"
+
+#. Supplemental display line
+msgid "Lived past the Eight Minutes of Death in battle: a sortie survived past its eighth minute. (%d kills)"
+msgstr "在实战中熬过「死亡八分钟」：单次出击存活超过第八分钟。（击杀 %d）"
+
+#. Supplemental display line
+msgid "Lived past the Eight Minutes of Death in battle: a sortie survived past its eighth minute. (%d kills, %d Laser-class)"
+msgstr "在实战中熬过「死亡八分钟」：单次出击存活超过第八分钟。（击杀 %d，%d 只光线级）"
+
+#. Supplemental display line
+msgid "Lived past the Eight Minutes of Death in battle: a sortie survived past its eighth minute. (%d kills, %d Destroyer-class)"
+msgstr "在实战中熬过「死亡八分钟」：单次出击存活超过第八分钟。（击杀 %d，%d 只突击级）"
+
+#. Supplemental display line
+msgid "Lived past the Eight Minutes of Death in battle: a sortie survived past its eighth minute. (%d kills, %d Laser-class, %d Destroyer-class)"
+msgstr "在实战中熬过「死亡八分钟」：单次出击存活超过第八分钟。（击杀 %d，%d 只光线级，%d 只突击级）"
+
+#. Supplemental display line
+msgid "Hit with more than half your rounds over a whole sortie, with plenty of trigger time and kills to show for it. (%d kills)"
+msgstr "整场出击命中率超过五成，且具备充足的射击量与实打实的击杀战果。（击杀 %d）"
+
+#. Supplemental display line
+msgid "Hit with more than half your rounds over a whole sortie, with plenty of trigger time and kills to show for it. (%d kills, %d Laser-class)"
+msgstr "整场出击命中率超过五成，且具备充足的射击量与实打实的击杀战果。（击杀 %d，%d 只光线级）"
+
+#. Supplemental display line
+msgid "Hit with more than half your rounds over a whole sortie, with plenty of trigger time and kills to show for it. (%d kills, %d Destroyer-class)"
+msgstr "整场出击命中率超过五成，且具备充足的射击量与实打实的击杀战果。（击杀 %d，%d 只突击级）"
+
+#. Supplemental display line
+msgid "Hit with more than half your rounds over a whole sortie, with plenty of trigger time and kills to show for it. (%d kills, %d Laser-class, %d Destroyer-class)"
+msgstr "整场出击命中率超过五成，且具备充足的射击量与实打实的击杀战果。（击杀 %d，%d 只光线级，%d 只突击级）"
+
+#. Supplemental display line
+msgid "Brought down a Fort-class: its legs cut from under it (that counts), or killed outright. (%d kills)"
+msgstr "放倒一只要塞级：斩断其足部令其倒地（同样计入）或直接击杀。（击杀 %d）"
+
+#. Supplemental display line
+msgid "Brought down a Fort-class: its legs cut from under it (that counts), or killed outright. (%d kills, %d Laser-class)"
+msgstr "放倒一只要塞级：斩断其足部令其倒地（同样计入）或直接击杀。（击杀 %d，%d 只光线级）"
+
+#. Supplemental display line
+msgid "Brought down a Fort-class: its legs cut from under it (that counts), or killed outright. (%d kills, %d Destroyer-class)"
+msgstr "放倒一只要塞级：斩断其足部令其倒地（同样计入）或直接击杀。（击杀 %d，%d 只突击级）"
+
+#. Supplemental display line
+msgid "Brought down a Fort-class: its legs cut from under it (that counts), or killed outright. (%d kills, %d Laser-class, %d Destroyer-class)"
+msgstr "放倒一只要塞级：斩断其足部令其倒地（同样计入）或直接击杀。（击杀 %d，%d 只光线级，%d 只突击级）"
+
+#. Supplemental display line
+msgid "Three Fort-class brought down. (%d kills)"
+msgstr "累计放倒 3 只要塞级。（击杀 %d）"
+
+#. Supplemental display line
+msgid "Three Fort-class brought down. (%d kills, %d Laser-class)"
+msgstr "累计放倒 3 只要塞级。（击杀 %d，%d 只光线级）"
+
+#. Supplemental display line
+msgid "Three Fort-class brought down. (%d kills, %d Destroyer-class)"
+msgstr "累计放倒 3 只要塞级。（击杀 %d，%d 只突击级）"
+
+#. Supplemental display line
+msgid "Three Fort-class brought down. (%d kills, %d Laser-class, %d Destroyer-class)"
+msgstr "累计放倒 3 只要塞级。（击杀 %d，%d 只光线级，%d 只突击级）"
+
+#. Supplemental display line
+msgid "Ten Fort-class brought down. (%d kills)"
+msgstr "累计放倒 10 只要塞级。（击杀 %d）"
+
+#. Supplemental display line
+msgid "Ten Fort-class brought down. (%d kills, %d Laser-class)"
+msgstr "累计放倒 10 只要塞级。（击杀 %d，%d 只光线级）"
+
+#. Supplemental display line
+msgid "Ten Fort-class brought down. (%d kills, %d Destroyer-class)"
+msgstr "累计放倒 10 只要塞级。（击杀 %d，%d 只突击级）"
+
+#. Supplemental display line
+msgid "Ten Fort-class brought down. (%d kills, %d Laser-class, %d Destroyer-class)"
+msgstr "累计放倒 10 只要塞级。（击杀 %d，%d 只光线级，%d 只突击级）"
+
+#. Supplemental display line
+msgid "Killed a Heavy Laser-class. (%d kills)"
+msgstr "击杀 1 只重光线级。（击杀 %d）"
+
+#. Supplemental display line
+msgid "Killed a Heavy Laser-class. (%d kills, %d Laser-class)"
+msgstr "击杀 1 只重光线级。（击杀 %d，%d 只光线级）"
+
+#. Supplemental display line
+msgid "Killed a Heavy Laser-class. (%d kills, %d Destroyer-class)"
+msgstr "击杀 1 只重光线级。（击杀 %d，%d 只突击级）"
+
+#. Supplemental display line
+msgid "Killed a Heavy Laser-class. (%d kills, %d Laser-class, %d Destroyer-class)"
+msgstr "击杀 1 只重光线级。（击杀 %d，%d 只光线级，%d 只突击级）"
+
+#. Supplemental display line
+msgid "Five Heavy Laser-class killed. (%d kills)"
+msgstr "累计击杀 5 只重光线级。（击杀 %d）"
+
+#. Supplemental display line
+msgid "Five Heavy Laser-class killed. (%d kills, %d Laser-class)"
+msgstr "累计击杀 5 只重光线级。（击杀 %d，%d 只光线级）"
+
+#. Supplemental display line
+msgid "Five Heavy Laser-class killed. (%d kills, %d Destroyer-class)"
+msgstr "累计击杀 5 只重光线级。（击杀 %d，%d 只突击级）"
+
+#. Supplemental display line
+msgid "Five Heavy Laser-class killed. (%d kills, %d Laser-class, %d Destroyer-class)"
+msgstr "累计击杀 5 只重光线级。（击杀 %d，%d 只光线级，%d 只突击级）"
+
+#. Supplemental display line
+msgid "Fifteen Heavy Laser-class killed. (%d kills)"
+msgstr "累计击杀 15 只重光线级。（击杀 %d）"
+
+#. Supplemental display line
+msgid "Fifteen Heavy Laser-class killed. (%d kills, %d Laser-class)"
+msgstr "累计击杀 15 只重光线级。（击杀 %d，%d 只光线级）"
+
+#. Supplemental display line
+msgid "Fifteen Heavy Laser-class killed. (%d kills, %d Destroyer-class)"
+msgstr "累计击杀 15 只重光线级。（击杀 %d，%d 只突击级）"
+
+#. Supplemental display line
+msgid "Fifteen Heavy Laser-class killed. (%d kills, %d Laser-class, %d Destroyer-class)"
+msgstr "累计击杀 15 只重光线级。（击杀 %d，%d 只光线级，%d 只突击级）"
+
+#. Supplemental display line
+msgid "Ten Laser-class killed over your career. (%d kills)"
+msgstr "服役生涯累计击杀 10 只光线级。（击杀 %d）"
+
+#. Supplemental display line
+msgid "Ten Laser-class killed over your career. (%d kills, %d Laser-class)"
+msgstr "服役生涯累计击杀 10 只光线级。（击杀 %d，%d 只光线级）"
+
+#. Supplemental display line
+msgid "Ten Laser-class killed over your career. (%d kills, %d Destroyer-class)"
+msgstr "服役生涯累计击杀 10 只光线级。（击杀 %d，%d 只突击级）"
+
+#. Supplemental display line
+msgid "Ten Laser-class killed over your career. (%d kills, %d Laser-class, %d Destroyer-class)"
+msgstr "服役生涯累计击杀 10 只光线级。（击杀 %d，%d 只光线级，%d 只突击级）"
+
+#. Supplemental display line
+msgid "Fifty Laser-class killed over your career. (%d kills)"
+msgstr "服役生涯累计击杀 50 只光线级。（击杀 %d）"
+
+#. Supplemental display line
+msgid "Fifty Laser-class killed over your career. (%d kills, %d Laser-class)"
+msgstr "服役生涯累计击杀 50 只光线级。（击杀 %d，%d 只光线级）"
+
+#. Supplemental display line
+msgid "Fifty Laser-class killed over your career. (%d kills, %d Destroyer-class)"
+msgstr "服役生涯累计击杀 50 只光线级。（击杀 %d，%d 只突击级）"
+
+#. Supplemental display line
+msgid "Fifty Laser-class killed over your career. (%d kills, %d Laser-class, %d Destroyer-class)"
+msgstr "服役生涯累计击杀 50 只光线级。（击杀 %d，%d 只光线级，%d 只突击级）"
+
+#. Supplemental display line
+msgid "Two hundred Laser-class killed over your career. (%d kills)"
+msgstr "服役生涯累计击杀 200 只光线级。（击杀 %d）"
+
+#. Supplemental display line
+msgid "Two hundred Laser-class killed over your career. (%d kills, %d Laser-class)"
+msgstr "服役生涯累计击杀 200 只光线级。（击杀 %d，%d 只光线级）"
+
+#. Supplemental display line
+msgid "Two hundred Laser-class killed over your career. (%d kills, %d Destroyer-class)"
+msgstr "服役生涯累计击杀 200 只光线级。（击杀 %d，%d 只突击级）"
+
+#. Supplemental display line
+msgid "Two hundred Laser-class killed over your career. (%d kills, %d Laser-class, %d Destroyer-class)"
+msgstr "服役生涯累计击杀 200 只光线级。（击杀 %d，%d 只光线级，%d 只突击级）"
+
+#. Supplemental display line
+msgid "Five Destroyer-class killed over your career. (%d kills)"
+msgstr "服役生涯累计击杀 5 只突击级。（击杀 %d）"
+
+#. Supplemental display line
+msgid "Five Destroyer-class killed over your career. (%d kills, %d Laser-class)"
+msgstr "服役生涯累计击杀 5 只突击级。（击杀 %d，%d 只光线级）"
+
+#. Supplemental display line
+msgid "Five Destroyer-class killed over your career. (%d kills, %d Destroyer-class)"
+msgstr "服役生涯累计击杀 5 只突击级。（击杀 %d，%d 只突击级）"
+
+#. Supplemental display line
+msgid "Five Destroyer-class killed over your career. (%d kills, %d Laser-class, %d Destroyer-class)"
+msgstr "服役生涯累计击杀 5 只突击级。（击杀 %d，%d 只光线级，%d 只突击级）"
+
+#. Supplemental display line
+msgid "Twenty-five Destroyer-class killed over your career. (%d kills)"
+msgstr "服役生涯累计击杀 25 只突击级。（击杀 %d）"
+
+#. Supplemental display line
+msgid "Twenty-five Destroyer-class killed over your career. (%d kills, %d Laser-class)"
+msgstr "服役生涯累计击杀 25 只突击级。（击杀 %d，%d 只光线级）"
+
+#. Supplemental display line
+msgid "Twenty-five Destroyer-class killed over your career. (%d kills, %d Destroyer-class)"
+msgstr "服役生涯累计击杀 25 只突击级。（击杀 %d，%d 只突击级）"
+
+#. Supplemental display line
+msgid "Twenty-five Destroyer-class killed over your career. (%d kills, %d Laser-class, %d Destroyer-class)"
+msgstr "服役生涯累计击杀 25 只突击级。（击杀 %d，%d 只光线级，%d 只突击级）"
+
+#. Supplemental display line
+msgid "A hundred Destroyer-class killed over your career. (%d kills)"
+msgstr "服役生涯累计击杀 100 只突击级。（击杀 %d）"
+
+#. Supplemental display line
+msgid "A hundred Destroyer-class killed over your career. (%d kills, %d Laser-class)"
+msgstr "服役生涯累计击杀 100 只突击级。（击杀 %d，%d 只光线级）"
+
+#. Supplemental display line
+msgid "A hundred Destroyer-class killed over your career. (%d kills, %d Destroyer-class)"
+msgstr "服役生涯累计击杀 100 只突击级。（击杀 %d，%d 只突击级）"
+
+#. Supplemental display line
+msgid "A hundred Destroyer-class killed over your career. (%d kills, %d Laser-class, %d Destroyer-class)"
+msgstr "服役生涯累计击杀 100 只突击级。（击杀 %d，%d 只光线级，%d 只突击级）"
+
+#. Supplemental display line
+msgid "Twenty-five BETA killed with the blade over your career. (%d kills)"
+msgstr "服役生涯累计以近战刀斩杀 25 只 BETA。（击杀 %d）"
+
+#. Supplemental display line
+msgid "Twenty-five BETA killed with the blade over your career. (%d kills, %d Laser-class)"
+msgstr "服役生涯累计以近战刀斩杀 25 只 BETA。（击杀 %d，%d 只光线级）"
+
+#. Supplemental display line
+msgid "Twenty-five BETA killed with the blade over your career. (%d kills, %d Destroyer-class)"
+msgstr "服役生涯累计以近战刀斩杀 25 只 BETA。（击杀 %d，%d 只突击级）"
+
+#. Supplemental display line
+msgid "Twenty-five BETA killed with the blade over your career. (%d kills, %d Laser-class, %d Destroyer-class)"
+msgstr "服役生涯累计以近战刀斩杀 25 只 BETA。（击杀 %d，%d 只光线级，%d 只突击级）"
+
+#. Supplemental display line
+msgid "A hundred BETA killed with the blade over your career. (%d kills)"
+msgstr "服役生涯累计以近战刀斩杀 100 只 BETA。（击杀 %d）"
+
+#. Supplemental display line
+msgid "A hundred BETA killed with the blade over your career. (%d kills, %d Laser-class)"
+msgstr "服役生涯累计以近战刀斩杀 100 只 BETA。（击杀 %d，%d 只光线级）"
+
+#. Supplemental display line
+msgid "A hundred BETA killed with the blade over your career. (%d kills, %d Destroyer-class)"
+msgstr "服役生涯累计以近战刀斩杀 100 只 BETA。（击杀 %d，%d 只突击级）"
+
+#. Supplemental display line
+msgid "A hundred BETA killed with the blade over your career. (%d kills, %d Laser-class, %d Destroyer-class)"
+msgstr "服役生涯累计以近战刀斩杀 100 只 BETA。（击杀 %d，%d 只光线级，%d 只突击级）"
+
+#. Supplemental display line
+msgid "Five hundred BETA killed with the blade over your career. (%d kills)"
+msgstr "服役生涯累计以近战刀斩杀 500 只 BETA。（击杀 %d）"
+
+#. Supplemental display line
+msgid "Five hundred BETA killed with the blade over your career. (%d kills, %d Laser-class)"
+msgstr "服役生涯累计以近战刀斩杀 500 只 BETA。（击杀 %d，%d 只光线级）"
+
+#. Supplemental display line
+msgid "Five hundred BETA killed with the blade over your career. (%d kills, %d Destroyer-class)"
+msgstr "服役生涯累计以近战刀斩杀 500 只 BETA。（击杀 %d，%d 只突击级）"
+
+#. Supplemental display line
+msgid "Five hundred BETA killed with the blade over your career. (%d kills, %d Laser-class, %d Destroyer-class)"
+msgstr "服役生涯累计以近战刀斩杀 500 只 BETA。（击杀 %d，%d 只光线级，%d 只突击级）"
+
+#. Supplemental display line
+msgid "A hundred BETA killed in a single sortie. (%d kills)"
+msgstr "单次出击击杀 100 只 BETA。（击杀 %d）"
+
+#. Supplemental display line
+msgid "A hundred BETA killed in a single sortie. (%d kills, %d Laser-class)"
+msgstr "单次出击击杀 100 只 BETA。（击杀 %d，%d 只光线级）"
+
+#. Supplemental display line
+msgid "A hundred BETA killed in a single sortie. (%d kills, %d Destroyer-class)"
+msgstr "单次出击击杀 100 只 BETA。（击杀 %d，%d 只突击级）"
+
+#. Supplemental display line
+msgid "A hundred BETA killed in a single sortie. (%d kills, %d Laser-class, %d Destroyer-class)"
+msgstr "单次出击击杀 100 只 BETA。（击杀 %d，%d 只光线级，%d 只突击级）"
+
+#. Supplemental display line
+msgid "Two hundred and fifty BETA killed in a single sortie. (%d kills)"
+msgstr "单次出击击杀 250 只 BETA。（击杀 %d）"
+
+#. Supplemental display line
+msgid "Two hundred and fifty BETA killed in a single sortie. (%d kills, %d Laser-class)"
+msgstr "单次出击击杀 250 只 BETA。（击杀 %d，%d 只光线级）"
+
+#. Supplemental display line
+msgid "Two hundred and fifty BETA killed in a single sortie. (%d kills, %d Destroyer-class)"
+msgstr "单次出击击杀 250 只 BETA。（击杀 %d，%d 只突击级）"
+
+#. Supplemental display line
+msgid "Two hundred and fifty BETA killed in a single sortie. (%d kills, %d Laser-class, %d Destroyer-class)"
+msgstr "单次出击击杀 250 只 BETA。（击杀 %d，%d 只光线级，%d 只突击级）"
+
+#. Supplemental display line
+msgid "Five hundred BETA killed in a single sortie. (%d kills)"
+msgstr "单次出击击杀 500 只 BETA。（击杀 %d）"
+
+#. Supplemental display line
+msgid "Five hundred BETA killed in a single sortie. (%d kills, %d Laser-class)"
+msgstr "单次出击击杀 500 只 BETA。（击杀 %d，%d 只光线级）"
+
+#. Supplemental display line
+msgid "Five hundred BETA killed in a single sortie. (%d kills, %d Destroyer-class)"
+msgstr "单次出击击杀 500 只 BETA。（击杀 %d，%d 只突击级）"
+
+#. Supplemental display line
+msgid "Five hundred BETA killed in a single sortie. (%d kills, %d Laser-class, %d Destroyer-class)"
+msgstr "单次出击击杀 500 只 BETA。（击杀 %d，%d 只光线级，%d 只突击级）"
+
+#. Supplemental display line
+msgid "A thousand BETA killed in a single sortie. (%d kills)"
+msgstr "单次出击击杀 1000 只 BETA。（击杀 %d）"
+
+#. Supplemental display line
+msgid "A thousand BETA killed in a single sortie. (%d kills, %d Laser-class)"
+msgstr "单次出击击杀 1000 只 BETA。（击杀 %d，%d 只光线级）"
+
+#. Supplemental display line
+msgid "A thousand BETA killed in a single sortie. (%d kills, %d Destroyer-class)"
+msgstr "单次出击击杀 1000 只 BETA。（击杀 %d，%d 只突击级）"
+
+#. Supplemental display line
+msgid "A thousand BETA killed in a single sortie. (%d kills, %d Laser-class, %d Destroyer-class)"
+msgstr "单次出击击杀 1000 只 BETA。（击杀 %d，%d 只光线级，%d 只突击级）"
+
+#. Supplemental display line
+msgid "Five Laser-class killed in a single sortie. (%d kills)"
+msgstr "单次出击击杀 5 只光线级。（击杀 %d）"
+
+#. Supplemental display line
+msgid "Five Laser-class killed in a single sortie. (%d kills, %d Laser-class)"
+msgstr "单次出击击杀 5 只光线级。（击杀 %d，%d 只光线级）"
+
+#. Supplemental display line
+msgid "Five Laser-class killed in a single sortie. (%d kills, %d Destroyer-class)"
+msgstr "单次出击击杀 5 只光线级。（击杀 %d，%d 只突击级）"
+
+#. Supplemental display line
+msgid "Five Laser-class killed in a single sortie. (%d kills, %d Laser-class, %d Destroyer-class)"
+msgstr "单次出击击杀 5 只光线级。（击杀 %d，%d 只光线级，%d 只突击级）"
+
+#. Supplemental display line
+msgid "Ten Laser-class killed in a single sortie. (%d kills)"
+msgstr "单次出击击杀 10 只光线级。（击杀 %d）"
+
+#. Supplemental display line
+msgid "Ten Laser-class killed in a single sortie. (%d kills, %d Laser-class)"
+msgstr "单次出击击杀 10 只光线级。（击杀 %d，%d 只光线级）"
+
+#. Supplemental display line
+msgid "Ten Laser-class killed in a single sortie. (%d kills, %d Destroyer-class)"
+msgstr "单次出击击杀 10 只光线级。（击杀 %d，%d 只突击级）"
+
+#. Supplemental display line
+msgid "Ten Laser-class killed in a single sortie. (%d kills, %d Laser-class, %d Destroyer-class)"
+msgstr "单次出击击杀 10 只光线级。（击杀 %d，%d 只光线级，%d 只突击级）"
+
+#. Supplemental display line
+msgid "Twenty Laser-class killed in a single sortie. (%d kills)"
+msgstr "单次出击击杀 20 只光线级。（击杀 %d）"
+
+#. Supplemental display line
+msgid "Twenty Laser-class killed in a single sortie. (%d kills, %d Laser-class)"
+msgstr "单次出击击杀 20 只光线级。（击杀 %d，%d 只光线级）"
+
+#. Supplemental display line
+msgid "Twenty Laser-class killed in a single sortie. (%d kills, %d Destroyer-class)"
+msgstr "单次出击击杀 20 只光线级。（击杀 %d，%d 只突击级）"
+
+#. Supplemental display line
+msgid "Twenty Laser-class killed in a single sortie. (%d kills, %d Laser-class, %d Destroyer-class)"
+msgstr "单次出击击杀 20 只光线级。（击杀 %d，%d 只光线级，%d 只突击级）"
+
+#. Supplemental display line
+msgid "Three Destroyer-class killed in a single sortie. (%d kills)"
+msgstr "单次出击击杀 3 只突击级。（击杀 %d）"
+
+#. Supplemental display line
+msgid "Three Destroyer-class killed in a single sortie. (%d kills, %d Laser-class)"
+msgstr "单次出击击杀 3 只突击级。（击杀 %d，%d 只光线级）"
+
+#. Supplemental display line
+msgid "Three Destroyer-class killed in a single sortie. (%d kills, %d Destroyer-class)"
+msgstr "单次出击击杀 3 只突击级。（击杀 %d，%d 只突击级）"
+
+#. Supplemental display line
+msgid "Three Destroyer-class killed in a single sortie. (%d kills, %d Laser-class, %d Destroyer-class)"
+msgstr "单次出击击杀 3 只突击级。（击杀 %d，%d 只光线级，%d 只突击级）"
+
+#. Supplemental display line
+msgid "Eight Destroyer-class killed in a single sortie. (%d kills)"
+msgstr "单次出击击杀 8 只突击级。（击杀 %d）"
+
+#. Supplemental display line
+msgid "Eight Destroyer-class killed in a single sortie. (%d kills, %d Laser-class)"
+msgstr "单次出击击杀 8 只突击级。（击杀 %d，%d 只光线级）"
+
+#. Supplemental display line
+msgid "Eight Destroyer-class killed in a single sortie. (%d kills, %d Destroyer-class)"
+msgstr "单次出击击杀 8 只突击级。（击杀 %d，%d 只突击级）"
+
+#. Supplemental display line
+msgid "Eight Destroyer-class killed in a single sortie. (%d kills, %d Laser-class, %d Destroyer-class)"
+msgstr "单次出击击杀 8 只突击级。（击杀 %d，%d 只光线级，%d 只突击级）"
+
+#. Supplemental display line
+msgid "Twenty-five BETA cut down with the blade in a single sortie. (%d kills)"
+msgstr "单次出击以近战刀斩杀 25 只 BETA。（击杀 %d）"
+
+#. Supplemental display line
+msgid "Twenty-five BETA cut down with the blade in a single sortie. (%d kills, %d Laser-class)"
+msgstr "单次出击以近战刀斩杀 25 只 BETA。（击杀 %d，%d 只光线级）"
+
+#. Supplemental display line
+msgid "Twenty-five BETA cut down with the blade in a single sortie. (%d kills, %d Destroyer-class)"
+msgstr "单次出击以近战刀斩杀 25 只 BETA。（击杀 %d，%d 只突击级）"
+
+#. Supplemental display line
+msgid "Twenty-five BETA cut down with the blade in a single sortie. (%d kills, %d Laser-class, %d Destroyer-class)"
+msgstr "单次出击以近战刀斩杀 25 只 BETA。（击杀 %d，%d 只光线级，%d 只突击级）"
+
+#. Supplemental display line
+msgid "Seventy-five BETA cut down with the blade in a single sortie. (%d kills)"
+msgstr "单次出击以近战刀斩杀 75 只 BETA。（击杀 %d）"
+
+#. Supplemental display line
+msgid "Seventy-five BETA cut down with the blade in a single sortie. (%d kills, %d Laser-class)"
+msgstr "单次出击以近战刀斩杀 75 只 BETA。（击杀 %d，%d 只光线级）"
+
+#. Supplemental display line
+msgid "Seventy-five BETA cut down with the blade in a single sortie. (%d kills, %d Destroyer-class)"
+msgstr "单次出击以近战刀斩杀 75 只 BETA。（击杀 %d，%d 只突击级）"
+
+#. Supplemental display line
+msgid "Seventy-five BETA cut down with the blade in a single sortie. (%d kills, %d Laser-class, %d Destroyer-class)"
+msgstr "单次出击以近战刀斩杀 75 只 BETA。（击杀 %d，%d 只光线级，%d 只突击级）"
+
+#. Supplemental display line
+msgid "Flew a combat sortie and came home. (%d kills)"
+msgstr "完成一次实战出击并平安返航。（击杀 %d）"
+
+#. Supplemental display line
+msgid "Flew a combat sortie and came home. (%d kills, %d Laser-class)"
+msgstr "完成一次实战出击并平安返航。（击杀 %d，%d 只光线级）"
+
+#. Supplemental display line
+msgid "Flew a combat sortie and came home. (%d kills, %d Destroyer-class)"
+msgstr "完成一次实战出击并平安返航。（击杀 %d，%d 只突击级）"
+
+#. Supplemental display line
+msgid "Flew a combat sortie and came home. (%d kills, %d Laser-class, %d Destroyer-class)"
+msgstr "完成一次实战出击并平安返航。（击杀 %d，%d 只光线级，%d 只突击级）"
+
+#. Supplemental display line
+msgid "Ten sorties survived. (%d kills)"
+msgstr "累计存活完成 10 次出击。（击杀 %d）"
+
+#. Supplemental display line
+msgid "Ten sorties survived. (%d kills, %d Laser-class)"
+msgstr "累计存活完成 10 次出击。（击杀 %d，%d 只光线级）"
+
+#. Supplemental display line
+msgid "Ten sorties survived. (%d kills, %d Destroyer-class)"
+msgstr "累计存活完成 10 次出击。（击杀 %d，%d 只突击级）"
+
+#. Supplemental display line
+msgid "Ten sorties survived. (%d kills, %d Laser-class, %d Destroyer-class)"
+msgstr "累计存活完成 10 次出击。（击杀 %d，%d 只光线级，%d 只突击级）"
+
+#. Supplemental display line
+msgid "Twenty-five sorties survived. (%d kills)"
+msgstr "累计存活完成 25 次出击。（击杀 %d）"
+
+#. Supplemental display line
+msgid "Twenty-five sorties survived. (%d kills, %d Laser-class)"
+msgstr "累计存活完成 25 次出击。（击杀 %d，%d 只光线级）"
+
+#. Supplemental display line
+msgid "Twenty-five sorties survived. (%d kills, %d Destroyer-class)"
+msgstr "累计存活完成 25 次出击。（击杀 %d，%d 只突击级）"
+
+#. Supplemental display line
+msgid "Twenty-five sorties survived. (%d kills, %d Laser-class, %d Destroyer-class)"
+msgstr "累计存活完成 25 次出击。（击杀 %d，%d 只光线级，%d 只突击级）"
+
+#. Supplemental display line
+msgid "Fifty sorties survived. (%d kills)"
+msgstr "累计存活完成 50 次出击。（击杀 %d）"
+
+#. Supplemental display line
+msgid "Fifty sorties survived. (%d kills, %d Laser-class)"
+msgstr "累计存活完成 50 次出击。（击杀 %d，%d 只光线级）"
+
+#. Supplemental display line
+msgid "Fifty sorties survived. (%d kills, %d Destroyer-class)"
+msgstr "累计存活完成 50 次出击。（击杀 %d，%d 只突击级）"
+
+#. Supplemental display line
+msgid "Fifty sorties survived. (%d kills, %d Laser-class, %d Destroyer-class)"
+msgstr "累计存活完成 50 次出击。（击杀 %d，%d 只光线级，%d 只突击级）"
+
+#. Supplemental display line
+msgid "Awarded: %s, %s (sortie %d)"
+msgstr "获颁于 %s，%s（第 %d 次出击）"
+
+#. Supplemental display line
+msgid "the culling operation: the line"
+msgstr "清剿作战：防线"
