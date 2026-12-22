@@ -2,9 +2,9 @@
 
 **[下载最新版语言包](https://github.com/XueRongHua123/NDIV-zh-CN/releases/latest)** · [历史版本](https://github.com/XueRongHua123/NDIV-zh-CN/releases) · [反馈翻译问题](https://github.com/XueRongHua123/NDIV-zh-CN/issues)
 
-当前版本 **v0.28.5**，适配游戏 **0.7.10**。使用游戏官方支持的 PO 语言包，翻译界面、字幕、基地电脑档案和新增任务编辑器内容。语音不变，无需安装器或额外字体。
+当前版本 **v0.29.0**，适配游戏 **0.7.10**。使用游戏官方支持的 PO 语言包，翻译界面、字幕、基地电脑档案和新增任务编辑器内容。语音不变，无需安装器或额外字体。
 
-本版本补充自定义任务编辑器、BETA 波次、任务事件、重生与接管、研究树、武器挂架、W.E.E.V. 滑板、系统语音、空气阻力、飞行路径标记、碰撞警告、PvP 结果和 0.7.10 新增无线电等内容。旧版未被 0.7.10 官方模板收录的动态补译没有盲目复制，部分动态文字和新场景仍需要实机复核。
+本版本沿用 0.28.5 的 0.7.10 译文，并按发布包加入群号说明文件 `欢迎加群讨论和反应问题516224668.txt`。旧版未被 0.7.10 官方模板收录的动态补译没有盲目复制，部分动态文字和新场景仍需要实机复核。
 
 ## 安装与更新
 
@@ -35,7 +35,7 @@
 
 ## English
 
-Version **v0.28.5** for **Never Die in Vain 0.7.10**. This release covers the expanded custom mission editor, BETA waves, mission events, respawns and takeover, research, weapon racks, the W.E.E.V. scooter, system voice settings, air drag, flight-path and collision warnings, PvP results and new 0.7.10 radio and mission text.
+Version **v0.29.0** for **Never Die in Vain 0.7.10**. This release carries the 0.7.10 translation from v0.28.5 and includes the provided group-contact notice file `欢迎加群讨论和反应问题516224668.txt`.
 
 The PO contains 14,752 official template entries. Static validation passed. Full in-game regression for the new 0.7.10 scenes remains incomplete, and older supplemental strings absent from the 0.7.10 template were not copied blindly.
 
@@ -52,3 +52,4 @@ Download the **NDIV_CN** ZIP from the [latest release](https://github.com/XueRon
 汉化：百度贴吧 Muv 吧 八 E 永琳 · Bilibili 小圆家的馒头卡
 
 免费非官方汉化，与 Muv-Luv 版权方无关。请勿付费购买。
+
