@@ -2,9 +2,9 @@
 
 **[下载最新版语言包](https://github.com/XueRongHua123/NDIV-zh-CN/releases/latest)** · [历史版本](https://github.com/XueRongHua123/NDIV-zh-CN/releases) · [反馈翻译问题](https://github.com/XueRongHua123/NDIV-zh-CN/issues)
 
-当前版本 **v0.29.4**，适配游戏 **0.7.10**（`0.7.10-alpha build 32de0df+`）。使用游戏官方支持的 PO 语言包，翻译界面、字幕、基地电脑档案、军需小卖部、勋章与礼服展示及 0.7.10 新增内容。语音不变，无需安装器或额外字体。
+当前版本 **v0.30.1**，适配游戏 **0.7.11**（`0.7.11-alpha build f83df4f+`；0.7.10 玩家请使用 [v0.29.4](https://github.com/XueRongHua123/NDIV-zh-CN/releases/tag/v0.29.4)）。使用游戏官方支持的 PO 语言包，翻译界面、字幕、自定义任务编辑器、机载系统设置与帮助、基地电脑档案、军需小卖部、勋章与礼服展示及 0.7.11 新增内容。语音不变，无需安装器或额外字体。
 
-本版本全面精校了 0.7.10 新增文案中的中英混排与逐词误译，累计补齐 611 条运行时补译（含退出确认“是 / 否”、设置开关 `ON → 开启`、设置-玩法与外观悬停说明、基地电脑军需小卖部标签与手枪介绍、试玩模式巢穴海滩、机库双持状态、固定小队人数、勋章对白及礼服战绩等），修复 2 条引擎格式串拒载（实机 0 拒载），并随包附带加群反馈提示文件 `欢迎加群讨论和反应问题516224668.txt`。
+本版本完整适配 0.7.11 新增的 631 条官方词条（累计 15,321 条官方词条），并包含 626 条已核对的运行时补译（含自定义任务示例标题与摘要、规则页“开局”分组、测试页提示与观战说明、未保存改动标题、礼服晋升经验、补给箱打开提示、逃生舱设置悬停说明，以及退出确认“是 / 否”、设置开关与悬停说明、军需小卖部标签与手枪介绍、试玩模式巢穴海滩、机库双持状态、固定小队人数、勋章对白及礼服战绩等），实机加载 0 拒载，并随包附带加群反馈提示文件 `欢迎加群讨论和反应问题516224668.txt`。
 
 ## 安装与更新
 
@@ -23,9 +23,9 @@
 
 ## 汉化范围
 
-包含 14,752 条官方模板词条与 611 条已核对的运行时补译。主菜单、试玩模式、自定义任务入口、设置与玩法页、基地电脑军需小卖部、机库配装及勋章三处（授勋卡片、授勋对白、礼服详情）均已通过 0.7.10 实机复核；其余动态场景（如自定义任务编辑器子页、轨道空降 HUD、研究树、PvP 等）欢迎游玩后反馈。
+包含 15,321 条官方模板词条与 626 条已核对的运行时补译。主菜单、试玩模式、自定义任务示例与编辑器主要界面、设置与玩法页（含逃生舱悬停说明）及勋章三处（授勋卡片、授勋对白、礼服详情含晋升经验）均已通过 0.7.11 隔离实机复核；自定义任务编辑器底部时间轴及地图画布少量战术标注由游戏脚本直接绘制，不经过官方翻译层，仍显示英文。机载系统（Tactical OS）终端命令请按原样输入英文（如 `HELP`）。
 
-个人呼号优先保留英文，剧情代号、队名和固定战术呼号使用中文。`LASER-CLASS` 使用“光线级”，`HEAVY LASER` 使用“重光线级”，`DESTROYER-CLASS` 使用“突击级”，`GRAPPLER-CLASS` 使用“要击级”。
+个人呼号优先保留英文，剧情代号、队名和固定战术呼号使用中文，无线电航点字母按地图显示为 A 至 Z。`LASER-CLASS` 使用“光线级”，`HEAVY LASER` 使用“重光线级”，`DESTROYER-CLASS` 使用“突击级”，`GRAPPLER-CLASS` 使用“要击级”。
 
 反馈时请附上游戏版本、语言包版本、出现位置和截图，方便定位文本。
 
@@ -37,13 +37,13 @@
 
 ## English
 
-Version **v0.29.4** for **Never Die in Vain 0.7.10** (`0.7.10-alpha build 32de0df+`).
+Version **v0.30.1** for **Never Die in Vain 0.7.11** (`0.7.11-alpha build f83df4f+`). Players on 0.7.10 should continue using [v0.29.4](https://github.com/XueRongHua123/NDIV-zh-CN/releases/tag/v0.29.4).
 
-This release polishes the 0.7.10 additions, includes 611 verified supplemental display lines (covering exit confirmation `NO`, settings switch `ON`, gameplay/appearance settings descriptions, TSF-NET Commissary tabs & sidearms, Hive Beach playtest titles, hangar two-handed indicators, fixed wing counters, briefing line splits, award citations and uniform details), fixes 2 runtime-rejected strings (0 texts kept in English on load), and includes `欢迎加群讨论和反应问题516224668.txt`.
+This release adapts all 631 new official strings in 0.7.11 (15,321 official entries total) and includes 626 verified supplemental display lines (covering 0.7.11 custom mission example titles/summaries, mission builder headers & watch hint, dress uniform rank progress, resupply prompts, pod sidearm hover hint, plus all historical fixes such as exit confirmation `NO`, settings switch `ON`, gameplay/appearance settings descriptions, TSF-NET Commissary tabs & sidearms, Hive Beach playtest titles, hangar two-handed indicators, fixed wing counters, briefing line splits, award citations and uniform details), with 0 texts kept in English on load, and includes `欢迎加群讨论和反应问题516224668.txt`.
 
-The PO contains 14,752 official template entries and 611 supplemental display lines. Main menu, playtest menu, custom missions entry, settings & gameplay options, TSF-NET Commissary, hangar loadout, and all three awards views (ceremony card, ceremony citation, uniform close-up) have been verified on 0.7.10.
+Main menu, playtest menu, custom missions & builder tabs, settings & gameplay options (including pod hover hint), and all three awards views (ceremony card, ceremony citation, uniform close-up with rank progress) have been verified on 0.7.11. Known upstream limitation: the mission builder bottom timeline (`builder_strip.gd`) and select map canvas overlays are drawn directly via `draw_string()` bypassing the translation layer and remain in English. Tactical OS terminal commands (such as `HELP`) must be entered in English.
 
-Personal callsigns stay in English where appropriate. Fixed formation callsigns and story identifiers use Chinese. `LASER-CLASS` is translated as “光线级”, `HEAVY LASER` as “重光线级”, `DESTROYER-CLASS` as “突击级” and `GRAPPLER-CLASS` as “要击级”.
+Personal callsigns stay in English where appropriate, while fixed formation callsigns and story identifiers use Chinese and radio grid letters display as A–Z. `LASER-CLASS` is translated as “光线级”, `HEAVY LASER` as “重光线级”, `DESTROYER-CLASS` as “突击级” and `GRAPPLER-CLASS` as “要击级”.
 
 Download the **NDIV_CN** ZIP from the [latest release](https://github.com/XueRongHua123/NDIV-zh-CN/releases/latest), extract `zh_CN.po` into `user-dropbox` next to `NDIV.exe`, then select Chinese in **Settings → Gameplay → Language**. Voice audio is unchanged.
 
