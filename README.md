@@ -1,18 +1,18 @@
 # Never Die in Vain ·《誓不徒死》简体中文汉化
 
-**[下载最新正式版](https://github.com/XueRongHua123/NDIV-zh-CN/releases/latest)** · **[0.7.12 测试版下载](https://github.com/XueRongHua123/NDIV-zh-CN/releases/tag/v0.31.1)** · [历史版本](https://github.com/XueRongHua123/NDIV-zh-CN/releases) · [反馈翻译问题](https://github.com/XueRongHua123/NDIV-zh-CN/issues)
+**[下载最新汉化包（适配 0.7.12 测试版）](https://github.com/XueRongHua123/NDIV-zh-CN/releases/latest)** · [历史版本](https://github.com/XueRongHua123/NDIV-zh-CN/releases) · [反馈翻译问题](https://github.com/XueRongHua123/NDIV-zh-CN/issues)
 
 本项目使用游戏官方支持的 PO 语言包，语音不变，无需安装器或额外字体。请按游戏版本选择下载，压缩包内附 `欢迎加群讨论和反应问题516224668.txt`。
 
 | 游戏版本 / Game | 汉化包 / Language pack |
 | --- | --- |
-| 0.7.12-alpha · e88dd6f+ | [v0.31.1 预发布 / Pre-release](https://github.com/XueRongHua123/NDIV-zh-CN/releases/tag/v0.31.1) |
-| 0.7.11 · f83df4f+ | [v0.30.1 正式版 / Stable](https://github.com/XueRongHua123/NDIV-zh-CN/releases/tag/v0.30.1) |
+| 0.7.12-alpha · e88dd6f+ | [v0.31.1 最新版 / Latest](https://github.com/XueRongHua123/NDIV-zh-CN/releases/tag/v0.31.1) |
+| 0.7.11 · f83df4f+ | [v0.30.1 历史版 / Previous](https://github.com/XueRongHua123/NDIV-zh-CN/releases/tag/v0.30.1) |
 | 0.7.10 | [v0.29.4 历史版 / Previous](https://github.com/XueRongHua123/NDIV-zh-CN/releases/tag/v0.29.4) |
 
-## v0.31.1 预发布
+## v0.31.1 适配 0.7.12 测试版
 
-仅适用于 **0.7.12-alpha 测试版**（`e88dd6f+`）。仍在玩 0.7.11 的玩家请使用 [v0.30.1 正式版](https://github.com/XueRongHua123/NDIV-zh-CN/releases/tag/v0.30.1)。
+仅适用于 **0.7.12-alpha 测试版**（`e88dd6f+`）。仍在玩 0.7.11 的玩家请使用 [v0.30.1](https://github.com/XueRongHua123/NDIV-zh-CN/releases/tag/v0.30.1)。
 
 - 新增“黑髓”作战简报、巢穴内僚机通话和上位存在战斗提示。“黑髓”仍是游戏中的测试原型。
 - 补全任务编辑器的多目标、事件、车队、自定义无线电和人数调整说明，修正“执行动作”和补给空投摘要。
@@ -51,13 +51,13 @@
 
 ## English
 
-Use the table above to match your game build. [Latest stable](https://github.com/XueRongHua123/NDIV-zh-CN/releases/latest) is for 0.7.11. [Download v0.31.1 pre-release](https://github.com/XueRongHua123/NDIV-zh-CN/releases/tag/v0.31.1) for the 0.7.12 test branch.
+[Download the latest language pack](https://github.com/XueRongHua123/NDIV-zh-CN/releases/latest) for the 0.7.12 test branch. For older builds, use the table above.
 
 Exit the game and download the matching language pack ZIP under **Assets**. Extract `zh_CN.po` into `user-dropbox` next to `NDIV.exe`, then select Chinese (`zh_CN`) in **Settings → Gameplay → Language**. Voice audio is unchanged.
 
-### v0.31.1 pre-release
+### v0.31.1 for the 0.7.12 test branch
 
-For **0.7.12-alpha test build** `e88dd6f+` only. For 0.7.11, use [stable v0.30.1](https://github.com/XueRongHua123/NDIV-zh-CN/releases/tag/v0.30.1).
+For **0.7.12-alpha test build** `e88dd6f+` only. For 0.7.11, use [v0.30.1](https://github.com/XueRongHua123/NDIV-zh-CN/releases/tag/v0.30.1).
 
 - Added the Black Marrow briefing, wingmate radio chatter inside the Hive and combat prompts for the Superior. Black Marrow is still a prototype.
 - Translated mission builder options for multiple objectives, events, convoys, custom radio lines and player count scaling. Fixed the action heading and supply drop summary.
