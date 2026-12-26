@@ -6,19 +6,19 @@
 
 | 游戏版本 / Game | 汉化包 / Language pack |
 | --- | --- |
-| 0.7.12-alpha · e88dd6f+ | [v0.31.1 最新版 / Latest](https://github.com/XueRongHua123/NDIV-zh-CN/releases/tag/v0.31.1) |
+| 0.7.12-alpha · e88dd6f+ | [v0.31.2 最新版 / Latest](https://github.com/XueRongHua123/NDIV-zh-CN/releases/tag/v0.31.2) |
 | 0.7.11 · f83df4f+ | [v0.30.1 历史版 / Previous](https://github.com/XueRongHua123/NDIV-zh-CN/releases/tag/v0.30.1) |
 | 0.7.10 | [v0.29.4 历史版 / Previous](https://github.com/XueRongHua123/NDIV-zh-CN/releases/tag/v0.29.4) |
 
-## v0.31.1 适配 0.7.12 测试版
+## v0.31.2 适配 0.7.12 测试版
 
 仅适用于 **0.7.12-alpha 测试版**（`e88dd6f+`）。仍在玩 0.7.11 的玩家请使用 [v0.30.1](https://github.com/XueRongHua123/NDIV-zh-CN/releases/tag/v0.30.1)。
 
-- 新增“黑髓”作战简报、巢穴内僚机通话和上位存在战斗提示。“黑髓”仍是游戏中的测试原型。
-- 补全任务编辑器的多目标、事件、车队、自定义无线电和人数调整说明，修正“执行动作”和补给空投摘要。
-- 更新联机观战、模组匹配、自动画质、僚机涂装、卫士通信画面、VR 操作和照明灯提示。涂装笔刷的“单面”与人物的“面部”已分开翻译。
+- **修正同名词跨界面串台**：任务编辑器我方坦克（1 至 12 辆）与步战车改按车辆计数并补齐单位概览；同步新增座舱突破整行补译，确保机体倒地时胸部装甲、舱门与逃生舱的 BETA 计数仍显示“只战车级 / 只兵士级”，与编辑器友军互不干扰。
+- **修正人类肖像与舰艇通报**：无线电男兵肖像与体型图共用“兵士”，友军单位与敌方波次共用“战车”，专用 `-class` 仍保留种级全称；护航舰中弹起火、下沉及重光线级锁定蓄能的整句通报显示“驱逐舰”，机载火控与目标识别保留“突击级”。另修正开场无线电中的斗士级误译。
+- 完整包含 `v0.31.1` 的 0.7.12 适配内容（“黑髓”作战简报与巢穴僚机通话、任务编辑器多目标/事件/车队/自定义无线电、联机观战、模组匹配、僚机涂装、VR 操作与照明灯提示等）。
 
-覆盖 16,308 条官方词条（其中 1,084 条新增或改写），另有 631 条运行时补译。已在隔离环境复核任务编辑器、机库、授勋卡片、授勋对白和礼服详情，加载时未发现译文被拒。VR 头显、真实多人联机及“黑髓”深层对白尚未完整实测。地图、时间轴、性能图、部分战术编号和事件时间前缀（如 `At 5:00`）仍可能显示英文。
+覆盖 **16,308 条官方词条**与 **687 条运行时补译**。已在隔离环境无标记复核任务编辑器、座舱突破、舰队通报、资料室体型图、目标识别、机库/机载系统及授勋三处（授勋卡片、授勋对白、礼服详情），加载时 0 拒载。VR 头显、真实多人联机及“黑髓”深层对白尚未完整实测；地图画布标注、底部时间轴、性能图、部分战术编号和事件时间前缀（如 `At 5:00`）由脚本直接绘制，仍可能显示英文。
 
 ## 安装与更新
 
@@ -55,15 +55,15 @@
 
 Exit the game and download the matching language pack ZIP under **Assets**. Extract `zh_CN.po` into `user-dropbox` next to `NDIV.exe`, then select Chinese (`zh_CN`) in **Settings → Gameplay → Language**. Voice audio is unchanged.
 
-### v0.31.1 for the 0.7.12 test branch
+### v0.31.2 for the 0.7.12 test branch
 
 For **0.7.12-alpha test build** `e88dd6f+` only. For 0.7.11, use [v0.30.1](https://github.com/XueRongHua123/NDIV-zh-CN/releases/tag/v0.30.1).
 
-- Added the Black Marrow briefing, wingmate radio chatter inside the Hive and combat prompts for the Superior. Black Marrow is still a prototype.
-- Translated mission builder options for multiple objectives, events, convoys, custom radio lines and player count scaling. Fixed the action heading and supply drop summary.
-- Updated spectator instructions, mod matching, automatic graphics settings, wingmate liveries, pilot comms, VR controls and flashlight hints. The paint brush and character editor now use distinct translations for `FACE`.
+- **Fixed shared-label collisions**: Friendly tank groups (1–12) and IFVs in the mission builder now display vehicle counts and overview totals cleanly, paired with 36 full-line breached-cockpit/hatch/pod patterns so downed HUD bars remain on BETA class labels (`只战车级` / `只兵士级`) without cross-talk.
+- **Fixed human portraits & fleet alerts**: Shared short labels `SOLDIER` (`兵士`) and `TANKS` (`战车`) resolve human male soldier portraits and wave/unit sharing while keeping explicit `-class` names intact. Destroyer fleet alerts (`burning`, `going down`, `heavy laser charging`) now display naval `驱逐舰` while TSF OS fire control and BETA target ID remain `突击级`. Also fixes an intro radio Warrior-class mistranslation.
+- Includes all `v0.31.1` additions for 0.7.12 (Black Marrow briefing/chatter, multi-objective/event/custom-radio mission builder, spectator/mod-matching, wingmate liveries, VR controls and flashlight hints).
 
-The pack covers 16,308 official entries (1,084 new or revised) plus 631 supplemental translations. In isolated game tests we checked the mission builder, hangar, award card, ceremony dialogue and dress uniform details. No translations were rejected on load. VR hardware, live multiplayer and later Black Marrow dialogue have yet to be fully tested. Some map labels, timeline and performance chart text, tactical IDs and event time prefixes such as `At 5:00` may still appear in English.
+The pack covers **16,308** official entries plus **687** verified supplemental translations (0 texts kept in English on load). Isolated unmarked tests verified the mission builder, breached cockpit, fleet alerts, lore chart, target ID, hangar/TSF OS, award card, ceremony dialogue and dress uniform details. VR hardware, live multiplayer and later Black Marrow dialogue have yet to be fully tested. Some script-drawn map labels, timeline and performance chart text, tactical IDs and event time prefixes such as `At 5:00` may still appear in English.
 
 Enter Tactical OS commands such as `HELP` in English. Personal callsigns stay in English where appropriate, while fixed formation callsigns and story identifiers use Chinese and radio grid letters display as A–Z. `LASER-CLASS` is translated as “光线级”, `HEAVY LASER` as “重光线级”, `DESTROYER-CLASS` as “突击级” and `GRAPPLER-CLASS` as “要击级”.
 

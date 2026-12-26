@@ -6,7 +6,7 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Language: zh_CN\n"
 "Plural-Forms: nplurals=1; plural=0;\n"
-"X-Generator: NDIV-CN v0.31.1\n"
+"X-Generator: NDIV-CN v0.31.2\n"
 
 #. interface
 #: scripts/a10_guns.gd
@@ -10960,7 +10960,7 @@ msgstr "我方"
 #. interface
 #: scripts/custom_missions/operation_editor.gd
 msgid "TANKS"
-msgstr "坦克"
+msgstr "战车"
 
 #. interface, radio, mission
 #: scripts/custom_missions/operation_editor.gd
@@ -15258,7 +15258,7 @@ msgstr "舰长"
 #: scripts/lore_graphic.gd
 #: scripts/tsf_os.gd
 msgid "SOLDIER"
-msgstr "兵士级"
+msgstr "兵士"
 
 #. interface
 #: scripts/custom_missions/own_radio.gd
@@ -65979,7 +65979,7 @@ msgstr "战术机各部，紧急起飞！训练小队听红上尉指挥。探测
 #. Japanese in the game: 戦車級と要撃級、小さな群れ。まず東から。私が言うまで射撃は待て。
 #: data/radio_lines_intro.json:lines.st_px_ku_packs.en
 msgid "Tanks and warriors, small packs. We take the east one first. Weapons hold until I say."
-msgstr "战车级和兵士级，规模不大。先打东边那群。听我命令开火。"
+msgstr "小群战车级和斗士级。先打东边那群。听我命令再开火。"
 
 #. radio. Speaker: 02
 #. Japanese in the game: 手が震えてる。これって普通？
@@ -95497,3 +95497,227 @@ msgstr "%d. 在 %s 空投补给箱。"
 #. Supplemental display line
 msgid "%d. %s, a supply container comes in."
 msgstr "%d. %s，空投补给箱。"
+
+#. Supplemental display line
+msgid "1 TANK"
+msgstr "1 辆坦克"
+
+#. Supplemental display line
+msgid "2 TANKS"
+msgstr "2 辆坦克"
+
+#. Supplemental display line
+msgid "3 TANKS"
+msgstr "3 辆坦克"
+
+#. Supplemental display line
+msgid "4 TANKS"
+msgstr "4 辆坦克"
+
+#. Supplemental display line
+msgid "5 TANKS"
+msgstr "5 辆坦克"
+
+#. Supplemental display line
+msgid "6 TANKS"
+msgstr "6 辆坦克"
+
+#. Supplemental display line
+msgid "7 TANKS"
+msgstr "7 辆坦克"
+
+#. Supplemental display line
+msgid "8 TANKS"
+msgstr "8 辆坦克"
+
+#. Supplemental display line
+msgid "9 TANKS"
+msgstr "9 辆坦克"
+
+#. Supplemental display line
+msgid "10 TANKS"
+msgstr "10 辆坦克"
+
+#. Supplemental display line
+msgid "11 TANKS"
+msgstr "11 辆坦克"
+
+#. Supplemental display line
+msgid "12 TANKS"
+msgstr "12 辆坦克"
+
+#. Supplemental display line
+msgid "1 IFV"
+msgstr "1 辆步战车"
+
+#. Supplemental display line
+msgid "%d IFVs"
+msgstr "%d 辆步战车"
+
+#. Supplemental display line
+msgid "Yours."
+msgstr "自设单位。"
+
+#. Supplemental display line
+msgid "%d allied units, %d defences, %d BETA herds, %d BETA spawn points."
+msgstr "友军 %d 支，防御工事 %d 处，BETA %d 群，BETA 出生点 %d 处。"
+
+#. Supplemental display line
+msgid "CHEST ARMOUR %d%%   %d TANK"
+msgstr "胸部装甲 %d%%   %d 只战车级"
+
+#. Supplemental display line
+msgid "CHEST ARMOUR %d%%   %d TANKS"
+msgstr "胸部装甲 %d%%   %d 只战车级"
+
+#. Supplemental display line
+msgid "CHEST ARMOUR %d%%   %d SOLDIER"
+msgstr "胸部装甲 %d%%   %d 只兵士级"
+
+#. Supplemental display line
+msgid "CHEST ARMOUR %d%%   %d SOLDIERS"
+msgstr "胸部装甲 %d%%   %d 只兵士级"
+
+#. Supplemental display line
+msgid "CHEST ARMOUR %d%%   %d TANK, %d SOLDIER"
+msgstr "胸部装甲 %d%%   %d 只战车级，%d 只兵士级"
+
+#. Supplemental display line
+msgid "CHEST ARMOUR %d%%   %d TANK, %d SOLDIERS"
+msgstr "胸部装甲 %d%%   %d 只战车级，%d 只兵士级"
+
+#. Supplemental display line
+msgid "CHEST ARMOUR %d%%   %d TANKS, %d SOLDIER"
+msgstr "胸部装甲 %d%%   %d 只战车级，%d 只兵士级"
+
+#. Supplemental display line
+msgid "CHEST ARMOUR %d%%   %d TANKS, %d SOLDIERS"
+msgstr "胸部装甲 %d%%   %d 只战车级，%d 只兵士级"
+
+#. Supplemental display line
+msgid "CHEST ARMOUR %d%%   %d TANK + %d SOLDIER"
+msgstr "胸部装甲 %d%%   %d 只战车级 + %d 只兵士级"
+
+#. Supplemental display line
+msgid "CHEST ARMOUR %d%%   %d TANK + %d SOLDIERS"
+msgstr "胸部装甲 %d%%   %d 只战车级 + %d 只兵士级"
+
+#. Supplemental display line
+msgid "CHEST ARMOUR %d%%   %d TANKS + %d SOLDIER"
+msgstr "胸部装甲 %d%%   %d 只战车级 + %d 只兵士级"
+
+#. Supplemental display line
+msgid "CHEST ARMOUR %d%%   %d TANKS + %d SOLDIERS"
+msgstr "胸部装甲 %d%%   %d 只战车级 + %d 只兵士级"
+
+#. Supplemental display line
+msgid "HATCH %d%%   %d TANK"
+msgstr "舱门 %d%%   %d 只战车级"
+
+#. Supplemental display line
+msgid "HATCH %d%%   %d TANKS"
+msgstr "舱门 %d%%   %d 只战车级"
+
+#. Supplemental display line
+msgid "HATCH %d%%   %d SOLDIER"
+msgstr "舱门 %d%%   %d 只兵士级"
+
+#. Supplemental display line
+msgid "HATCH %d%%   %d SOLDIERS"
+msgstr "舱门 %d%%   %d 只兵士级"
+
+#. Supplemental display line
+msgid "HATCH %d%%   %d TANK, %d SOLDIER"
+msgstr "舱门 %d%%   %d 只战车级，%d 只兵士级"
+
+#. Supplemental display line
+msgid "HATCH %d%%   %d TANK, %d SOLDIERS"
+msgstr "舱门 %d%%   %d 只战车级，%d 只兵士级"
+
+#. Supplemental display line
+msgid "HATCH %d%%   %d TANKS, %d SOLDIER"
+msgstr "舱门 %d%%   %d 只战车级，%d 只兵士级"
+
+#. Supplemental display line
+msgid "HATCH %d%%   %d TANKS, %d SOLDIERS"
+msgstr "舱门 %d%%   %d 只战车级，%d 只兵士级"
+
+#. Supplemental display line
+msgid "HATCH %d%%   %d TANK + %d SOLDIER"
+msgstr "舱门 %d%%   %d 只战车级 + %d 只兵士级"
+
+#. Supplemental display line
+msgid "HATCH %d%%   %d TANK + %d SOLDIERS"
+msgstr "舱门 %d%%   %d 只战车级 + %d 只兵士级"
+
+#. Supplemental display line
+msgid "HATCH %d%%   %d TANKS + %d SOLDIER"
+msgstr "舱门 %d%%   %d 只战车级 + %d 只兵士级"
+
+#. Supplemental display line
+msgid "HATCH %d%%   %d TANKS + %d SOLDIERS"
+msgstr "舱门 %d%%   %d 只战车级 + %d 只兵士级"
+
+#. Supplemental display line
+msgid "POD ARMOUR %d%%   %d TANK"
+msgstr "逃生舱装甲 %d%%   %d 只战车级"
+
+#. Supplemental display line
+msgid "POD ARMOUR %d%%   %d TANKS"
+msgstr "逃生舱装甲 %d%%   %d 只战车级"
+
+#. Supplemental display line
+msgid "POD ARMOUR %d%%   %d SOLDIER"
+msgstr "逃生舱装甲 %d%%   %d 只兵士级"
+
+#. Supplemental display line
+msgid "POD ARMOUR %d%%   %d SOLDIERS"
+msgstr "逃生舱装甲 %d%%   %d 只兵士级"
+
+#. Supplemental display line
+msgid "POD ARMOUR %d%%   %d TANK, %d SOLDIER"
+msgstr "逃生舱装甲 %d%%   %d 只战车级，%d 只兵士级"
+
+#. Supplemental display line
+msgid "POD ARMOUR %d%%   %d TANK, %d SOLDIERS"
+msgstr "逃生舱装甲 %d%%   %d 只战车级，%d 只兵士级"
+
+#. Supplemental display line
+msgid "POD ARMOUR %d%%   %d TANKS, %d SOLDIER"
+msgstr "逃生舱装甲 %d%%   %d 只战车级，%d 只兵士级"
+
+#. Supplemental display line
+msgid "POD ARMOUR %d%%   %d TANKS, %d SOLDIERS"
+msgstr "逃生舱装甲 %d%%   %d 只战车级，%d 只兵士级"
+
+#. Supplemental display line
+msgid "POD ARMOUR %d%%   %d TANK + %d SOLDIER"
+msgstr "逃生舱装甲 %d%%   %d 只战车级 + %d 只兵士级"
+
+#. Supplemental display line
+msgid "POD ARMOUR %d%%   %d TANK + %d SOLDIERS"
+msgstr "逃生舱装甲 %d%%   %d 只战车级 + %d 只兵士级"
+
+#. Supplemental display line
+msgid "POD ARMOUR %d%%   %d TANKS + %d SOLDIER"
+msgstr "逃生舱装甲 %d%%   %d 只战车级 + %d 只兵士级"
+
+#. Supplemental display line
+msgid "POD ARMOUR %d%%   %d TANKS + %d SOLDIERS"
+msgstr "逃生舱装甲 %d%%   %d 只战车级 + %d 只兵士级"
+
+#. Supplemental display line
+msgid "DESTROYER HIT - SHE'S BURNING"
+msgstr "驱逐舰中弹，舰体起火"
+
+#. Supplemental display line
+msgid "DESTROYER IS GOING DOWN"
+msgstr "驱逐舰正在下沉"
+
+#. Supplemental display line
+msgid "HEAVY LASER-CLASS CHARGING ON THE DESTROYER - HIT IT!"
+msgstr "重光线级正瞄准驱逐舰蓄能，快打断它！"
+
+#. Supplemental display line
+msgid "HEAVY LASER-CLASS - IT'S TARGETING THE SHIPS"
+msgstr "重光线级正在瞄准舰队！"
