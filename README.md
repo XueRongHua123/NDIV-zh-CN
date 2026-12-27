@@ -2,7 +2,9 @@
 
 **[下载最新汉化包（适配 0.7.12 测试版）](https://github.com/XueRongHua123/NDIV-zh-CN/releases/latest)** · [历史版本](https://github.com/XueRongHua123/NDIV-zh-CN/releases) · [反馈翻译问题](https://github.com/XueRongHua123/NDIV-zh-CN/issues)
 
-本项目使用游戏官方支持的 PO 语言包，语音不变，无需安装器或额外字体。请按游戏版本选择下载，压缩包内附 `欢迎加群讨论和反应问题516224668.txt`。
+本项目使用游戏官方支持的 PO 语言包，语音不变，无需安装器或额外字体。请按游戏版本选择下载。
+
+**0.7.12 测试版推荐下载 [v0.31.2 声明整理版](https://github.com/XueRongHua123/NDIV-zh-CN/releases/download/v0.31.2/NDIV_CN_v0.31.2_0.7.12_notice.zip)**。译文与原包一致，已安装者无需重装。安装说明和反馈群号见 `00_安装说明.txt`，另附脚本改造补丁声明。安装汉化只需复制 `zh_CN.po`，无需运行脚本或改写 `NDIV.pck`。
 
 | 游戏版本 / Game | 汉化包 / Language pack |
 | --- | --- |
@@ -50,6 +52,8 @@
 转发或改编这些译文和文档时，请附上 `LICENSE`，保留署名并遵守第 2 条对 Anthropic 等主体的限制。
 
 ## English
+
+**Recommended for the 0.7.12 test build · [v0.31.2 with notices](https://github.com/XueRongHua123/NDIV-zh-CN/releases/download/v0.31.2/NDIV_CN_v0.31.2_0.7.12_notice.zip)**. The translation is unchanged. Existing users do not need to reinstall. This ZIP includes a Chinese installation guide and a statement on third-party script patches. Copy only `zh_CN.po`. No scripts or changes to `NDIV.pck` are required.
 
 [Download the latest language pack](https://github.com/XueRongHua123/NDIV-zh-CN/releases/latest) for the 0.7.12 test branch. For older builds, use the table above.
 
